@@ -7,42 +7,6 @@
       "subAlbuns": [],
       "itens": [
         {
-          "nome": "10 Dias de um Homem Curioso",
-          "descricao": "10 Dias de um Homem Curioso",
-          "capa": "https://image.tmdb.org/t/p/w780/oYfKed3vI58cNN86OxDZ1Ryrgft.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772966.mp4"
-        },
-        {
-          "nome": "10 Dias de um Homem Mau",
-          "descricao": "10 Dias de um Homem Mau",
-          "capa": "https://image.tmdb.org/t/p/w780/fl0vUwiKyxEauecs9UCh8cGRzZH.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4773022.mp4"
-        },
-        {
-          "nome": "36",
-          "descricao": "36",
-          "capa": "https://image.tmdb.org/t/p/w780/2PNnavWkEmNbvP7Q9BLjIQ2UTmr.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772808.mp4"
-        },
-        {
-          "nome": "180",
-          "descricao": "180",
-          "capa": "https://image.tmdb.org/t/p/w780/9ISjrhA38HpSSGtfiCk8lpziC3K.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772799.mp4"
-        },
-        {
-          "nome": "1992 (2024)",
-          "descricao": "1992 (2024)",
-          "capa": "https://image.tmdb.org/t/p/w500/HV5hFJsqogckCfHiAwgKpP9R1j.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4842113.mp4"
-        },
-        {
-          "nome": "1992",
-          "descricao": "1992",
-          "capa": "https://image.tmdb.org/t/p/w780/jYeC8negRmsOezHz8mdr7IgT3UU.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772948.mp4"
-        },
-        {
           "nome": "A Caçada",
           "descricao": "A Caçada",
           "capa": "https://image.tmdb.org/t/p/w780/mDt3GkephI5yrRsEgLfdo3MYxyj.jpg",
@@ -67,16 +31,16 @@
           "url": "http://servidor/movie/{user}/{pass}/4772780.mp4"
         },
         {
-          "nome": "A Fuga de Akilla",
-          "descricao": "A Fuga de Akilla",
-          "capa": "https://image.tmdb.org/t/p/w780/7F3zWqksCUYErdDRugVQOQgY8NJ.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4773078.mp4"
-        },
-        {
           "nome": "A Fuga",
           "descricao": "A Fuga",
           "capa": "https://image.tmdb.org/t/p/w780/idpYx7I30snNrdsUhwnq10sLYU7.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4772831.mp4"
+        },
+        {
+          "nome": "A Fuga de Akilla",
+          "descricao": "A Fuga de Akilla",
+          "capa": "https://image.tmdb.org/t/p/w780/7F3zWqksCUYErdDRugVQOQgY8NJ.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4773078.mp4"
         },
         {
           "nome": "A Grande Mentira",
@@ -247,12 +211,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4772876.mp4"
         },
         {
-          "nome": "American Sicario",
-          "descricao": "American Sicario",
-          "capa": "https://image.tmdb.org/t/p/w780/nQRPSUmHGLrFRPK6v3BI1frAM1O.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4773082.mp4"
-        },
-        {
           "nome": "Americana",
           "descricao": "Americana",
           "capa": "https://image.tmdb.org/t/p/w780/83Gis9pOKCvAdaKXCNChey4IZyL.jpg",
@@ -295,22 +253,10 @@
           "url": "http://servidor/movie/{user}/{pass}/4772928.mp4"
         },
         {
-          "nome": "Anjos da Lei 2",
-          "descricao": "Anjos da Lei 2",
-          "capa": "https://image.tmdb.org/t/p/w780/x6WSL1FmxCswB08Vkz19yoXs56l.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4773027.mp4"
-        },
-        {
           "nome": "Aposta Máxima",
           "descricao": "Aposta Máxima",
           "capa": "https://image.tmdb.org/t/p/w780/uP8NB4mZaGvw9esaDIkbRzOcZtu.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4772789.mp4"
-        },
-        {
-          "nome": "Argo 2",
-          "descricao": "Argo 2",
-          "capa": "https://image.tmdb.org/t/p/w780/pzaDW6NOoOh5hVxUn01xo30lPtq.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772863.mp4"
         },
         {
           "nome": "As Cores do Mal: Preto",
@@ -373,12 +319,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4772743.mp4"
         },
         {
-          "nome": "Baby Boy: O Dono da Rua (2001)",
-          "descricao": "Baby Boy: O Dono da Rua (2001)",
-          "capa": "https://image.tmdb.org/t/p/w500/9dcic3zV5Gq6BQ1Et696qBtp9Xg.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4842114.mp4"
-        },
-        {
           "nome": "Bandido",
           "descricao": "Bandido",
           "capa": "https://image.tmdb.org/t/p/w780/y1EnJdRe9qm3VFEbDXc6PotfDhz.jpg",
@@ -389,12 +329,6 @@
           "descricao": "Barra Pesada",
           "capa": "https://image.tmdb.org/t/p/w780/vYzK2t5Rqww4Vj7VCe786MFyQIy.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4772758.mp4"
-        },
-        {
-          "nome": "Believer 2",
-          "descricao": "Believer 2",
-          "capa": "https://image.tmdb.org/t/p/w780/oWFPnj92XoZhlmgLlMpXMvLwxZs.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4773014.mp4"
         },
         {
           "nome": "Believer",
@@ -487,12 +421,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4773037.mp4"
         },
         {
-          "nome": "Chappie (2015)",
-          "descricao": "Chappie (2015)",
-          "capa": "https://image.tmdb.org/t/p/w500/cg93jYwHiDVkesAkllPfeiO6brm.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4842117.mp4"
-        },
-        {
           "nome": "Circuito Fechado",
           "descricao": "Circuito Fechado",
           "capa": "https://image.tmdb.org/t/p/w780/v8udqEuebz2AeUpxrpSN3VA2JlG.jpg",
@@ -511,18 +439,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4772977.mp4"
         },
         {
-          "nome": "Colarinho Branco 2",
-          "descricao": "Colarinho Branco 2",
-          "capa": "https://image.tmdb.org/t/p/w780/m8R3BysHg0onALR6xDT8ZMO673f.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772892.mp4"
-        },
-        {
-          "nome": "Com as Próprias Mãos 2: O Troco",
-          "descricao": "Com as Próprias Mãos 2: O Troco",
-          "capa": "https://image.tmdb.org/t/p/w780/bHTl8voQN0G1XwEVTW1ghKFZtku.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772766.mp4"
-        },
-        {
           "nome": "Comando Final",
           "descricao": "Comando Final",
           "capa": "https://image.tmdb.org/t/p/w780/bIzjdRznNg7vcLqfZgFA9RFGvjz.jpg",
@@ -535,10 +451,10 @@
           "url": "http://servidor/movie/{user}/{pass}/4773058.mp4"
         },
         {
-          "nome": "Confidencial",
-          "descricao": "Confidencial",
-          "capa": "https://image.tmdb.org/t/p/w780/1FGjjtpjyUU1KGWE3SfT8hQJ2Jk.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772924.mp4"
+          "nome": "Confess, Fletch",
+          "descricao": "Confess, Fletch",
+          "capa": "https://image.tmdb.org/t/p/w780/vbi7lQ7tABBZb1z0TzpBEdEjUmn.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4773062.mp4"
         },
         {
           "nome": "Confissões",
@@ -589,12 +505,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4772855.mp4"
         },
         {
-          "nome": "Crimes no Paraíso 2",
-          "descricao": "Crimes no Paraíso 2",
-          "capa": "https://image.tmdb.org/t/p/w780/bC2jgOwpcDK5zq7rohngu70NL45.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772812.mp4"
-        },
-        {
           "nome": "Criminosos de Novembro",
           "descricao": "Criminosos de Novembro",
           "capa": "https://image.tmdb.org/t/p/w780/yBATtnu1bkeeMQx0HHGJQXA1vqp.jpg",
@@ -623,12 +533,6 @@
           "descricao": "De Volta ao Crime",
           "capa": "https://image.tmdb.org/t/p/w780/jbwGX0S31kJ0y42SojjoD2pN6D7.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4772974.mp4"
-        },
-        {
-          "nome": "Den hemmelige kvinde",
-          "descricao": "Den hemmelige kvinde",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/t4vQEOJ665oIUWmHFOKjL2icUWR.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772735.mp4"
         },
         {
           "nome": "Depravação",
@@ -811,12 +715,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4772947.mp4"
         },
         {
-          "nome": "Ferry 2",
-          "descricao": "Ferry 2",
-          "capa": "https://image.tmdb.org/t/p/w780/oIeHeuhxUpU7wWDqqo769s8D91s.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772954.mp4"
-        },
-        {
           "nome": "Filhos da Violência",
           "descricao": "Filhos da Violência",
           "capa": "https://image.tmdb.org/t/p/w780/iEBdm4VYxdr5gUBG3oQRVTFuJj7.jpg",
@@ -827,12 +725,6 @@
           "descricao": "Finestkind",
           "capa": "https://image.tmdb.org/t/p/w780/90D6sXfbXKhDpd4S1cHICdAe8VD.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4773010.mp4"
-        },
-        {
-          "nome": "Fletch",
-          "descricao": "Fletch",
-          "capa": "https://image.tmdb.org/t/p/w780/vbi7lQ7tABBZb1z0TzpBEdEjUmn.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4773062.mp4"
         },
         {
           "nome": "Fora de Controle",
@@ -955,34 +847,16 @@
           "url": "http://servidor/movie/{user}/{pass}/4772914.mp4"
         },
         {
-          "nome": "Instinto Selvagem 2",
-          "descricao": "Instinto Selvagem 2",
-          "capa": "https://image.tmdb.org/t/p/w780/kkOu8gVgkbuSEPDQi0BGCl3rVTI.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772946.mp4"
-        },
-        {
           "nome": "Irmãos do Crime",
           "descricao": "Irmãos do Crime",
           "capa": "https://image.tmdb.org/t/p/w780/ggklPPxUfYEXv9VVI37F1XnfSEr.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4773041.mp4"
         },
         {
-          "nome": "Jack Reacher: O Último Tiro (2012)",
-          "descricao": "Jack Reacher: O Último Tiro (2012)",
-          "capa": "https://image.tmdb.org/t/p/w500/2goq6l3nQTHD7rlR52fnMviwlaY.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4842116.mp4"
-        },
-        {
           "nome": "Jackie Brown",
           "descricao": "Jackie Brown",
           "capa": "https://image.tmdb.org/t/p/w780/rOUx7qg4KmEh1juEDwqzbDSL1Nr.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4772820.mp4"
-        },
-        {
-          "nome": "Jennifer 8 - A Próxima Vítima",
-          "descricao": "Jennifer 8 - A Próxima Vítima",
-          "capa": "https://image.tmdb.org/t/p/w780/pMlk8spEliRD6hr4ILs5ubHeBGT.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772844.mp4"
         },
         {
           "nome": "jigra",
@@ -1001,18 +875,6 @@
           "descricao": "Jogo Sujo",
           "capa": "https://image.tmdb.org/t/p/w780/2fXF4GY6eoyjRLjtreVJGajT9WV.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4772865.mp4"
-        },
-        {
-          "nome": "Jurado Nº 2",
-          "descricao": "Jurado Nº 2",
-          "capa": "https://image.tmdb.org/t/p/w780/bFYI0NarSDbxPbdLd4I5v2hbZEu.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772958.mp4"
-        },
-        {
-          "nome": "Justiça Além do Sistema (2021)",
-          "descricao": "Justiça Além do Sistema (2021)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9ymJrovCopWJQC5ojNqFHEpFAbc.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4773091.mp4"
         },
         {
           "nome": "Justiça Brutal",
@@ -1153,16 +1015,40 @@
           "url": "http://servidor/movie/{user}/{pass}/4773001.mp4"
         },
         {
+          "nome": "Mineirinho, Vivo ou Morto",
+          "descricao": "Mineirinho, Vivo ou Morto",
+          "capa": "https://image.tmdb.org/t/p/w780/1K63iGAdlkCWu8RyBsDyVG9hdYv.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772860.mp4"
+        },
+        {
           "nome": "Mistério das Palavras Cruzadas: Enigma Mortal",
           "descricao": "Mistério das Palavras Cruzadas: Enigma Mortal",
           "capa": "https://image.tmdb.org/t/p/w780/vE5BiUSVKiSiDiFMvsgDa0qCQLT.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4773080.mp4"
         },
         {
+          "nome": "Monica, O My Darling",
+          "descricao": "Monica, O My Darling",
+          "capa": "https://image.tmdb.org/t/p/w780/hiXLk6vdFBI8mVslso1VqzJEe45.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772957.mp4"
+        },
+        {
+          "nome": "Mônica, O My Darling",
+          "descricao": "Mônica, O My Darling",
+          "capa": "https://image.tmdb.org/t/p/w780/hiXLk6vdFBI8mVslso1VqzJEe45.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4773067.mp4"
+        },
+        {
           "nome": "Monster: Desejo Assassino",
           "descricao": "Monster: Desejo Assassino",
           "capa": "https://image.tmdb.org/t/p/w780/fSt2mEzmVFEnjI0qpcWvLCc8oKL.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4772779.mp4"
+        },
+        {
+          "nome": "Morte em LaRoy, Texas",
+          "descricao": "Morte em LaRoy, Texas",
+          "capa": "https://image.tmdb.org/t/p/w780/ySlZE3n43iXDBtGBWdc6dTBRiiM.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772961.mp4"
         },
         {
           "nome": "Morte na Fronteira",
@@ -1213,12 +1099,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4772829.mp4"
         },
         {
-          "nome": "Naked Singularity (2021)",
-          "descricao": "Naked Singularity (2021)",
-          "capa": "https://image.tmdb.org/t/p/w500/9ymJrovCopWJQC5ojNqFHEpFAbc.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4842118.mp4"
-        },
-        {
           "nome": "Não Identificada",
           "descricao": "Não Identificada",
           "capa": "https://image.tmdb.org/t/p/w780/dgK88QD7LWN72UqztjuZ1wKCmBV.jpg",
@@ -1261,28 +1141,16 @@
           "url": "http://servidor/movie/{user}/{pass}/4773073.mp4"
         },
         {
-          "nome": "o Amante",
-          "descricao": "o Amante",
-          "capa": "https://image.tmdb.org/t/p/w780/d9yWifOQJfdQAL5JlubSD58nJH1.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772817.mp4"
-        },
-        {
-          "nome": "O Assassino do Alfabeto (2008)",
-          "descricao": "O Assassino do Alfabeto (2008)",
-          "capa": "https://image.tmdb.org/t/p/w500/z72oSZaoqyO3rBCoVW58tLw17I2.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4842115.mp4"
+          "nome": "O Assassino",
+          "descricao": "O Assassino",
+          "capa": "https://image.tmdb.org/t/p/w780/mkEQgdQcvmxSYvY4bMhabxLjjXY.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4773015.mp4"
         },
         {
           "nome": "O Assassino em Série de Long Island",
           "descricao": "O Assassino em Série de Long Island",
           "capa": "https://image.tmdb.org/t/p/w780/lTRTHmMBoJAynzGC0VrutOpgph9.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4773081.mp4"
-        },
-        {
-          "nome": "O Assassino",
-          "descricao": "O Assassino",
-          "capa": "https://image.tmdb.org/t/p/w780/mkEQgdQcvmxSYvY4bMhabxLjjXY.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4773015.mp4"
         },
         {
           "nome": "O Beco do Pesadelo",
@@ -1319,12 +1187,6 @@
           "descricao": "O Colecionador de Ossos",
           "capa": "https://image.tmdb.org/t/p/w780/sljvAAegS4up3fT4P51UNwVmNvu.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4772794.mp4"
-        },
-        {
-          "nome": "O Contador 2",
-          "descricao": "O Contador 2",
-          "capa": "https://image.tmdb.org/t/p/w780/qVpB7Y2tX9pbMzQW016qSWQ7OD5.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772901.mp4"
         },
         {
           "nome": "O Contador",
@@ -1459,12 +1321,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4772896.mp4"
         },
         {
-          "nome": "O My Darling",
-          "descricao": "O My Darling",
-          "capa": "https://image.tmdb.org/t/p/w780/hiXLk6vdFBI8mVslso1VqzJEe45.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4773067.mp4"
-        },
-        {
           "nome": "O Ódio que Você Semeia",
           "descricao": "O Ódio que Você Semeia",
           "capa": "https://image.tmdb.org/t/p/w780/e8ZaQNr1bb3iOg6NRWnkKKmbKu1.jpg",
@@ -1525,12 +1381,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4772955.mp4"
         },
         {
-          "nome": "O Roubo de 88",
-          "descricao": "O Roubo de 88",
-          "capa": "https://image.tmdb.org/t/p/w780/nHw4ECQTKYr5GC0EAaNt6DeTcbQ.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772978.mp4"
-        },
-        {
           "nome": "O Roubo do Quadrado Negro",
           "descricao": "O Roubo do Quadrado Negro",
           "capa": "https://image.tmdb.org/t/p/w780/xK5UOTEDB0Jlhz0dvMRjB1qhAFS.jpg",
@@ -1541,12 +1391,6 @@
           "descricao": "O Selvagem da Motocicleta",
           "capa": "https://image.tmdb.org/t/p/w780/lhNdTxG5ah4RFcDjkEJOqAP7gfN.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4772778.mp4"
-        },
-        {
-          "nome": "O Sequestro do Metrô 1 2 3",
-          "descricao": "O Sequestro do Metrô 1 2 3",
-          "capa": "https://image.tmdb.org/t/p/w780/dDQeUJBEeeMYbAVhO35ybBkstDS.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772772.mp4"
         },
         {
           "nome": "O Sequestro do Metrô",
@@ -1711,12 +1555,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4773013.mp4"
         },
         {
-          "nome": "Picture Perfect Lies",
-          "descricao": "Picture Perfect Lies",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/w5Jzok0AHCcVGn3tmL7YIR80d4H.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772824.mp4"
-        },
-        {
           "nome": "Plano de Aula",
           "descricao": "Plano de Aula",
           "capa": "https://image.tmdb.org/t/p/w780/akK0REohti8YWwGZGD1MHPZvBRh.jpg",
@@ -1849,12 +1687,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4772875.mp4"
         },
         {
-          "nome": "Setor 36",
-          "descricao": "Setor 36",
-          "capa": "https://image.tmdb.org/t/p/w780/PHGnl1VfJxD1E6k53lBJ3foG34.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772971.mp4"
-        },
-        {
           "nome": "Seven - Os Sete Crimes Capitais",
           "descricao": "Seven - Os Sete Crimes Capitais",
           "capa": "https://image.tmdb.org/t/p/w780/dZXYPSEaXCeigR2GEuZoukNmLTf.jpg",
@@ -1903,6 +1735,12 @@
           "url": "http://servidor/movie/{user}/{pass}/4773033.mp4"
         },
         {
+          "nome": "Sonny, o Amante",
+          "descricao": "Sonny, o Amante",
+          "capa": "https://image.tmdb.org/t/p/w780/d9yWifOQJfdQAL5JlubSD58nJH1.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772817.mp4"
+        },
+        {
           "nome": "Soror",
           "descricao": "Soror",
           "capa": "https://image.tmdb.org/t/p/w780/wMf4Z1YURW5F2Fwk3ZEgHQgS8qF.jpg",
@@ -1913,18 +1751,6 @@
           "descricao": "South of Heaven",
           "capa": "https://image.tmdb.org/t/p/w780/sUdlWpnpNIWPIvXDnucLRjDHOvQ.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4773092.mp4"
-        },
-        {
-          "nome": "Squad 36",
-          "descricao": "Squad 36",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/56hPHYFZMafbPw6ORxrUWG7Qxad.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772936.mp4"
-        },
-        {
-          "nome": "Sublime Amor",
-          "descricao": "Sublime Amor",
-          "capa": "https://image.tmdb.org/t/p/w780/kYJtH81D1wvUB1jKNKe11sIJ2H2.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772769.mp4"
         },
         {
           "nome": "Suriname",
@@ -1973,12 +1799,6 @@
           "descricao": "Terror em Crescent City",
           "capa": "https://image.tmdb.org/t/p/w780/Awe926CUphkeRUPJsAhAsVdrEfV.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4772956.mp4"
-        },
-        {
-          "nome": "Texas",
-          "descricao": "Texas",
-          "capa": "https://image.tmdb.org/t/p/w780/ySlZE3n43iXDBtGBWdc6dTBRiiM.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772961.mp4"
         },
         {
           "nome": "The Alto Knights: Máfia e Poder",
@@ -2131,18 +1951,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4773032.mp4"
         },
         {
-          "nome": "Vivo ou Morto",
-          "descricao": "Vivo ou Morto",
-          "capa": "https://image.tmdb.org/t/p/w780/1K63iGAdlkCWu8RyBsDyVG9hdYv.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772860.mp4"
-        },
-        {
-          "nome": "We Still Steal the Old Way",
-          "descricao": "We Still Steal the Old Way",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5X6nNscyG0SFgTiCxkZTf7zg3Cj.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772763.mp4"
-        },
-        {
           "nome": "White Boy Rick",
           "descricao": "White Boy Rick",
           "capa": "https://image.tmdb.org/t/p/w780/33Gm5AZsg8e7sDvk71oePbE6lhk.jpg",
@@ -2153,6 +1961,204 @@
           "descricao": "Zona de Perigo",
           "capa": "https://image.tmdb.org/t/p/w780/40fmdc0apEKe8r36RRqBTqKELVS.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4772749.mp4"
+        },
+        {
+          "nome": "O Sequestro do Metrô 1 2 3",
+          "descricao": "O Sequestro do Metrô 1 2 3",
+          "capa": "https://image.tmdb.org/t/p/w780/dDQeUJBEeeMYbAVhO35ybBkstDS.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772772.mp4"
+        },
+        {
+          "nome": "Anjos da Lei 2",
+          "descricao": "Anjos da Lei 2",
+          "capa": "https://image.tmdb.org/t/p/w780/x6WSL1FmxCswB08Vkz19yoXs56l.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4773027.mp4"
+        },
+        {
+          "nome": "Argo 2",
+          "descricao": "Argo 2",
+          "capa": "https://image.tmdb.org/t/p/w780/pzaDW6NOoOh5hVxUn01xo30lPtq.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772863.mp4"
+        },
+        {
+          "nome": "Believer 2",
+          "descricao": "Believer 2",
+          "capa": "https://image.tmdb.org/t/p/w780/oWFPnj92XoZhlmgLlMpXMvLwxZs.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4773014.mp4"
+        },
+        {
+          "nome": "Colarinho Branco 2",
+          "descricao": "Colarinho Branco 2",
+          "capa": "https://image.tmdb.org/t/p/w780/m8R3BysHg0onALR6xDT8ZMO673f.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772892.mp4"
+        },
+        {
+          "nome": "Com as Próprias Mãos 2: O Troco",
+          "descricao": "Com as Próprias Mãos 2: O Troco",
+          "capa": "https://image.tmdb.org/t/p/w780/bHTl8voQN0G1XwEVTW1ghKFZtku.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772766.mp4"
+        },
+        {
+          "nome": "Crimes no Paraíso 2",
+          "descricao": "Crimes no Paraíso 2",
+          "capa": "https://image.tmdb.org/t/p/w780/bC2jgOwpcDK5zq7rohngu70NL45.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772812.mp4"
+        },
+        {
+          "nome": "Ferry 2",
+          "descricao": "Ferry 2",
+          "capa": "https://image.tmdb.org/t/p/w780/oIeHeuhxUpU7wWDqqo769s8D91s.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772954.mp4"
+        },
+        {
+          "nome": "Instinto Selvagem 2",
+          "descricao": "Instinto Selvagem 2",
+          "capa": "https://image.tmdb.org/t/p/w780/kkOu8gVgkbuSEPDQi0BGCl3rVTI.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772946.mp4"
+        },
+        {
+          "nome": "Jurado Nº 2",
+          "descricao": "Jurado Nº 2",
+          "capa": "https://image.tmdb.org/t/p/w780/bFYI0NarSDbxPbdLd4I5v2hbZEu.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772958.mp4"
+        },
+        {
+          "nome": "O Contador 2",
+          "descricao": "O Contador 2",
+          "capa": "https://image.tmdb.org/t/p/w780/qVpB7Y2tX9pbMzQW016qSWQ7OD5.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772901.mp4"
+        },
+        {
+          "nome": "Jennifer 8 - A Próxima Vítima",
+          "descricao": "Jennifer 8 - A Próxima Vítima",
+          "capa": "https://image.tmdb.org/t/p/w780/pMlk8spEliRD6hr4ILs5ubHeBGT.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772844.mp4"
+        },
+        {
+          "nome": "10 Dias de um Homem Curioso",
+          "descricao": "10 Dias de um Homem Curioso",
+          "capa": "https://image.tmdb.org/t/p/w780/oYfKed3vI58cNN86OxDZ1Ryrgft.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772966.mp4"
+        },
+        {
+          "nome": "10 Dias de um Homem Mau",
+          "descricao": "10 Dias de um Homem Mau",
+          "capa": "https://image.tmdb.org/t/p/w780/fl0vUwiKyxEauecs9UCh8cGRzZH.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4773022.mp4"
+        },
+        {
+          "nome": "36",
+          "descricao": "36",
+          "capa": "https://image.tmdb.org/t/p/w780/2PNnavWkEmNbvP7Q9BLjIQ2UTmr.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772808.mp4"
+        },
+        {
+          "nome": "Setor 36",
+          "descricao": "Setor 36",
+          "capa": "https://image.tmdb.org/t/p/w780/PHGnl1VfJxD1E6k53lBJ3foG34.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772971.mp4"
+        },
+        {
+          "nome": "Squad 36",
+          "descricao": "Squad 36",
+          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/56hPHYFZMafbPw6ORxrUWG7Qxad.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772936.mp4"
+        },
+        {
+          "nome": "O Roubo de 88",
+          "descricao": "O Roubo de 88",
+          "capa": "https://image.tmdb.org/t/p/w780/nHw4ECQTKYr5GC0EAaNt6DeTcbQ.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772978.mp4"
+        },
+        {
+          "nome": "180",
+          "descricao": "180",
+          "capa": "https://image.tmdb.org/t/p/w780/9ISjrhA38HpSSGtfiCk8lpziC3K.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772799.mp4"
+        },
+        {
+          "nome": "1992",
+          "descricao": "1992",
+          "capa": "https://image.tmdb.org/t/p/w780/jYeC8negRmsOezHz8mdr7IgT3UU.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772948.mp4"
+        },
+        {
+          "nome": "1992 (2024)",
+          "descricao": "1992 (2024)",
+          "capa": "https://image.tmdb.org/t/p/w500/HV5hFJsqogckCfHiAwgKpP9R1j.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4842113.mp4"
+        },
+        {
+          "nome": "Arrebentando em Nova York (1995)",
+          "descricao": "Arrebentando em Nova York (1995)",
+          "capa": "https://image.tmdb.org/t/p/w500/9Sk5pnCdu2Mm1SeaczRj0yEVH9I.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5012783.mp4"
+        },
+        {
+          "nome": "Baby Boy: O Dono da Rua (2001)",
+          "descricao": "Baby Boy: O Dono da Rua (2001)",
+          "capa": "https://image.tmdb.org/t/p/w500/9dcic3zV5Gq6BQ1Et696qBtp9Xg.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4842114.mp4"
+        },
+        {
+          "nome": "Chumbo Grosso (2007)",
+          "descricao": "Chumbo Grosso (2007)",
+          "capa": "https://image.tmdb.org/t/p/w500/bqT6jMz8J7vhZo7lMd6q5d8ijjd.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5012784.mp4"
+        },
+        {
+          "nome": "O Assassino do Alfabeto (2008)",
+          "descricao": "O Assassino do Alfabeto (2008)",
+          "capa": "https://image.tmdb.org/t/p/w500/z72oSZaoqyO3rBCoVW58tLw17I2.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4842115.mp4"
+        },
+        {
+          "nome": "Jack Reacher: O Último Tiro (2012)",
+          "descricao": "Jack Reacher: O Último Tiro (2012)",
+          "capa": "https://image.tmdb.org/t/p/w500/2goq6l3nQTHD7rlR52fnMviwlaY.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4842116.mp4"
+        },
+        {
+          "nome": "Costa Partida (2013)",
+          "descricao": "Costa Partida (2013)",
+          "capa": "https://image.tmdb.org/t/p/w500/g4lyGgJnlkrVhWeFYPIRzAfG15c.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5014048.mp4"
+        },
+        {
+          "nome": "Chappie (2015)",
+          "descricao": "Chappie (2015)",
+          "capa": "https://image.tmdb.org/t/p/w500/cg93jYwHiDVkesAkllPfeiO6brm.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4842117.mp4"
+        },
+        {
+          "nome": "We Still Steal the Old Way (2017)",
+          "descricao": "We Still Steal the Old Way (2017)",
+          "capa": "https://image.tmdb.org/t/p/w500/5X6nNscyG0SFgTiCxkZTf7zg3Cj.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772763.mp4"
+        },
+        {
+          "nome": "Justiça Além do Sistema (2021)",
+          "descricao": "Justiça Além do Sistema (2021)",
+          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9ymJrovCopWJQC5ojNqFHEpFAbc.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4773091.mp4"
+        },
+        {
+          "nome": "Naked Singularity (2021)",
+          "descricao": "Naked Singularity (2021)",
+          "capa": "https://image.tmdb.org/t/p/w500/9ymJrovCopWJQC5ojNqFHEpFAbc.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4842118.mp4"
+        },
+        {
+          "nome": "Picture Perfect Lies (2021)",
+          "descricao": "Picture Perfect Lies (2021)",
+          "capa": "https://image.tmdb.org/t/p/w500/pRpZEWTAKi4x3MUcKjyR4dJ7Bq0.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772824.mp4"
+        },
+        {
+          "nome": "Den hemmelige kvinde (2026)",
+          "descricao": "Den hemmelige kvinde (2026)",
+          "capa": "https://image.tmdb.org/t/p/w500/3tlLGxQXY6Xqv3Wln8Y63tPhpeF.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772735.mp4"
         }
       ]
     }
