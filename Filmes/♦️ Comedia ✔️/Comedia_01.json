@@ -7,12 +7,6 @@
       "subAlbuns": [],
       "itens": [
         {
-          "nome": "#ComVocê: Volume: 1",
-          "descricao": "#ComVocê: Volume: 1",
-          "capa": "https://image.tmdb.org/t/p/w780/dEgBV4Tuo9jFZh7rFiQEbiY91sT.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771408.mp4"
-        },
-        {
           "nome": "#NUDES",
           "descricao": "#NUDES",
           "capa": "https://image.tmdb.org/t/p/w780/f463CTemzbWdAMYTYfkG5rnB2Wg.jpg",
@@ -25,232 +19,16 @@
           "url": "http://servidor/movie/{user}/{pass}/4771011.mp4"
         },
         {
-          "nome": "#REALITYHIGH",
-          "descricao": "#REALITYHIGH",
-          "capa": "http://ocvtab.info/images/wUXT3KEh6vjDzwYKiYWwdJNfZOW_big.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772282.mp4"
-        },
-        {
           "nome": "#Sem_Filtro - Noite Sangrenta",
           "descricao": "#Sem_Filtro - Noite Sangrenta",
           "capa": "https://image.tmdb.org/t/p/w780/hlIXhMYMjxhppv2EagLNXXey5H5.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4770542.mp4"
         },
         {
-          "nome": "2 Dias em Nova York",
-          "descricao": "2 Dias em Nova York",
-          "capa": "https://image.tmdb.org/t/p/w780/tK6G639JfQV36WRr9wTu1D9iZRg.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771565.mp4"
-        },
-        {
-          "nome": "2 Mais 2",
-          "descricao": "2 Mais 2",
-          "capa": "https://image.tmdb.org/t/p/w780/jxgabcAaSJfTrZodVDBPDKmU3Ei.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770642.mp4"
-        },
-        {
-          "nome": "2 Minutos de Fama",
-          "descricao": "2 Minutos de Fama",
-          "capa": "https://image.tmdb.org/t/p/w780/sz8JL8RF7DPmwSwMWs4Pw0taaDu.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772131.mp4"
-        },
-        {
-          "nome": "2 Pais",
-          "descricao": "2 Pais",
-          "capa": "https://image.tmdb.org/t/p/w780/3mJ7Qxfqwor8uVWdTXPnmvkgzDF.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770294.mp4"
-        },
-        {
-          "nome": "3 Dias com Meu Pai",
-          "descricao": "3 Dias com Meu Pai",
-          "capa": "https://image.tmdb.org/t/p/w780/yxoANMeq8YArGzhgB5lK7UdvIoM.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771255.mp4"
-        },
-        {
-          "nome": "3 Ninjas Contra Atacam",
-          "descricao": "3 Ninjas Contra Atacam",
-          "capa": "https://image.tmdb.org/t/p/w780/p0Sg52iqA6fAnWF35mmtUPxwOz5.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770690.mp4"
-        },
-        {
-          "nome": "3 Turcos e um Bebê",
-          "descricao": "3 Turcos e um Bebê",
-          "capa": "https://image.tmdb.org/t/p/w780/9w1OgDXR2GhHxJuFkAp4UD1Pzwk.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772033.mp4"
-        },
-        {
-          "nome": "4 Latas",
-          "descricao": "4 Latas",
-          "capa": "https://image.tmdb.org/t/p/w780/bqSdcFF4w8ZwgWZB3jNNTJNubBK.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772320.mp4"
-        },
-        {
-          "nome": "7 Dias para Vegas",
-          "descricao": "7 Dias para Vegas",
-          "capa": "https://image.tmdb.org/t/p/w780/mklFTp3zDlQvZVrURvSrlANIAhs.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771131.mp4"
-        },
-        {
-          "nome": "7 Mulheres e Um Mistério",
-          "descricao": "7 Mulheres e Um Mistério",
-          "capa": "https://image.tmdb.org/t/p/w780/1FHo1tTKMWGwv9gxXASWhkctuC3.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771305.mp4"
-        },
-        {
-          "nome": "7 Verões",
-          "descricao": "7 Verões",
-          "capa": "https://image.tmdb.org/t/p/w780/rpGycmdDlqhCduDXPN2af6LbWKN.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770504.mp4"
-        },
-        {
-          "nome": "8 Mulheres e 1 Segredo",
-          "descricao": "8 Mulheres e 1 Segredo",
-          "capa": ".",
-          "url": "http://servidor/movie/{user}/{pass}/4842061.mp4"
-        },
-        {
-          "nome": "10 Anos de Pura Amizade",
-          "descricao": "10 Anos de Pura Amizade",
-          "capa": "https://image.tmdb.org/t/p/w780/mxHwFDH0HlAZjVAnX0gd619Bahk.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772730.mp4"
-        },
-        {
-          "nome": "10 Coisas que Deveríamos Fazer Antes de nos Separar",
-          "descricao": "10 Coisas que Deveríamos Fazer Antes de nos Separar",
-          "capa": "https://image.tmdb.org/t/p/w780/bS1rZqjcvk3WPCXVBgHeDY6FVRC.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772130.mp4"
-        },
-        {
-          "nome": "10 Coisas que Eu Odeio em Voce",
-          "descricao": "10 Coisas que Eu Odeio em Voce",
-          "capa": "https://image.tmdb.org/t/p/w780/lRy6impzDHOqTX3A2T5dxI6Lwfu.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772729.mp4"
-        },
-        {
-          "nome": "17 Outra Vez",
-          "descricao": "17 Outra Vez",
-          "capa": "https://image.tmdb.org/t/p/w780/1nYYLgmwm4yK29ircaEGKXwXNj3.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772728.mp4"
-        },
-        {
-          "nome": "19 Outra Vez",
-          "descricao": "19 Outra Vez",
-          "capa": "https://image.tmdb.org/t/p/w780/NAarJ6i1OJ4aEQKuM6Kw43i2nT.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770054.mp4"
-        },
-        {
-          "nome": "20 Anos Mais Jovem",
-          "descricao": "20 Anos Mais Jovem",
-          "capa": "https://image.tmdb.org/t/p/w780/p76zH1ie5ts1F5ePlMAw4zwuQoy.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772727.mp4"
-        },
-        {
-          "nome": "27 Noites",
-          "descricao": "27 Noites",
-          "capa": "https://image.tmdb.org/t/p/w780/fo2MUxHn8sTaNYldpBCd5Q4Nu1y.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770485.mp4"
-        },
-        {
-          "nome": "28 Dias",
-          "descricao": "28 Dias",
-          "capa": "https://image.tmdb.org/t/p/w780/1jorzJKw23wvIjb914O0wDa5Mkg.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770328.mp4"
-        },
-        {
-          "nome": "30 Noites com a Minha Ex",
-          "descricao": "30 Noites com a Minha Ex",
-          "capa": "https://image.tmdb.org/t/p/w780/9GUOSsdQrchL57N4HTAncDEWxKO.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771272.mp4"
-        },
-        {
-          "nome": "45 do Segundo Tempo",
-          "descricao": "45 do Segundo Tempo",
-          "capa": "https://image.tmdb.org/t/p/w780/25V0BtsMEndxOVTzVU9xMHCgLLR.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771346.mp4"
-        },
-        {
-          "nome": "50 Km Por Hora",
-          "descricao": "50 Km Por Hora",
-          "capa": "https://image.tmdb.org/t/p/w780/kor8kbvxCausosbGENtUUV5N4SG.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770900.mp4"
-        },
-        {
-          "nome": "50%",
-          "descricao": "50%",
-          "capa": "https://image.tmdb.org/t/p/w780/8kTpREFwHiBZx9dIzBKVAveZa5h.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771165.mp4"
-        },
-        {
-          "nome": "53 Domingos",
-          "descricao": "53 Domingos",
-          "capa": "https://image.tmdb.org/t/p/w780/rL6GKuOAPUEGk0hqeY9sLRJTPWE.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770254.mp4"
-        },
-        {
-          "nome": "70 é Apenas um Número",
-          "descricao": "70 é Apenas um Número",
-          "capa": "https://image.tmdb.org/t/p/w780/v9xe53U3h9sVbTGk6y6fdQe5G4z.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770667.mp4"
-        },
-        {
-          "nome": "72 Horas em Miami",
-          "descricao": "72 Horas em Miami",
-          "capa": "https://image.tmdb.org/t/p/w780/vLSogm0b4KokW3qLKEjZ6JwyCJ0.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770025.mp4"
-        },
-        {
-          "nome": "80 For Brady: Quatro Amigas e Uma Paixão",
-          "descricao": "80 For Brady: Quatro Amigas e Uma Paixão",
-          "capa": "https://image.tmdb.org/t/p/w780/sZBOc7sXmK618zujlxaiyLTq2e0.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771249.mp4"
-        },
-        {
-          "nome": "100 Coisas",
-          "descricao": "100 Coisas",
-          "capa": "https://image.tmdb.org/t/p/w780/9PWSRATzT9Bu27BhqsIqMp7LcqS.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772237.mp4"
-        },
-        {
-          "nome": "100 Garotas",
-          "descricao": "100 Garotas",
-          "capa": "https://image.tmdb.org/t/p/w780/nUUbGnf0C0fPromULczpKXiAvPq.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771590.mp4"
-        },
-        {
-          "nome": "100 Medos",
-          "descricao": "100 Medos",
-          "capa": "https://image.tmdb.org/t/p/w780/6RTZ5w0ZSal4pvy8vE4gZOPyhk9.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771356.mp4"
-        },
-        {
-          "nome": "100 Metros",
-          "descricao": "100 Metros",
-          "capa": "https://image.tmdb.org/t/p/w780/xONHMx9skbDotapUuRMOj9huXTq.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770586.mp4"
-        },
-        {
-          "nome": "101 Dálmatas",
-          "descricao": "101 Dálmatas",
-          "capa": "https://image.tmdb.org/t/p/w780/aq0MURghFbEKgHYGWyurtuwGzdx.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770763.mp4"
-        },
-        {
-          "nome": "500 Dias com ela",
-          "descricao": "500 Dias com ela",
-          "capa": "https://image.tmdb.org/t/p/w780/lYA0g5vS43u9fqzoqOhA2sKwi0z.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772726.mp4"
-        },
-        {
           "nome": "A Agenda Secreta do Meu Namorado",
           "descricao": "A Agenda Secreta do Meu Namorado",
           "capa": "https://image.tmdb.org/t/p/w780/8wPc8GqgPyG0I9o1V6W0Kh22LhY.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4771630.mp4"
-        },
-        {
-          "nome": "a Amizade",
-          "descricao": "a Amizade",
-          "capa": "https://image.tmdb.org/t/p/w780/r8B4RQr40OlimrJa3Bt04asBRFI.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770306.mp4"
         },
         {
           "nome": "A Arte da Autodefesa",
@@ -275,18 +53,6 @@
           "descricao": "A Aventura da Minha Vida",
           "capa": "https://image.tmdb.org/t/p/w780/ug5Tf2beCLfaA97TZad8gHu7E2.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4771014.mp4"
-        },
-        {
-          "nome": "A Barraca do Beijo 2",
-          "descricao": "A Barraca do Beijo 2",
-          "capa": "https://image.tmdb.org/t/p/w780/70lUUh0XhpPXU0RQlBRfJlEUmB.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772104.mp4"
-        },
-        {
-          "nome": "A Barraca do Beijo 3",
-          "descricao": "A Barraca do Beijo 3",
-          "capa": "https://image.tmdb.org/t/p/w780/eqK1FjjTcZ84Yo4ae7Vq7E8rsIo.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771754.mp4"
         },
         {
           "nome": "A Batalha da Ilha Wallis",
@@ -343,16 +109,16 @@
           "url": "http://servidor/movie/{user}/{pass}/4771628.mp4"
         },
         {
-          "nome": "A Casa Caiu Um Cassino na Vizinhanca",
-          "descricao": "A Casa Caiu Um Cassino na Vizinhanca",
-          "capa": "https://image.tmdb.org/t/p/w780/wylaeJPrbD7o66cralfREtrfeZQ.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772724.mp4"
-        },
-        {
           "nome": "A Casa Caiu",
           "descricao": "A Casa Caiu",
           "capa": "https://image.tmdb.org/t/p/w780/i80FjKCtfMKNhH119uoc2E5gDwY.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4771210.mp4"
+        },
+        {
+          "nome": "A Casa Caiu Um Cassino na Vizinhanca",
+          "descricao": "A Casa Caiu Um Cassino na Vizinhanca",
+          "capa": "https://image.tmdb.org/t/p/w780/wylaeJPrbD7o66cralfREtrfeZQ.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772724.mp4"
         },
         {
           "nome": "A Casa Caiu: Um Cassino na Vizinhança",
@@ -415,16 +181,16 @@
           "url": "http://servidor/movie/{user}/{pass}/4772259.mp4"
         },
         {
+          "nome": "A Costa Rican Wedding",
+          "descricao": "A Costa Rican Wedding",
+          "capa": "https://image.tmdb.org/t/p/w780/knKhFVyhttpBbM96D2rYQCGWAbn.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4770167.mp4"
+        },
+        {
           "nome": "A Costela de Adão",
           "descricao": "A Costela de Adão",
           "capa": "https://image.tmdb.org/t/p/w780/k9gT6d2sDT9Jd4dvzHowTt3l6Zg.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4769994.mp4"
-        },
-        {
-          "nome": "A Creche do Papai 3",
-          "descricao": "A Creche do Papai 3",
-          "capa": "https://image.tmdb.org/t/p/w780/5pJZpezKjGq0F9fhZn6CSO344Y0.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772191.mp4"
         },
         {
           "nome": "A Creche do Papai",
@@ -493,40 +259,22 @@
           "url": "http://servidor/movie/{user}/{pass}/4772720.mp4"
         },
         {
-          "nome": "A Escolha Perfeita 1",
-          "descricao": "A Escolha Perfeita 1",
-          "capa": "https://image.tmdb.org/t/p/w780/pRpCQyiylNYcCzyyYHUCyf4yLm6.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772719.mp4"
-        },
-        {
-          "nome": "A Escolha Perfeita 2",
-          "descricao": "A Escolha Perfeita 2",
-          "capa": "https://image.tmdb.org/t/p/w780/qHPcO7Ybp7s2Gg359UMdASGGUir.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772718.mp4"
-        },
-        {
-          "nome": "A Escolha Perfeita 3",
-          "descricao": "A Escolha Perfeita 3",
-          "capa": "https://image.tmdb.org/t/p/w780/3PqsJb2h2Uu4ymo0yj130IxbF6S.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772717.mp4"
-        },
-        {
           "nome": "A Estação da Alegria",
           "descricao": "A Estação da Alegria",
           "capa": "https://image.tmdb.org/t/p/w780/8QkNOItJNy0mFwpMJIac9VGbgt9.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4771367.mp4"
         },
         {
-          "nome": "A Extraordinária Garota Chamada Estrela em Hollywood",
-          "descricao": "A Extraordinária Garota Chamada Estrela em Hollywood",
-          "capa": "https://image.tmdb.org/t/p/w780/2h5C9SDYM3hk2xDJQZP0SKSVVZT.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771436.mp4"
-        },
-        {
           "nome": "A Extraordinária Garota Chamada Estrela",
           "descricao": "A Extraordinária Garota Chamada Estrela",
           "capa": "https://image.tmdb.org/t/p/w780/zYvD1TZfGF2RHe1078MULl78nsV.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4772179.mp4"
+        },
+        {
+          "nome": "A Extraordinária Garota Chamada Estrela em Hollywood",
+          "descricao": "A Extraordinária Garota Chamada Estrela em Hollywood",
+          "capa": "https://image.tmdb.org/t/p/w780/2h5C9SDYM3hk2xDJQZP0SKSVVZT.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4771436.mp4"
         },
         {
           "nome": "A Extraordinaria Jornada do Faquir",
@@ -557,12 +305,6 @@
           "descricao": "A Família McMullen",
           "capa": "https://image.tmdb.org/t/p/w780/7DB9uAse9ST0u1opoU2ufDpYMSe.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4770398.mp4"
-        },
-        {
-          "nome": "A Família Noel 3",
-          "descricao": "A Família Noel 3",
-          "capa": "https://image.tmdb.org/t/p/w780/fhARqtq7lAdahwGgTPMVWmpd5LG.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771097.mp4"
         },
         {
           "nome": "A Família Perfeita",
@@ -673,12 +415,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4770338.mp4"
         },
         {
-          "nome": "A Garota Perfeita (2017)",
-          "descricao": "A Garota Perfeita (2017)",
-          "capa": "https://image.tmdb.org/t/p/w500/yXVvLAG6APpxJhBC2DzQ3mNG7Vx.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4842046.mp4"
-        },
-        {
           "nome": "A Good Person",
           "descricao": "A Good Person",
           "capa": "https://image.tmdb.org/t/p/w780/1e6DWnkE1xsQ7glX6KfA49G6zKt.jpg",
@@ -697,12 +433,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4771567.mp4"
         },
         {
-          "nome": "A Grande Corrida",
-          "descricao": "A Grande Corrida",
-          "capa": "https://image.tmdb.org/t/p/w780/3cfibtbTGjeEwHsyi5jenL8Q5GB.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770666.mp4"
-        },
-        {
           "nome": "A Grande Dama do Cinema",
           "descricao": "A Grande Dama do Cinema",
           "capa": "https://image.tmdb.org/t/p/w780/znga6x4bwMYfwU8sFS4FrUGnfnb.jpg",
@@ -719,18 +449,6 @@
           "descricao": "A Grande Luta",
           "capa": "https://image.tmdb.org/t/p/w780/kHu4DhathGTdrjoJHHdPEB1Oumi.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4772160.mp4"
-        },
-        {
-          "nome": "A Greve das Camareiras",
-          "descricao": "A Greve das Camareiras",
-          "capa": "https://image.tmdb.org/t/p/w780/aMBJOw4TxBJCrqPqEhGbmpyMgzG.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770275.mp4"
-        },
-        {
-          "nome": "A Guerra do Hambúrguer 2",
-          "descricao": "A Guerra do Hambúrguer 2",
-          "capa": "https://image.tmdb.org/t/p/w780/jfJg5ATZDYlS9VvBeSuRwXOmgqZ.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771026.mp4"
         },
         {
           "nome": "A Guerra do Hambúrguer",
@@ -769,18 +487,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4770445.mp4"
         },
         {
-          "nome": "A Hora do Rush 2",
-          "descricao": "A Hora do Rush 2",
-          "capa": "https://image.tmdb.org/t/p/w780/q8tqJRz8MQ5CS0gtlVB1CH12Wvv.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772714.mp4"
-        },
-        {
-          "nome": "A Hora do Rush 3",
-          "descricao": "A Hora do Rush 3",
-          "capa": "https://image.tmdb.org/t/p/w780/15tifAGNBdy4cLKDXKD2Iam8OkM.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772713.mp4"
-        },
-        {
           "nome": "A Hora do Rush",
           "descricao": "A Hora do Rush",
           "capa": "https://image.tmdb.org/t/p/w780/sdzr7YU2fPoTwjfsO4gN7ri0S5e.jpg",
@@ -799,16 +505,16 @@
           "url": "http://servidor/movie/{user}/{pass}/4772043.mp4"
         },
         {
-          "nome": "A Incrível História de Henry Sugar e Outros Três Contos",
-          "descricao": "A Incrível História de Henry Sugar e Outros Três Contos",
-          "capa": "https://image.tmdb.org/t/p/w780/8gBOtLTs0GNMEZnisAK132o5V67.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770558.mp4"
-        },
-        {
           "nome": "A Incrível História de Henry Sugar",
           "descricao": "A Incrível História de Henry Sugar",
           "capa": "https://image.tmdb.org/t/p/w780/azRL9bmByicPRzP0ljDNzFCwyUX.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4771127.mp4"
+        },
+        {
+          "nome": "A Incrível História de Henry Sugar e Outros Três Contos",
+          "descricao": "A Incrível História de Henry Sugar e Outros Três Contos",
+          "capa": "https://image.tmdb.org/t/p/w780/8gBOtLTs0GNMEZnisAK132o5V67.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4770558.mp4"
         },
         {
           "nome": "A Incrível Mulher Que Encolheu",
@@ -821,12 +527,6 @@
           "descricao": "A Indefectível Missão de Renildo Salvador",
           "capa": "https://image.tmdb.org/t/p/w780/lntQIIhGVrvt3KiPpFtyqiRg15A.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4771019.mp4"
-        },
-        {
-          "nome": "A Influenciadora",
-          "descricao": "A Influenciadora",
-          "capa": "https://image.tmdb.org/t/p/w780/mpBHwg365CHxp9O1uhlyUan6pnT.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771048.mp4"
         },
         {
           "nome": "A Informante",
@@ -851,12 +551,6 @@
           "descricao": "A Irmã do Noivo",
           "capa": "https://image.tmdb.org/t/p/w780/o1MEh4nfjUwa6q4GoDA2Kz32OIH.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4771851.mp4"
-        },
-        {
-          "nome": "A Jornada de Joy (2022)",
-          "descricao": "A Jornada de Joy (2022)",
-          "capa": "https://image.tmdb.org/t/p/w500/haZn1iN3QPEE3hS8MtMOqjxOHJf.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4842045.mp4"
         },
         {
           "nome": "A Jornada de Vivo",
@@ -931,12 +625,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4771001.mp4"
         },
         {
-          "nome": "A Megera Domada 2",
-          "descricao": "A Megera Domada 2",
-          "capa": "https://image.tmdb.org/t/p/w780/k00QQRSHFbz1miYda8QxclXLAyk.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771059.mp4"
-        },
-        {
           "nome": "A Megera Domada",
           "descricao": "A Megera Domada",
           "capa": "https://image.tmdb.org/t/p/w780/murrfrqgaetHayjBmA0V1SMFFyh.jpg",
@@ -1007,6 +695,12 @@
           "descricao": "A Mulher Faz o Homem",
           "capa": "https://image.tmdb.org/t/p/w780/PtXGsDjqys9RytZp8JoabKEwiS.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4770225.mp4"
+        },
+        {
+          "nome": "A Mulher Mais Rica do Mundo",
+          "descricao": "A Mulher Mais Rica do Mundo",
+          "capa": "https://image.tmdb.org/t/p/w780/kYQ7nDESAkYR08RSz4PQe7J0YlO.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4770165.mp4"
         },
         {
           "nome": "A Múmia",
@@ -1135,12 +829,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4771663.mp4"
         },
         {
-          "nome": "A Ressaca 2",
-          "descricao": "A Ressaca 2",
-          "capa": "https://image.tmdb.org/t/p/w780/4yjaqVdYnxLjUY9EuEX7ubUeVtp.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771331.mp4"
-        },
-        {
           "nome": "A Ressaca",
           "descricao": "A Ressaca",
           "capa": "https://image.tmdb.org/t/p/w780/iH0siCuPLBLFGrN4no4Egfwpwx.jpg",
@@ -1243,12 +931,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4770950.mp4"
         },
         {
-          "nome": "A Última Festa de Solteiro",
-          "descricao": "A Última Festa de Solteiro",
-          "capa": "https://image.tmdb.org/t/p/w780/1Q6C5GJMcOmzP9ACfZSxjM07SJU.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770657.mp4"
-        },
-        {
           "nome": "A Última Gargalhada",
           "descricao": "A Última Gargalhada",
           "capa": "https://image.tmdb.org/t/p/w780/rXfZ7zacGNdtf1N44VzmE8CmrWy.jpg",
@@ -1261,16 +943,16 @@
           "url": "http://servidor/movie/{user}/{pass}/4770589.mp4"
         },
         {
-          "nome": "A Última Noite de Bóris Grushenko",
-          "descricao": "A Última Noite de Bóris Grushenko",
-          "capa": "https://image.tmdb.org/t/p/w780/bW8qPPsczIVm1yKHeddVrVEW8hd.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770197.mp4"
-        },
-        {
           "nome": "A Última Noite",
           "descricao": "A Última Noite",
           "capa": "https://image.tmdb.org/t/p/w780/fs6t3OWSPVT9taKZhBOG930JgRW.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4770356.mp4"
+        },
+        {
+          "nome": "A Última Noite de Bóris Grushenko",
+          "descricao": "A Última Noite de Bóris Grushenko",
+          "capa": "https://image.tmdb.org/t/p/w780/bW8qPPsczIVm1yKHeddVrVEW8hd.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4770197.mp4"
         },
         {
           "nome": "A Última Ressaca do Ano",
@@ -1333,12 +1015,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4770473.mp4"
         },
         {
-          "nome": "A Vingança dos Nerds 2: Os Nerds Saem de Férias",
-          "descricao": "A Vingança dos Nerds 2: Os Nerds Saem de Férias",
-          "capa": "https://image.tmdb.org/t/p/w780/z5mHAcMuxRr7QRfw643pY7O9xEK.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770780.mp4"
-        },
-        {
           "nome": "A Vingança dos Nerds",
           "descricao": "A Vingança dos Nerds",
           "capa": "https://image.tmdb.org/t/p/w780/vwQEWLHtV77822u9fOK5CtuKrSu.jpg",
@@ -1379,12 +1055,6 @@
           "descricao": "ABC do Amor",
           "capa": "https://image.tmdb.org/t/p/w780/9BC3AqynC8nul1t40hLPF5ephb8.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4770052.mp4"
-        },
-        {
-          "nome": "Abestalhados 2",
-          "descricao": "Abestalhados 2",
-          "capa": "https://image.tmdb.org/t/p/w780/etUWISr3ybZ1Uv0xPIExB8V77TL.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771268.mp4"
         },
         {
           "nome": "Abracadabra",
@@ -1453,12 +1123,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4771264.mp4"
         },
         {
-          "nome": "Ace Ventura 2: Um Maluco na África",
-          "descricao": "Ace Ventura 2: Um Maluco na África",
-          "capa": "https://image.tmdb.org/t/p/w780/2TmlbjEQ6DFWI2YFrS4MTmgIWOs.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771986.mp4"
-        },
-        {
           "nome": "Ace Ventura: Um Detetive Diferente",
           "descricao": "Ace Ventura: Um Detetive Diferente",
           "capa": "https://image.tmdb.org/t/p/w780/xcxU6P1Yts1cugEKZg67IBtoh5J.jpg",
@@ -1495,10 +1159,28 @@
           "url": "http://servidor/movie/{user}/{pass}/4771689.mp4"
         },
         {
+          "nome": "Acorda, Leonard",
+          "descricao": "Acorda, Leonard",
+          "capa": "https://image.tmdb.org/t/p/w780/7W9GUzvqIv6qnWPynb8WfmEBKFJ.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4770051.mp4"
+        },
+        {
           "nome": "Adam e Seus Clones",
           "descricao": "Adam e Seus Clones",
           "capa": "https://image.tmdb.org/t/p/w780/mmqV1kSZ0ycLYJ1lGwEsC4sO8pI.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4771996.mp4"
+        },
+        {
+          "nome": "Adeus, Idiotas",
+          "descricao": "Adeus, Idiotas",
+          "capa": "https://image.tmdb.org/t/p/w780/gCd2QrRblOqAynklIjKskDenv8J.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4771441.mp4"
+        },
+        {
+          "nome": "Adeus, Paris",
+          "descricao": "Adeus, Paris",
+          "capa": "https://image.tmdb.org/t/p/w780/oD25U6BtXR0DZAdd7RsJyq9Nzqk.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4770762.mp4"
         },
         {
           "nome": "Adivinhe Quem Vem para o Natal",
@@ -1525,22 +1207,10 @@
           "url": "http://servidor/movie/{user}/{pass}/4770214.mp4"
         },
         {
-          "nome": "Agente 86",
-          "descricao": "Agente 86",
-          "capa": "https://image.tmdb.org/t/p/w780/cXSsrlaR5nEtnO86TaOjBrF0A5K.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772703.mp4"
-        },
-        {
           "nome": "Agente Mirim",
           "descricao": "Agente Mirim",
           "capa": "https://image.tmdb.org/t/p/w780/xPT8BftMAQtFjSiv6eeU1Y5N7h0.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4771929.mp4"
-        },
-        {
-          "nome": "Agente Secreto Primata",
-          "descricao": "Agente Secreto Primata",
-          "capa": "https://image.tmdb.org/t/p/w780/je8TdtUx9GGwDISihLHElwpnklT.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771049.mp4"
         },
         {
           "nome": "Agente Z: Mistério no Zoo",
@@ -1559,6 +1229,12 @@
           "descricao": "Agradecimento e Desculpas",
           "capa": "https://image.tmdb.org/t/p/w780/24WSZJyiQbLuH1esYnVhJOvQXNx.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4771050.mp4"
+        },
+        {
+          "nome": "Ah, a Amizade",
+          "descricao": "Ah, a Amizade",
+          "capa": "https://image.tmdb.org/t/p/w780/r8B4RQr40OlimrJa3Bt04asBRFI.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4770306.mp4"
         },
         {
           "nome": "Aí Você Apareceu",
@@ -1591,12 +1267,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4770265.mp4"
         },
         {
-          "nome": "Alberto",
-          "descricao": "Alberto",
-          "capa": "https://image.tmdb.org/t/p/w780/zh7dmSa6qTC65PlAi2Mt1vF3Rvp.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771596.mp4"
-        },
-        {
           "nome": "Álbum de Família",
           "descricao": "Álbum de Família",
           "capa": "https://image.tmdb.org/t/p/w780/ibWW2YJpRJzUrndO3Qdt8CLzodj.jpg",
@@ -1613,6 +1283,12 @@
           "descricao": "Alerta! Temporada de Tubarões",
           "capa": "https://image.tmdb.org/t/p/w780/pODSiR9nguBXoB6iW0Qjz1LiuD0.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4771256.mp4"
+        },
+        {
+          "nome": "Alexandre e a Viagem Terrível, Horrível, Espantosa e Horrorosa",
+          "descricao": "Alexandre e a Viagem Terrível, Horrível, Espantosa e Horrorosa",
+          "capa": "https://image.tmdb.org/t/p/w780/6tkZERPpbqMzAuGu2YMLC8V4wSP.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4770754.mp4"
         },
         {
           "nome": "Alfazema",
@@ -1649,12 +1325,6 @@
           "descricao": "Algumas Garotas",
           "capa": "https://image.tmdb.org/t/p/w780/ozz4epRp9QMxZx8Uj5BQl8rhveb.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4771542.mp4"
-        },
-        {
-          "nome": "Alibi.com 2",
-          "descricao": "Alibi.com 2",
-          "capa": "https://image.tmdb.org/t/p/w780/u2IgcRl1q5iDoag5xBYR4q51gJW.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770533.mp4"
         },
         {
           "nome": "Álibi.com",
@@ -1705,18 +1375,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4770578.mp4"
         },
         {
-          "nome": "Alvin e os Esquilos 2",
-          "descricao": "Alvin e os Esquilos 2",
-          "capa": "https://image.tmdb.org/t/p/w780/9L9Cgl6VUlHrnjcJCBj0S338Kuo.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772702.mp4"
-        },
-        {
-          "nome": "Alvin e os Esquilos 3",
-          "descricao": "Alvin e os Esquilos 3",
-          "capa": "https://image.tmdb.org/t/p/w780/1yk43x6M0PAq7tVsksOIcWi9k3Y.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772701.mp4"
-        },
-        {
           "nome": "Alvin e os Esquilos: Na Estrada",
           "descricao": "Alvin e os Esquilos: Na Estrada",
           "capa": "https://image.tmdb.org/t/p/w780/1XuMjOFkfSpMz0ID6SSG2ISawVP.jpg",
@@ -1745,18 +1403,6 @@
           "descricao": "American Girl: Acampamento de Verão - Amigas Para Sempre",
           "capa": "https://image.tmdb.org/t/p/w780/wW4POEOgymLOnCNPSwNTBwflnqC.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4770084.mp4"
-        },
-        {
-          "nome": "American Pie 2 A Segunda Vez e Ainda Melhor",
-          "descricao": "American Pie 2 A Segunda Vez e Ainda Melhor",
-          "capa": "https://image.tmdb.org/t/p/w780/kjeavq1VD0ZRBmt2QVFfZlS6ZaG.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772699.mp4"
-        },
-        {
-          "nome": "American Pie 3 O Casamento",
-          "descricao": "American Pie 3 O Casamento",
-          "capa": "https://image.tmdb.org/t/p/w780/uG1eEKdLIq8Lxlq9AQMtdYQ4rk0.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772698.mp4"
         },
         {
           "nome": "American Pie A Primeira Vez e Inesquecivel",
@@ -1807,12 +1453,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4769966.mp4"
         },
         {
-          "nome": "Amigos Até A Morte (2023)",
-          "descricao": "Amigos Até A Morte (2023)",
-          "capa": "https://image.tmdb.org/t/p/w500/dkmpODg4OaSXzjvbehLrozQipsG.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4842041.mp4"
-        },
-        {
           "nome": "Amigos Muito Íntimos",
           "descricao": "Amigos Muito Íntimos",
           "capa": "https://image.tmdb.org/t/p/w780/f4rhdBkENXlvkRAOMvHSJ9REYD0.jpg",
@@ -1825,22 +1465,10 @@
           "url": "http://servidor/movie/{user}/{pass}/4772382.mp4"
         },
         {
-          "nome": "Amizade de Férias 2",
-          "descricao": "Amizade de Férias 2",
-          "capa": "https://image.tmdb.org/t/p/w780/elNIbW6KvJ9ZzUdFLphJ3t8G809.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771154.mp4"
-        },
-        {
           "nome": "Amizade de Férias",
           "descricao": "Amizade de Férias",
           "capa": "https://image.tmdb.org/t/p/w780/2IOAGHxkLSDTfdoCxqNiO1pVi4m.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4771715.mp4"
-        },
-        {
-          "nome": "Amizade e Maternidade",
-          "descricao": "Amizade e Maternidade",
-          "capa": "https://image.tmdb.org/t/p/w780/uWeruhxT8vKSxiOfTg9BsBLEcVy.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771070.mp4"
         },
         {
           "nome": "Amizade Tóxica",
@@ -1945,12 +1573,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4771234.mp4"
         },
         {
-          "nome": "Amor en polvo",
-          "descricao": "Amor en polvo",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/j1HciMLzAhR9iLsDmMN6kWA2mOQ.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771341.mp4"
-        },
-        {
           "nome": "Amor Inesperado",
           "descricao": "Amor Inesperado",
           "capa": "https://image.tmdb.org/t/p/w780/tUJSJvFPdwe1i0OCRC2QCvikP1B.jpg",
@@ -1975,10 +1597,10 @@
           "url": "http://servidor/movie/{user}/{pass}/4770250.mp4"
         },
         {
-          "nome": "Amor",
-          "descricao": "Amor",
-          "capa": "https://image.tmdb.org/t/p/w780/8FE48IbmPliyvrQd9jrCHGHl6e0.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771318.mp4"
+          "nome": "Amor, Casamentos e Outros Desastres",
+          "descricao": "Amor, Casamentos e Outros Desastres",
+          "capa": "https://image.tmdb.org/t/p/w780/lt4xvo3V6mn6wJHiFm88syQTdn7.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4771678.mp4"
         },
         {
           "nome": "Amor²",
@@ -2023,22 +1645,10 @@
           "url": "http://servidor/movie/{user}/{pass}/4770202.mp4"
         },
         {
-          "nome": "Anjos Da Lei 2",
-          "descricao": "Anjos Da Lei 2",
-          "capa": "https://image.tmdb.org/t/p/w780/x6WSL1FmxCswB08Vkz19yoXs56l.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772692.mp4"
-        },
-        {
           "nome": "Anjos da Lei",
           "descricao": "Anjos da Lei",
           "capa": "https://image.tmdb.org/t/p/w780/rVQmXioizm9bJJlYT03wEHU24h6.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4772691.mp4"
-        },
-        {
-          "nome": "Anjos da Noite Guerras de Sangue",
-          "descricao": "Anjos da Noite Guerras de Sangue",
-          "capa": "https://image.tmdb.org/t/p/w780/mM2D6fQFz3BjQaIHwqSniglD4iX.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770107.mp4"
         },
         {
           "nome": "Ano Um",
@@ -2047,22 +1657,10 @@
           "url": "http://servidor/movie/{user}/{pass}/4771898.mp4"
         },
         {
-          "nome": "Anos 90",
-          "descricao": "Anos 90",
-          "capa": "https://image.tmdb.org/t/p/w780/gTKHNZT3ntvwN8Sy6DzbUzuTdpt.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772301.mp4"
-        },
-        {
           "nome": "Antes de Partir",
           "descricao": "Antes de Partir",
           "capa": "https://image.tmdb.org/t/p/w780/ftlqKPFP9b5qeDo1Nj6YLpbP3mi.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4772690.mp4"
-        },
-        {
-          "nome": "Antes do Adeus",
-          "descricao": "Antes do Adeus",
-          "capa": "https://image.tmdb.org/t/p/w780/oqIvd15PZ1PBThulYlHgYgMvCim.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770658.mp4"
         },
         {
           "nome": "Antes Só do que Mal Casado",
@@ -2113,6 +1711,12 @@
           "url": "http://servidor/movie/{user}/{pass}/4772689.mp4"
         },
         {
+          "nome": "Apertem os Cintos, o Piloto Sumiu",
+          "descricao": "Apertem os Cintos, o Piloto Sumiu",
+          "capa": "https://image.tmdb.org/t/p/w780/7pPDjwmlNKhOui2CTuSZDBCmGZG.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4770686.mp4"
+        },
+        {
           "nome": "Aprendiz de Gigolô",
           "descricao": "Aprendiz de Gigolô",
           "capa": "https://image.tmdb.org/t/p/w780/8EH5DanGgU45oC6JuxKXoWgNRLB.jpg",
@@ -2137,16 +1741,16 @@
           "url": "http://servidor/movie/{user}/{pass}/4772313.mp4"
         },
         {
-          "nome": "Arizona Nunca Mais",
-          "descricao": "Arizona Nunca Mais",
-          "capa": "https://image.tmdb.org/t/p/w780/jasrpGKeMk19uOYBqlqF0aG8AGn.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770865.mp4"
-        },
-        {
           "nome": "Arizona",
           "descricao": "Arizona",
           "capa": "https://image.tmdb.org/t/p/w780/AcqXQms8AzkrTL22FbT9VKcjt7.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4772312.mp4"
+        },
+        {
+          "nome": "Arizona Nunca Mais",
+          "descricao": "Arizona Nunca Mais",
+          "capa": "https://image.tmdb.org/t/p/w780/jasrpGKeMk19uOYBqlqF0aG8AGn.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4770865.mp4"
         },
         {
           "nome": "Armadilhas do Amor",
@@ -2161,10 +1765,22 @@
           "url": "http://servidor/movie/{user}/{pass}/4772060.mp4"
         },
         {
+          "nome": "Arthur, o Milionário Irresistível",
+          "descricao": "Arthur, o Milionário Irresistível",
+          "capa": "https://image.tmdb.org/t/p/w780/ggWYKLNzj0vnfL9LlsQ2Kxrrusl.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4771639.mp4"
+        },
+        {
           "nome": "Artista do Desastre",
           "descricao": "Artista do Desastre",
           "capa": "https://image.tmdb.org/t/p/w780/mIu3lfpxwt5YprslsSjnU0nZj8y.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4772688.mp4"
+        },
+        {
+          "nome": "As apimentadas",
+          "descricao": "As apimentadas",
+          "capa": "https://image.tmdb.org/t/p/w780/jxU5QbhUq3b3yexhuk3jgZAJv6C.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772682.mp4"
         },
         {
           "nome": "As Apimentadas Desafio Mundial",
@@ -2179,16 +1795,16 @@
           "url": "http://servidor/movie/{user}/{pass}/4772686.mp4"
         },
         {
-          "nome": "As apimentadas",
-          "descricao": "As apimentadas",
-          "capa": "https://image.tmdb.org/t/p/w780/jxU5QbhUq3b3yexhuk3jgZAJv6C.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772682.mp4"
-        },
-        {
           "nome": "As Apimentadas: Ainda Mais Apimentadas",
           "descricao": "As Apimentadas: Ainda Mais Apimentadas",
           "capa": "https://image.tmdb.org/t/p/w780/w07oudoBu6CmhJKWdOS1GFj5o03.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4770609.mp4"
+        },
+        {
+          "nome": "As Aventuras de Agamenon, o Repórter",
+          "descricao": "As Aventuras de Agamenon, o Repórter",
+          "capa": "https://image.tmdb.org/t/p/w780/sA7eFsHAdlSwdqtbxuATV9QaOiL.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4771837.mp4"
         },
         {
           "nome": "As Aventuras de Huck Finn",
@@ -2233,778 +1849,418 @@
           "url": "http://servidor/movie/{user}/{pass}/4770213.mp4"
         },
         {
-          "nome": "As Aventuras do Pequeno Espião",
-          "descricao": "As Aventuras do Pequeno Espião",
-          "capa": "https://image.tmdb.org/t/p/w780/sIm4CgMqn52wWLTq25UbjhsM5As.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771041.mp4"
-        },
-        {
           "nome": "As Branquelas",
           "descricao": "As Branquelas",
           "capa": "https://image.tmdb.org/t/p/w780/aJZOcorpgloDLkPP6ED0t9sXjNu.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4772206.mp4"
         },
         {
-          "nome": "As Crônicas de Spiderwick",
-          "descricao": "As Crônicas de Spiderwick",
-          "capa": "https://image.tmdb.org/t/p/w780/7YABWxerZXH705J34qaUbvJLXVz.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770083.mp4"
+          "nome": "#ComVocê: Volume: 1",
+          "descricao": "#ComVocê: Volume: 1",
+          "capa": "https://image.tmdb.org/t/p/w780/dEgBV4Tuo9jFZh7rFiQEbiY91sT.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4771408.mp4"
         },
         {
-          "nome": "As Excluidas",
-          "descricao": "As Excluidas",
-          "capa": "https://image.tmdb.org/t/p/w780/eE7DFhPof4K3zQlJ7ku4VFrLaNE.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772685.mp4"
+          "nome": "A Escolha Perfeita 1",
+          "descricao": "A Escolha Perfeita 1",
+          "capa": "https://image.tmdb.org/t/p/w780/pRpCQyiylNYcCzyyYHUCyf4yLm6.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772719.mp4"
         },
         {
-          "nome": "As Fantásticas Aventuras de Spirou e Fantasio",
-          "descricao": "As Fantásticas Aventuras de Spirou e Fantasio",
-          "capa": "https://image.tmdb.org/t/p/w780/oiAbUWmxH6C5o9pvhBSbkwOnhnu.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772311.mp4"
+          "nome": "1 Dia, 2 Pais",
+          "descricao": "1 Dia, 2 Pais",
+          "capa": "https://image.tmdb.org/t/p/w780/3mJ7Qxfqwor8uVWdTXPnmvkgzDF.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4770294.mp4"
         },
         {
-          "nome": "As Ferias Da Minha Vida",
-          "descricao": "As Ferias Da Minha Vida",
-          "capa": "https://image.tmdb.org/t/p/w780/6MUuoq3acgsTxHSzJo9WThuURao.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772684.mp4"
+          "nome": "2 Dias em Nova York",
+          "descricao": "2 Dias em Nova York",
+          "capa": "https://image.tmdb.org/t/p/w780/tK6G639JfQV36WRr9wTu1D9iZRg.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4771565.mp4"
         },
         {
-          "nome": "As Férias de Mr. Bean",
-          "descricao": "As Férias de Mr. Bean",
-          "capa": "https://image.tmdb.org/t/p/w780/xzv9PbBGTQChXinU6bIPfz1cqPb.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771282.mp4"
+          "nome": "2 Mais 2",
+          "descricao": "2 Mais 2",
+          "capa": "https://image.tmdb.org/t/p/w780/jxgabcAaSJfTrZodVDBPDKmU3Ei.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4770642.mp4"
         },
         {
-          "nome": "As Garotinhas do Papai",
-          "descricao": "As Garotinhas do Papai",
-          "capa": "https://image.tmdb.org/t/p/w780/y1NbGbiejZVOiZkWa56IDznEsXs.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770845.mp4"
+          "nome": "2 Minutos de Fama",
+          "descricao": "2 Minutos de Fama",
+          "capa": "https://image.tmdb.org/t/p/w780/sz8JL8RF7DPmwSwMWs4Pw0taaDu.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772131.mp4"
         },
         {
-          "nome": "As Golpistas",
-          "descricao": "As Golpistas",
-          "capa": "https://image.tmdb.org/t/p/w780/kbgjEUhsCtb9cNM5sXY5mtItgtW.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772194.mp4"
+          "nome": "A Barraca do Beijo 2",
+          "descricao": "A Barraca do Beijo 2",
+          "capa": "https://image.tmdb.org/t/p/w780/70lUUh0XhpPXU0RQlBRfJlEUmB.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772104.mp4"
         },
         {
-          "nome": "As Grandes Aventuras de Pee-wee",
-          "descricao": "As Grandes Aventuras de Pee-wee",
-          "capa": "https://image.tmdb.org/t/p/w780/dwF82WRNRVwhLwA21aSAnMrUevc.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770450.mp4"
+          "nome": "A Escolha Perfeita 2",
+          "descricao": "A Escolha Perfeita 2",
+          "capa": "https://image.tmdb.org/t/p/w780/qHPcO7Ybp7s2Gg359UMdASGGUir.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772718.mp4"
         },
         {
-          "nome": "As Ladras",
-          "descricao": "As Ladras",
-          "capa": "https://image.tmdb.org/t/p/w780/wnLJ7nVObgbAD7cgF87XW1t9JT2.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771110.mp4"
+          "nome": "A Guerra do Hambúrguer 2",
+          "descricao": "A Guerra do Hambúrguer 2",
+          "capa": "https://image.tmdb.org/t/p/w780/jfJg5ATZDYlS9VvBeSuRwXOmgqZ.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4771026.mp4"
         },
         {
-          "nome": "As Loucuras de Dick & Jane",
-          "descricao": "As Loucuras de Dick & Jane",
-          "capa": "https://image.tmdb.org/t/p/w780/5g03eRFOILs4crO6vUCWehdzKto.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771038.mp4"
+          "nome": "A Hora do Rush 2",
+          "descricao": "A Hora do Rush 2",
+          "capa": "https://image.tmdb.org/t/p/w780/q8tqJRz8MQ5CS0gtlVB1CH12Wvv.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772714.mp4"
         },
         {
-          "nome": "As Loucuras de Rose",
-          "descricao": "As Loucuras de Rose",
-          "capa": "https://image.tmdb.org/t/p/w780/yCAjdSbjomrijDmYtSWSF6Wb58B.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772228.mp4"
+          "nome": "A Megera Domada 2",
+          "descricao": "A Megera Domada 2",
+          "capa": "https://image.tmdb.org/t/p/w780/k00QQRSHFbz1miYda8QxclXLAyk.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4771059.mp4"
         },
         {
-          "nome": "As Loucuras do Rei George",
-          "descricao": "As Loucuras do Rei George",
-          "capa": "https://image.tmdb.org/t/p/w780/wIxyWV9JBJTXbNkeovWs2wCboAF.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771585.mp4"
+          "nome": "A Ressaca 2",
+          "descricao": "A Ressaca 2",
+          "capa": "https://image.tmdb.org/t/p/w780/4yjaqVdYnxLjUY9EuEX7ubUeVtp.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4771331.mp4"
         },
         {
-          "nome": "As Melhores Coisas do Mundo",
-          "descricao": "As Melhores Coisas do Mundo",
-          "capa": "https://image.tmdb.org/t/p/w780/jdwlYFpObdJyCmib6oFEBblDpsu.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771866.mp4"
+          "nome": "A Vingança dos Nerds 2: Os Nerds Saem de Férias",
+          "descricao": "A Vingança dos Nerds 2: Os Nerds Saem de Férias",
+          "capa": "https://image.tmdb.org/t/p/w780/z5mHAcMuxRr7QRfw643pY7O9xEK.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4770780.mp4"
         },
         {
-          "nome": "As Melhores Semanas da Minha Vida",
-          "descricao": "As Melhores Semanas da Minha Vida",
-          "capa": "https://image.tmdb.org/t/p/w780/1TyeRAudiEQizibi0z0kGdbTSY3.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770874.mp4"
+          "nome": "Abestalhados 2",
+          "descricao": "Abestalhados 2",
+          "capa": "https://image.tmdb.org/t/p/w780/etUWISr3ybZ1Uv0xPIExB8V77TL.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4771268.mp4"
         },
         {
-          "nome": "As Metas de Jessica Darling",
-          "descricao": "As Metas de Jessica Darling",
-          "capa": "https://image.tmdb.org/t/p/w780/886ub4lnbhb9hxhgviiD9cmYeR7.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772250.mp4"
+          "nome": "Ace Ventura 2: Um Maluco na África",
+          "descricao": "Ace Ventura 2: Um Maluco na África",
+          "capa": "https://image.tmdb.org/t/p/w780/2TmlbjEQ6DFWI2YFrS4MTmgIWOs.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4771986.mp4"
         },
         {
-          "nome": "As Minas do Rei Salomao",
-          "descricao": "As Minas do Rei Salomao",
-          "capa": "https://image.tmdb.org/t/p/w780/u5kDbFZnXXrLXCUovsBdMYeNerv.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772683.mp4"
+          "nome": "Alibi.com 2",
+          "descricao": "Alibi.com 2",
+          "capa": "https://image.tmdb.org/t/p/w780/u2IgcRl1q5iDoag5xBYR4q51gJW.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4770533.mp4"
         },
         {
-          "nome": "As Novas Aventuras de Pippi Meia-Longa",
-          "descricao": "As Novas Aventuras de Pippi Meia-Longa",
-          "capa": "https://image.tmdb.org/t/p/w780/a9o3WEzGjr36YjqTnzuikxHvyET.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770072.mp4"
+          "nome": "Alvin e os Esquilos 2",
+          "descricao": "Alvin e os Esquilos 2",
+          "capa": "https://image.tmdb.org/t/p/w780/9L9Cgl6VUlHrnjcJCBj0S338Kuo.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772702.mp4"
         },
         {
-          "nome": "As Novas Aventuras do Fusca",
-          "descricao": "As Novas Aventuras do Fusca",
-          "capa": "https://image.tmdb.org/t/p/w780/2owUFcJsLJw7e6k6CliDRWkoGX4.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770383.mp4"
+          "nome": "American Pie 2 A Segunda Vez e Ainda Melhor",
+          "descricao": "American Pie 2 A Segunda Vez e Ainda Melhor",
+          "capa": "https://image.tmdb.org/t/p/w780/kjeavq1VD0ZRBmt2QVFfZlS6ZaG.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772699.mp4"
         },
         {
-          "nome": "As Ovelhas Detetives",
-          "descricao": "As Ovelhas Detetives",
-          "capa": "https://image.tmdb.org/t/p/w780/crW4rarCRUVRSRFy3Bufw8Mwf8l.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770088.mp4"
+          "nome": "Amizade de Férias 2",
+          "descricao": "Amizade de Férias 2",
+          "capa": "https://image.tmdb.org/t/p/w780/elNIbW6KvJ9ZzUdFLphJ3t8G809.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4771154.mp4"
         },
         {
-          "nome": "As Patricinhas de Beverly Hills",
-          "descricao": "As Patricinhas de Beverly Hills",
-          "capa": "https://image.tmdb.org/t/p/w780/sfgpINIXoGEUkA3n6k7of89bP9x.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771236.mp4"
+          "nome": "Anjos Da Lei 2",
+          "descricao": "Anjos Da Lei 2",
+          "capa": "https://image.tmdb.org/t/p/w780/x6WSL1FmxCswB08Vkz19yoXs56l.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772692.mp4"
         },
         {
-          "nome": "As Rainhas Da Torcida",
-          "descricao": "As Rainhas Da Torcida",
-          "capa": "https://image.tmdb.org/t/p/w780/5ddg3sSjzu0ofrgb9Tgvs35eWte.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772274.mp4"
+          "nome": "3 Dias com Meu Pai",
+          "descricao": "3 Dias com Meu Pai",
+          "capa": "https://image.tmdb.org/t/p/w780/yxoANMeq8YArGzhgB5lK7UdvIoM.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4771255.mp4"
         },
         {
-          "nome": "As Semanas Mágicas",
-          "descricao": "As Semanas Mágicas",
-          "capa": "https://image.tmdb.org/t/p/w780/4G83nVZiPyFTQ6KBnWhEdKr3mX2.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771209.mp4"
+          "nome": "3 Ninjas Contra Atacam",
+          "descricao": "3 Ninjas Contra Atacam",
+          "capa": "https://image.tmdb.org/t/p/w780/p0Sg52iqA6fAnWF35mmtUPxwOz5.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4770690.mp4"
         },
         {
-          "nome": "As Trambiqueiras",
-          "descricao": "As Trambiqueiras",
-          "capa": "https://image.tmdb.org/t/p/w780/ldo9MFJ2bmA5qKd4sbjUUzJUUa8.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771484.mp4"
+          "nome": "3 Turcos e um Bebê",
+          "descricao": "3 Turcos e um Bebê",
+          "capa": "https://image.tmdb.org/t/p/w780/9w1OgDXR2GhHxJuFkAp4UD1Pzwk.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772033.mp4"
         },
         {
-          "nome": "As Trapaceiras",
-          "descricao": "As Trapaceiras",
-          "capa": "https://image.tmdb.org/t/p/w780/x0CuE0YQw5knH8GRsG52uENfFW6.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772153.mp4"
+          "nome": "A Barraca do Beijo 3",
+          "descricao": "A Barraca do Beijo 3",
+          "capa": "https://image.tmdb.org/t/p/w780/eqK1FjjTcZ84Yo4ae7Vq7E8rsIo.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4771754.mp4"
         },
         {
-          "nome": "As Viagens de Gulliver",
-          "descricao": "As Viagens de Gulliver",
-          "capa": "https://image.tmdb.org/t/p/w780/9vosp0OZpmDEduY7qoxx7uZMGts.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771519.mp4"
+          "nome": "A Creche do Papai 3",
+          "descricao": "A Creche do Papai 3",
+          "capa": "https://image.tmdb.org/t/p/w780/5pJZpezKjGq0F9fhZn6CSO344Y0.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772191.mp4"
         },
         {
-          "nome": "As Vozes",
-          "descricao": "As Vozes",
-          "capa": "https://image.tmdb.org/t/p/w780/loPVim3CabZEBL0yjalsJttmYpW.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772267.mp4"
+          "nome": "A Escolha Perfeita 3",
+          "descricao": "A Escolha Perfeita 3",
+          "capa": "https://image.tmdb.org/t/p/w780/3PqsJb2h2Uu4ymo0yj130IxbF6S.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772717.mp4"
         },
         {
-          "nome": "Asciende",
-          "descricao": "Asciende",
-          "capa": "https://image.tmdb.org/t/p/w780/zpqCMNNpwnLK5jfylK2ijZ7LdCq.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770653.mp4"
+          "nome": "A Família Noel 3",
+          "descricao": "A Família Noel 3",
+          "capa": "https://image.tmdb.org/t/p/w780/fhARqtq7lAdahwGgTPMVWmpd5LG.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4771097.mp4"
         },
         {
-          "nome": "Assalto em Dose Dupla",
-          "descricao": "Assalto em Dose Dupla",
-          "capa": "https://image.tmdb.org/t/p/w780/gBd4dWEWlar5CZfuPdwFuxPH68F.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770970.mp4"
+          "nome": "A Hora do Rush 3",
+          "descricao": "A Hora do Rush 3",
+          "capa": "https://image.tmdb.org/t/p/w780/15tifAGNBdy4cLKDXKD2Iam8OkM.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772713.mp4"
         },
         {
-          "nome": "Assassinato de Elite",
-          "descricao": "Assassinato de Elite",
-          "capa": "https://image.tmdb.org/t/p/w780/wmFJKTkwNBEcz5R099ELCVLfFKb.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771006.mp4"
+          "nome": "Alvin e os Esquilos 3",
+          "descricao": "Alvin e os Esquilos 3",
+          "capa": "https://image.tmdb.org/t/p/w780/1yk43x6M0PAq7tVsksOIcWi9k3Y.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772701.mp4"
         },
         {
-          "nome": "Assim é a Vida",
-          "descricao": "Assim é a Vida",
-          "capa": "https://image.tmdb.org/t/p/w780/dJZpwgtQpy86s6TnUd6rGTDNUbU.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770382.mp4"
+          "nome": "American Pie 3 O Casamento",
+          "descricao": "American Pie 3 O Casamento",
+          "capa": "https://image.tmdb.org/t/p/w780/uG1eEKdLIq8Lxlq9AQMtdYQ4rk0.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772698.mp4"
         },
         {
-          "nome": "Assim na Tela Como no Céu",
-          "descricao": "Assim na Tela Como no Céu",
-          "capa": "https://image.tmdb.org/t/p/w780/2KaRMmmc7QE1dv2RKV1oZuv2fdz.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770502.mp4"
+          "nome": "4 Latas",
+          "descricao": "4 Latas",
+          "capa": "https://image.tmdb.org/t/p/w780/bqSdcFF4w8ZwgWZB3jNNTJNubBK.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772320.mp4"
         },
         {
-          "nome": "Asterix & Obelix: O Império do Meio",
-          "descricao": "Asterix & Obelix: O Império do Meio",
-          "capa": "https://image.tmdb.org/t/p/w780/1xPKYaZNIUwx4uaOK9tz28VYGdg.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771219.mp4"
+          "nome": "7 Dias para Vegas",
+          "descricao": "7 Dias para Vegas",
+          "capa": "https://image.tmdb.org/t/p/w780/mklFTp3zDlQvZVrURvSrlANIAhs.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4771131.mp4"
         },
         {
-          "nome": "Asterix e Obelix a Servico de Sua Majestade",
-          "descricao": "Asterix e Obelix a Servico de Sua Majestade",
-          "capa": "https://image.tmdb.org/t/p/w780/dXSvRYyY2SzMVP0uA9fjEIacvLD.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772681.mp4"
+          "nome": "7 Mulheres e Um Mistério",
+          "descricao": "7 Mulheres e Um Mistério",
+          "capa": "https://image.tmdb.org/t/p/w780/1FHo1tTKMWGwv9gxXASWhkctuC3.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4771305.mp4"
         },
         {
-          "nome": "Asteroid City",
-          "descricao": "Asteroid City",
-          "capa": "https://image.tmdb.org/t/p/w780/p96FGZyKF4wv6DOnQkw0loa5ZlN.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771121.mp4"
+          "nome": "7 Verões",
+          "descricao": "7 Verões",
+          "capa": "https://image.tmdb.org/t/p/w780/rpGycmdDlqhCduDXPN2af6LbWKN.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4770504.mp4"
         },
         {
-          "nome": "Até a Próxima Vez",
-          "descricao": "Até a Próxima Vez",
-          "capa": "https://image.tmdb.org/t/p/w780/3OEVTXt455NkA4X9slqeEn5Yz0n.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771483.mp4"
+          "nome": "10 Anos de Pura Amizade",
+          "descricao": "10 Anos de Pura Amizade",
+          "capa": "https://image.tmdb.org/t/p/w780/mxHwFDH0HlAZjVAnX0gd619Bahk.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772730.mp4"
         },
         {
-          "nome": "Até que a Gente te Separe",
-          "descricao": "Até que a Gente te Separe",
-          "capa": "https://image.tmdb.org/t/p/w780/gQdA3YhX1pTpoqr3rBrT5v2DqYl.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771129.mp4"
+          "nome": "10 Coisas que Deveríamos Fazer Antes de nos Separar",
+          "descricao": "10 Coisas que Deveríamos Fazer Antes de nos Separar",
+          "capa": "https://image.tmdb.org/t/p/w780/bS1rZqjcvk3WPCXVBgHeDY6FVRC.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772130.mp4"
         },
         {
-          "nome": "Ate que a Sorte nos Separe 2",
-          "descricao": "Ate que a Sorte nos Separe 2",
-          "capa": "https://image.tmdb.org/t/p/w780/DOmK1UXPulQWLj3xdArcHKGQ9C.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772678.mp4"
+          "nome": "10 Coisas que Eu Odeio em Voce",
+          "descricao": "10 Coisas que Eu Odeio em Voce",
+          "capa": "https://image.tmdb.org/t/p/w780/lRy6impzDHOqTX3A2T5dxI6Lwfu.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772729.mp4"
         },
         {
-          "nome": "Ate Que a Sorte nos Separe 3",
-          "descricao": "Ate Que a Sorte nos Separe 3",
-          "capa": "https://image.tmdb.org/t/p/w780/oStp9ynfr1dFKBrOSf7U8QYocgR.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772679.mp4"
+          "nome": "17 Outra Vez",
+          "descricao": "17 Outra Vez",
+          "capa": "https://image.tmdb.org/t/p/w780/1nYYLgmwm4yK29ircaEGKXwXNj3.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772728.mp4"
         },
         {
-          "nome": "Até que a Sorte nos Separe",
-          "descricao": "Até que a Sorte nos Separe",
-          "capa": "https://image.tmdb.org/t/p/w780/xAd1DeclHsJ0lnrizw4bTYivFqB.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772680.mp4"
+          "nome": "19 Outra Vez",
+          "descricao": "19 Outra Vez",
+          "capa": "https://image.tmdb.org/t/p/w780/NAarJ6i1OJ4aEQKuM6Kw43i2nT.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4770054.mp4"
         },
         {
-          "nome": "Até Que Amanheça",
-          "descricao": "Até Que Amanheça",
-          "capa": "https://image.tmdb.org/t/p/w780/fkGlkmmN5kpqM3RSa5v1hCnL6nG.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770146.mp4"
+          "nome": "20 Anos Mais Jovem",
+          "descricao": "20 Anos Mais Jovem",
+          "capa": "https://image.tmdb.org/t/p/w780/p76zH1ie5ts1F5ePlMAw4zwuQoy.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772727.mp4"
         },
         {
-          "nome": "Atlantis: O Retorno de Milo",
-          "descricao": "Atlantis: O Retorno de Milo",
-          "capa": "https://image.tmdb.org/t/p/w780/541LAj7Usd5SdgCuDCh0OnnJcmi.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4769922.mp4"
+          "nome": "22 Contra a Terra (2021)",
+          "descricao": "22 Contra a Terra (2021)",
+          "capa": "https://image.tmdb.org/t/p/w500/yXhjueyyNNrGinwM9WIxuwNqzbm.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5012750.mp4"
         },
         {
-          "nome": "Atração Mortal",
-          "descricao": "Atração Mortal",
-          "capa": "https://image.tmdb.org/t/p/w780/26hHvhqtn3uZICfflPqOD1WqnWM.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770155.mp4"
+          "nome": "27 Noites",
+          "descricao": "27 Noites",
+          "capa": "https://image.tmdb.org/t/p/w780/fo2MUxHn8sTaNYldpBCd5Q4Nu1y.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4770485.mp4"
         },
         {
-          "nome": "Atraídos Pela Fama",
-          "descricao": "Atraídos Pela Fama",
-          "capa": "https://image.tmdb.org/t/p/w780/2h500MRpMdRsk0WLgyqlC8s5i9I.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771572.mp4"
+          "nome": "28 Dias",
+          "descricao": "28 Dias",
+          "capa": "https://image.tmdb.org/t/p/w780/1jorzJKw23wvIjb914O0wDa5Mkg.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4770328.mp4"
         },
         {
-          "nome": "Atraídos Pelo Destino",
-          "descricao": "Atraídos Pelo Destino",
-          "capa": "https://image.tmdb.org/t/p/w780/99OB0p7ah8wyTphLHrghSJXtmr5.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770305.mp4"
+          "nome": "30 Noites com a Minha Ex",
+          "descricao": "30 Noites com a Minha Ex",
+          "capa": "https://image.tmdb.org/t/p/w780/9GUOSsdQrchL57N4HTAncDEWxKO.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4771272.mp4"
         },
         {
-          "nome": "Austenland",
-          "descricao": "Austenland",
-          "capa": "https://image.tmdb.org/t/p/w780/8f9XX2rIOY5kmzivS5sZfnVuCxE.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770472.mp4"
+          "nome": "45 do Segundo Tempo",
+          "descricao": "45 do Segundo Tempo",
+          "capa": "https://image.tmdb.org/t/p/w780/25V0BtsMEndxOVTzVU9xMHCgLLR.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4771346.mp4"
         },
         {
-          "nome": "Austin Powers: O Agente Bond Cama",
-          "descricao": "Austin Powers: O Agente Bond Cama",
-          "capa": "https://image.tmdb.org/t/p/w780/rVNb3xlaMjEQuDx2mS8c4UZjmg.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770877.mp4"
+          "nome": "50 Km Por Hora",
+          "descricao": "50 Km Por Hora",
+          "capa": "https://image.tmdb.org/t/p/w780/kor8kbvxCausosbGENtUUV5N4SG.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4770900.mp4"
         },
         {
-          "nome": "Austin Powers: O Homem do Membro de Ouro",
-          "descricao": "Austin Powers: O Homem do Membro de Ouro",
-          "capa": "https://image.tmdb.org/t/p/w780/6X69yvA47ff3cMUp6ZCHWMw7ZhB.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770876.mp4"
+          "nome": "50%",
+          "descricao": "50%",
+          "capa": "https://image.tmdb.org/t/p/w780/8kTpREFwHiBZx9dIzBKVAveZa5h.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4771165.mp4"
         },
         {
-          "nome": "Autoconfiança",
-          "descricao": "Autoconfiança",
-          "capa": "https://image.tmdb.org/t/p/w780/soLaiiEGZoLUfEUglw4bhOfQryn.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770957.mp4"
+          "nome": "53 Domingos",
+          "descricao": "53 Domingos",
+          "capa": "https://image.tmdb.org/t/p/w780/rL6GKuOAPUEGk0hqeY9sLRJTPWE.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4770254.mp4"
         },
         {
-          "nome": "Avalon High",
-          "descricao": "Avalon High",
-          "capa": "https://image.tmdb.org/t/p/w780/4YOjeyfItVmMbMJe0jrEnWTiYi9.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4769982.mp4"
+          "nome": "72 Horas em Miami",
+          "descricao": "72 Horas em Miami",
+          "capa": "https://image.tmdb.org/t/p/w780/vLSogm0b4KokW3qLKEjZ6JwyCJ0.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4770025.mp4"
         },
         {
-          "nome": "Aventuras no Paraíso",
-          "descricao": "Aventuras no Paraíso",
-          "capa": "https://image.tmdb.org/t/p/w780/9z7lbMRQSbcohiPV7WzMbTqhbnI.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770537.mp4"
+          "nome": "80 For Brady: Quatro Amigas e Uma Paixão",
+          "descricao": "80 For Brady: Quatro Amigas e Uma Paixão",
+          "capa": "https://image.tmdb.org/t/p/w780/sZBOc7sXmK618zujlxaiyLTq2e0.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4771249.mp4"
         },
         {
-          "nome": "B.O.",
-          "descricao": "B.O.",
-          "capa": "https://image.tmdb.org/t/p/w780/qJfSZEAH587Daoyb9FajxeE1sLB.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772227.mp4"
+          "nome": "Agente 86",
+          "descricao": "Agente 86",
+          "capa": "https://image.tmdb.org/t/p/w780/cXSsrlaR5nEtnO86TaOjBrF0A5K.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772703.mp4"
         },
         {
-          "nome": "Baba Fora de Controle Operacao",
-          "descricao": "Baba Fora de Controle Operacao",
-          "capa": "https://image.tmdb.org/t/p/w780/bbgOLOhb1ngWb5YHJncCzK02Bdk.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772677.mp4"
+          "nome": "Anos 90",
+          "descricao": "Anos 90",
+          "capa": "https://image.tmdb.org/t/p/w780/gTKHNZT3ntvwN8Sy6DzbUzuTdpt.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772301.mp4"
         },
         {
-          "nome": "Babe - O Porquinho Atrapalhado na Cidade",
-          "descricao": "Babe - O Porquinho Atrapalhado na Cidade",
-          "capa": "https://image.tmdb.org/t/p/w780/lnx4RO0Tn5WtZQ7KpNDWl4IhYy0.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771864.mp4"
+          "nome": "100 Coisas",
+          "descricao": "100 Coisas",
+          "capa": "https://image.tmdb.org/t/p/w780/9PWSRATzT9Bu27BhqsIqMp7LcqS.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772237.mp4"
         },
         {
-          "nome": "Babe - O Porquinho Atrapalhado",
-          "descricao": "Babe - O Porquinho Atrapalhado",
-          "capa": "https://image.tmdb.org/t/p/w780/1JCaSMPbvGBFZTenMy3F0XzDo1.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771865.mp4"
+          "nome": "100 Garotas",
+          "descricao": "100 Garotas",
+          "capa": "https://image.tmdb.org/t/p/w780/nUUbGnf0C0fPromULczpKXiAvPq.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4771590.mp4"
         },
         {
-          "nome": "Bad Trip",
-          "descricao": "Bad Trip",
-          "capa": "https://image.tmdb.org/t/p/w780/kgHX8SsFTlYVmz3WJ8Ji0fgv1Yn.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771926.mp4"
+          "nome": "100 Medos",
+          "descricao": "100 Medos",
+          "capa": "https://image.tmdb.org/t/p/w780/6RTZ5w0ZSal4pvy8vE4gZOPyhk9.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4771356.mp4"
         },
         {
-          "nome": "Baladas em NY",
-          "descricao": "Baladas em NY",
-          "capa": "https://image.tmdb.org/t/p/w780/cfGEUftQVjvJHTTc3OKbzfsBamT.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770573.mp4"
+          "nome": "100 Metros",
+          "descricao": "100 Metros",
+          "capa": "https://image.tmdb.org/t/p/w780/xONHMx9skbDotapUuRMOj9huXTq.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4770586.mp4"
         },
         {
-          "nome": "Banana Split",
-          "descricao": "Banana Split",
-          "capa": "https://image.tmdb.org/t/p/w780/iZdtyDKLHHVIYWJjVfvxxHkzMCV.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772038.mp4"
+          "nome": "101 Dálmatas",
+          "descricao": "101 Dálmatas",
+          "capa": "https://image.tmdb.org/t/p/w780/aq0MURghFbEKgHYGWyurtuwGzdx.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4770763.mp4"
         },
         {
-          "nome": "Bandido a Muque",
-          "descricao": "Bandido a Muque",
-          "capa": "https://image.tmdb.org/t/p/w780/uLD8zO3GcjSa9dI9hPUzwxBL4CY.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4769946.mp4"
+          "nome": "500 Dias com ela",
+          "descricao": "500 Dias com ela",
+          "capa": "https://image.tmdb.org/t/p/w780/lYA0g5vS43u9fqzoqOhA2sKwi0z.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772726.mp4"
         },
         {
-          "nome": "Bar Esperança",
-          "descricao": "Bar Esperança",
-          "capa": "https://image.tmdb.org/t/p/w780/cs0LPj2a6YonVYUJBDj6F9gu5rS.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770721.mp4"
+          "nome": "As Bruxas de Eastwick (1987)",
+          "descricao": "As Bruxas de Eastwick (1987)",
+          "capa": "https://image.tmdb.org/t/p/w500/8JdCKdCaz7htHb3acsOLN4cHJIH.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5014029.mp4"
         },
         {
-          "nome": "Barbie",
-          "descricao": "Barbie",
-          "capa": "https://image.tmdb.org/t/p/w780/pP12F7Gutn6CpHYaIPBlDRHlMlk.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771138.mp4"
+          "nome": "A Mudança (1993)",
+          "descricao": "A Mudança (1993)",
+          "capa": "https://image.tmdb.org/t/p/w500/poef421ctEBoF75Zm54AgsMEKJ0.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5014028.mp4"
         },
         {
-          "nome": "Bastardoz",
-          "descricao": "Bastardoz",
-          "capa": "https://image.tmdb.org/t/p/w780/ac9cLKaSWBRtdOEFzOZkm2YnhUh.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771403.mp4"
+          "nome": "As Apimentadas: Entrar para Ganhar (2007)",
+          "descricao": "As Apimentadas: Entrar para Ganhar (2007)",
+          "capa": "https://image.tmdb.org/t/p/w500/fKHL9e91CDrlhRO8nYOx1Xxm4To.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5013342.mp4"
         },
         {
-          "nome": "Bate Coração",
-          "descricao": "Bate Coração",
-          "capa": "https://image.tmdb.org/t/p/w780/zC7Q8hAw9TkrG9npM6GJDI4zchG.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771836.mp4"
+          "nome": "#REALITYHIGH (2017)",
+          "descricao": "#REALITYHIGH (2017)",
+          "capa": "https://image.tmdb.org/t/p/w500/6WOWnBdR3I9gNhxbfStuUgpIv4O.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4772282.mp4"
         },
         {
-          "nome": "Bater ou Correr",
-          "descricao": "Bater ou Correr",
-          "capa": "https://image.tmdb.org/t/p/w780/5xMRR8aFKFEMKkBafplRcQXbG6I.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772676.mp4"
+          "nome": "A Garota Perfeita (2017)",
+          "descricao": "A Garota Perfeita (2017)",
+          "capa": "https://image.tmdb.org/t/p/w500/yXVvLAG6APpxJhBC2DzQ3mNG7Vx.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4842046.mp4"
         },
         {
-          "nome": "Baywatch S.O.S Malibu",
-          "descricao": "Baywatch S.O.S Malibu",
-          "capa": "https://image.tmdb.org/t/p/w780/7178I9T3a27Td5kyjrT207F3hwP.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772675.mp4"
+          "nome": "Amor en polvo (2020)",
+          "descricao": "Amor en polvo (2020)",
+          "capa": "https://image.tmdb.org/t/p/w500/5Arqy447F6DT6H5UhvAA4EhqfTL.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4771341.mp4"
         },
         {
-          "nome": "Be Cool: O Outro Nome do Jogo",
-          "descricao": "Be Cool: O Outro Nome do Jogo",
-          "capa": "https://image.tmdb.org/t/p/w780/7M7Vkzfm5sOm8arcp8CkZLssDkW.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771840.mp4"
+          "nome": "A Jornada de Joy (2022)",
+          "descricao": "A Jornada de Joy (2022)",
+          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/haZn1iN3QPEE3hS8MtMOqjxOHJf.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4842045.mp4"
         },
         {
-          "nome": "Beau Tem Medo",
-          "descricao": "Beau Tem Medo",
-          "capa": "https://image.tmdb.org/t/p/w780/fGS1HtHWngXyw5k9Zs2dVH8HuzL.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771201.mp4"
+          "nome": "Amigos Até A Morte (2023)",
+          "descricao": "Amigos Até A Morte (2023)",
+          "capa": "https://image.tmdb.org/t/p/w500/dkmpODg4OaSXzjvbehLrozQipsG.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4842041.mp4"
         },
         {
-          "nome": "Bebê a Bordo",
-          "descricao": "Bebê a Bordo",
-          "capa": "https://image.tmdb.org/t/p/w780/kA4L1rhOctJoBhFy38SQNLqsgWk.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771532.mp4"
+          "nome": "Amigas Sem Filtro (2026)",
+          "descricao": "Amigas Sem Filtro (2026)",
+          "capa": "https://image.tmdb.org/t/p/w500/kjYD7jrrkyrPo3ITTQFMjLH2OOI.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4843596.mp4"
         },
         {
-          "nome": "Bebidas e Curtição",
-          "descricao": "Bebidas e Curtição",
-          "capa": "https://image.tmdb.org/t/p/w780/vQgQjGfISQYP9MpJU0muKHXCmoS.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770944.mp4"
-        },
-        {
-          "nome": "Beerfest",
-          "descricao": "Beerfest",
-          "capa": "https://image.tmdb.org/t/p/w780/5srGbSv3zhEUjXFOZR9qHkgJO6l.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770684.mp4"
-        },
-        {
-          "nome": "Beethoven 2",
-          "descricao": "Beethoven 2",
-          "capa": "https://image.tmdb.org/t/p/w780/wuUgNKfWh6zVlF19YrZFuMI6sg6.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770734.mp4"
-        },
-        {
-          "nome": "Beethoven e o Tesouro Secreto",
-          "descricao": "Beethoven e o Tesouro Secreto",
-          "capa": "https://image.tmdb.org/t/p/w780/4BtT7jD7jhj80dxEsAbt1cnMmgX.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771624.mp4"
-        },
-        {
-          "nome": "Beethoven: O Magnífico",
-          "descricao": "Beethoven: O Magnífico",
-          "capa": "https://image.tmdb.org/t/p/w780/tKs4z6DLqu1F541leNhIXdE4wyH.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770954.mp4"
-        },
-        {
-          "nome": "Belas e Mimadas",
-          "descricao": "Belas e Mimadas",
-          "capa": "https://image.tmdb.org/t/p/w780/dqmWcg7NHzlDLAHIWYptFowe0zf.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4769978.mp4"
-        },
-        {
-          "nome": "Belle e Sebastian - Amigos para Sempre",
-          "descricao": "Belle e Sebastian - Amigos para Sempre",
-          "capa": "https://image.tmdb.org/t/p/w780/fWTtiXp8wVe47lGGdeROpbCtaUh.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772205.mp4"
-        },
-        {
-          "nome": "Belle Époque",
-          "descricao": "Belle Époque",
-          "capa": "https://image.tmdb.org/t/p/w780/755DyZqQ7ODj3jvLy5CeUjkbJ4K.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770195.mp4"
-        },
-        {
-          "nome": "Bem-Vinda a Quixeramobim",
-          "descricao": "Bem-Vinda a Quixeramobim",
-          "capa": "https://image.tmdb.org/t/p/w780/7vdr6W7bs8LJMOGgwIJiAQUfG3Q.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771314.mp4"
-        },
-        {
-          "nome": "Bem-vindo à Tarzana",
-          "descricao": "Bem-vindo à Tarzana",
-          "capa": "https://image.tmdb.org/t/p/w780/11jOjHMorE3JCrEfaLheGFijOFg.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770274.mp4"
-        },
-        {
-          "nome": "Bem-vindos a Marwen",
-          "descricao": "Bem-vindos a Marwen",
-          "capa": "https://image.tmdb.org/t/p/w780/tId0ADoE5geJy4jGWAzZMWCMa8t.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772330.mp4"
-        },
-        {
-          "nome": "Benny & Joon - Corações em Conflito",
-          "descricao": "Benny & Joon - Corações em Conflito",
-          "capa": "https://image.tmdb.org/t/p/w780/mm4EvxBSsvIkx6ilaJJ8w5F6QpY.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770368.mp4"
-        },
-        {
-          "nome": "Bernadette?",
-          "descricao": "Bernadette?",
-          "capa": "https://image.tmdb.org/t/p/w780/xqAedKoXf6q5PknD1xe3msgULX2.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772136.mp4"
-        },
-        {
-          "nome": "Bernard e Doris - O Mordomo e a Milionária",
-          "descricao": "Bernard e Doris - O Mordomo e a Milionária",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nEss2KQDSB9pvTVhuxIidsFBxig.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771645.mp4"
-        },
-        {
-          "nome": "Best Player: Guerreiros Virtuais",
-          "descricao": "Best Player: Guerreiros Virtuais",
-          "capa": "https://image.tmdb.org/t/p/w780/hIVXQM0X4rawgKa6VFPb84NBqKX.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771967.mp4"
-        },
-        {
-          "nome": "Best Sellers",
-          "descricao": "Best Sellers",
-          "capa": "https://image.tmdb.org/t/p/w780/r1HH6Se2KKpLqBJDsM4Uvw8uJqm.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771525.mp4"
-        },
-        {
-          "nome": "Beth Cooper",
-          "descricao": "Beth Cooper",
-          "capa": "https://image.tmdb.org/t/p/w780/pzn7Dud5qTZitgd03XUTw0YB6Lp.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772011.mp4"
-        },
-        {
-          "nome": "Between Two Ferns: O Filme",
-          "descricao": "Between Two Ferns: O Filme",
-          "capa": "https://image.tmdb.org/t/p/w780/7Vk3focfaHp7VocUa5scj8l7njs.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770234.mp4"
-        },
-        {
-          "nome": "BIA: Um Mundo do Avesso",
-          "descricao": "BIA: Um Mundo do Avesso",
-          "capa": "https://image.tmdb.org/t/p/w780/v7ir53ADGUa4Y0VMcXhaSRbnwfT.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771968.mp4"
-        },
-        {
-          "nome": "Big Gold Brick",
-          "descricao": "Big Gold Brick",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pioc0HaWG2Cf3zoDEGjTgJOSBvv.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771336.mp4"
-        },
-        {
-          "nome": "Big Stan: Arrebentando na Prisão",
-          "descricao": "Big Stan: Arrebentando na Prisão",
-          "capa": "https://image.tmdb.org/t/p/w780/pv4cB3BHonr2IHzViYyMRKWI7is.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772129.mp4"
-        },
-        {
-          "nome": "Big Time Adolescence",
-          "descricao": "Big Time Adolescence",
-          "capa": "https://image.tmdb.org/t/p/w780/p0qPZ9LmE9hXkIdDhAqicXBDIWh.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772047.mp4"
-        },
-        {
-          "nome": "Bilhete de Loteria",
-          "descricao": "Bilhete de Loteria",
-          "capa": "https://image.tmdb.org/t/p/w780/c6zUhFMjZI63sHr3S9wIbddjAFC.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770929.mp4"
-        },
-        {
-          "nome": "Bilhete Premiado",
-          "descricao": "Bilhete Premiado",
-          "capa": "https://image.tmdb.org/t/p/w780/twonMQVd5uvCqyTT1ftTlh8ZBSW.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770864.mp4"
-        },
-        {
-          "nome": "Bill & Ted Encare a Música",
-          "descricao": "Bill & Ted Encare a Música",
-          "capa": "https://image.tmdb.org/t/p/w780/8I2oy8pXP6T70bVxYSjwUTKn2DS.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772027.mp4"
-        },
-        {
-          "nome": "Bill",
-          "descricao": "Bill",
-          "capa": "https://image.tmdb.org/t/p/w780/oq3I1cQZgC2zqD33MQfyEgeBavJ.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770510.mp4"
-        },
-        {
-          "nome": "Billy Madison: Um Herdeiro Bobalhão",
-          "descricao": "Billy Madison: Um Herdeiro Bobalhão",
-          "capa": "https://image.tmdb.org/t/p/w780/dmMr7uoHKi6nYiPFod0Vl38XbwN.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770411.mp4"
-        },
-        {
-          "nome": "Bingo: O Rei das Manhãs",
-          "descricao": "Bingo: O Rei das Manhãs",
-          "capa": "https://image.tmdb.org/t/p/w780/fqIF4ERm1tmBRHZQs32DdIAM9OS.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771569.mp4"
-        },
-        {
-          "nome": "Biosfera",
-          "descricao": "Biosfera",
-          "capa": "https://image.tmdb.org/t/p/w780/uJFZbXZQQYTeMAFPh565JpxpJHW.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770402.mp4"
-        },
-        {
-          "nome": "Bitch",
-          "descricao": "Bitch",
-          "capa": "https://image.tmdb.org/t/p/w780/dsFUHJgMVViUsRggDThtwRPmS9i.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772354.mp4"
-        },
-        {
-          "nome": "BlackBerry",
-          "descricao": "BlackBerry",
-          "capa": "https://image.tmdb.org/t/p/w780/neV35lK7em4rIY9QIoH1cruErPA.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771065.mp4"
-        },
-        {
-          "nome": "Blankman: Um Super-Herói Muito Atrapalhado",
-          "descricao": "Blankman: Um Super-Herói Muito Atrapalhado",
-          "capa": "https://image.tmdb.org/t/p/w780/4cVBvVVxLuTl9odPr0iytV7C4Jc.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771564.mp4"
-        },
-        {
-          "nome": "Blondi",
-          "descricao": "Blondi",
-          "capa": "https://image.tmdb.org/t/p/w780/dYzPbnxHB6Z5Opw6RESQepT7GBB.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771192.mp4"
-        },
-        {
-          "nome": "Blue Moon",
-          "descricao": "Blue Moon",
-          "capa": "https://image.tmdb.org/t/p/w780/5UPCeshbdLJ8Vs6mlNoSYeM1XL.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770417.mp4"
-        },
-        {
-          "nome": "Blue Mountain State: A Ascensão da Thadlândia",
-          "descricao": "Blue Mountain State: A Ascensão da Thadlândia",
-          "capa": "https://image.tmdb.org/t/p/w780/rZz8AmDvFqUY4tBcD69ou3OfiWx.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770143.mp4"
-        },
-        {
-          "nome": "Bob & Jack - Dois pés frios numa Gelada",
-          "descricao": "Bob & Jack - Dois pés frios numa Gelada",
-          "capa": "https://image.tmdb.org/t/p/w780/y4EUqnad8cGfucthSkmYe2OLiNL.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770233.mp4"
-        },
-        {
-          "nome": "Bobeou Dançou",
-          "descricao": "Bobeou Dançou",
-          "capa": "https://image.tmdb.org/t/p/w780/yCE4znlxwLkbY7xo4nX0lijmdma.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771204.mp4"
-        },
-        {
-          "nome": "Bom Garoto (2022)",
-          "descricao": "Bom Garoto (2022)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2HOEj9B6WoE3PMiSdtBIHd2kHhF.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4842337.mp4"
-        },
-        {
-          "nome": "Bombeiro Atômico",
-          "descricao": "Bombeiro Atômico",
-          "capa": "https://image.tmdb.org/t/p/w780/5ctlkzKE9TyfmKd2JYnoFqyuzeS.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4769945.mp4"
-        },
-        {
-          "nome": "Bonecas Russas",
-          "descricao": "Bonecas Russas",
-          "capa": "https://image.tmdb.org/t/p/w780/6TsIJvLTlqVZPzpsx6asbz5jkfl.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771742.mp4"
-        },
-        {
-          "nome": "Bons Meninos",
-          "descricao": "Bons Meninos",
-          "capa": "https://image.tmdb.org/t/p/w780/dg6RRpk0W1N8NWMmdLvPRgTsstD.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772211.mp4"
-        },
-        {
-          "nome": "Borat - O Segundo Melhor Repórter do Glorioso País Cazaquistão Viaja à América",
-          "descricao": "Borat - O Segundo Melhor Repórter do Glorioso País Cazaquistão Viaja à América",
-          "capa": "https://image.tmdb.org/t/p/w780/5egR3ywkiXbaqvrZrkisiF9Llzh.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770913.mp4"
-        },
-        {
-          "nome": "Borat: Fita de Cinema Seguinte",
-          "descricao": "Borat: Fita de Cinema Seguinte",
-          "capa": "https://image.tmdb.org/t/p/w780/z5dvrVCPdo4S6XYefOFGAGp7ZgA.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772065.mp4"
-        },
-        {
-          "nome": "Branco e Sangue Azul",
-          "descricao": "Branco e Sangue Azul",
-          "capa": "https://image.tmdb.org/t/p/w780/4QpHPh42Kc7wOV6cow8rkHlaPW0.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771168.mp4"
-        },
-        {
-          "nome": "Brazil: O Filme",
-          "descricao": "Brazil: O Filme",
-          "capa": "https://image.tmdb.org/t/p/w780/rsVIiNuCzWYZCyadMiBDFq6IuwH.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771935.mp4"
-        },
-        {
-          "nome": "Break O Poder da Danca",
-          "descricao": "Break O Poder da Danca",
-          "capa": "https://image.tmdb.org/t/p/w780/ssQOcjvd0jR3uKRlNUISTdvkyCU.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772045.mp4"
-        },
-        {
-          "nome": "Brian e Charles",
-          "descricao": "Brian e Charles",
-          "capa": "https://image.tmdb.org/t/p/w780/9xe0MYtsoitXJgsKpY4GgB02lbx.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771320.mp4"
-        },
-        {
-          "nome": "Bridget Jones 1",
-          "descricao": "Bridget Jones 1",
-          "capa": "http://ocvtab.info/images/fp79icDwjqr3ejx7ACfApXEVwiV_big.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772673.mp4"
-        },
-        {
-          "nome": "Bridget Jones 2",
-          "descricao": "Bridget Jones 2",
-          "capa": "https://image.tmdb.org/t/p/w780/fp79icDwjqr3ejx7ACfApXEVwiV.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772672.mp4"
-        },
-        {
-          "nome": "Bridget Jones 3",
-          "descricao": "Bridget Jones 3",
-          "capa": "https://image.tmdb.org/t/p/w780/rWNGMyqaJsu0noN1rSl03xotpcw.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772671.mp4"
-        },
-        {
-          "nome": "Bridget Jones: No Limite da Razão",
-          "descricao": "Bridget Jones: No Limite da Razão",
-          "capa": "https://image.tmdb.org/t/p/w780/fp79icDwjqr3ejx7ACfApXEVwiV.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770564.mp4"
-        },
-        {
-          "nome": "Brilho para a Eternidade",
-          "descricao": "Brilho para a Eternidade",
-          "capa": "https://image.tmdb.org/t/p/w780/5TfC5Dr1PYOlrUQzGhOf6uQbRZT.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771115.mp4"
-        },
-        {
-          "nome": "Brincando com Fogo",
-          "descricao": "Brincando com Fogo",
-          "capa": "https://image.tmdb.org/t/p/w780/208tLx5mT93a42ydPvNcI2wHKmN.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4772212.mp4"
-        },
-        {
-          "nome": "Brincando de Deus",
-          "descricao": "Brincando de Deus",
-          "capa": "https://image.tmdb.org/t/p/w780/fwmndae3Q1Cn9aKpfjLxjr2u52d.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771155.mp4"
-        },
-        {
-          "nome": "Broadway Danny Rose",
-          "descricao": "Broadway Danny Rose",
-          "capa": "https://image.tmdb.org/t/p/w780/oUgolImcg0PRiT33UNjK409aQoJ.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771582.mp4"
-        },
-        {
-          "nome": "Bromates",
-          "descricao": "Bromates",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hAaJ1XFp5FELxwJ98IWI598zaMy.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771307.mp4"
-        },
-        {
-          "nome": "Bruna Louise: Demolição",
-          "descricao": "Bruna Louise: Demolição",
-          "capa": "https://image.tmdb.org/t/p/w780/3zASk0BRyhtlS8TYDKoduMB2Ein.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771414.mp4"
-        },
-        {
-          "nome": "Brüno",
-          "descricao": "Brüno",
-          "capa": "https://image.tmdb.org/t/p/w780/7zUza6xWhAUxml8VfQMcamNwkKF.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4770071.mp4"
-        },
-        {
-          "nome": "Buba",
-          "descricao": "Buba",
-          "capa": "https://image.tmdb.org/t/p/w780/7iRMwdNzXFnOKMhVoodj0zhvFYY.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771387.mp4"
-        },
-        {
-          "nome": "Bully: Jimmy Contra os Valentões",
-          "descricao": "Bully: Jimmy Contra os Valentões",
-          "capa": "https://image.tmdb.org/t/p/w780/3gr6pPNrR0VbKmWYvseU3LHeCFy.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4771471.mp4"
+          "nome": "Animales (2026)",
+          "descricao": "Animales (2026)",
+          "capa": "https://image.tmdb.org/t/p/w500/wOnhgV3RZJhpOMA5b3LWBcfMncB.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4843595.mp4"
         }
       ]
     }
