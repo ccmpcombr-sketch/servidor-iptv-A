@@ -169,6 +169,12 @@
           "url": "http://servidor/movie/{user}/{pass}/4821959.mp4"
         },
         {
+          "nome": "Cahill, Xerife do Oeste",
+          "descricao": "Cahill, Xerife do Oeste",
+          "capa": "https://image.tmdb.org/t/p/w780/hzxcSilaWXwOm6RXbHT1Mm56o4W.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4822075.mp4"
+        },
+        {
           "nome": "Cattle King",
           "descricao": "Cattle King",
           "capa": "https://image.tmdb.org/t/p/w780/hS0lCkNbgbzwAEAATBKqnHDBSUx.jpg",
@@ -313,12 +319,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4821997.mp4"
         },
         {
-          "nome": "Gerônimo: Uma Lenda Americana",
-          "descricao": "Gerônimo: Uma Lenda Americana",
-          "capa": "https://image.tmdb.org/t/p/w780/9FNuwnhHngkblD6eVRXnmJN8kQq.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4821944.mp4"
-        },
-        {
           "nome": "Gigantes em Luta",
           "descricao": "Gigantes em Luta",
           "capa": "https://image.tmdb.org/t/p/w780/eeLi9BAjyOJGfD76ZR9lq5vGVvP.jpg",
@@ -343,12 +343,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4821983.mp4"
         },
         {
-          "nome": "Horizon: Uma Saga Americana - Capítulo 1",
-          "descricao": "Horizon: Uma Saga Americana - Capítulo 1",
-          "capa": "https://image.tmdb.org/t/p/w780/wScEgkA3eWfhyp5WoxGt5Zu3sug.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4822014.mp4"
-        },
-        {
           "nome": "Hostiles",
           "descricao": "Hostiles",
           "capa": "https://image.tmdb.org/t/p/w780/yQThzujXWON7APITgu7aFgAGMCI.jpg",
@@ -371,12 +365,6 @@
           "descricao": "Jesus Kid",
           "capa": "https://image.tmdb.org/t/p/w780/oIei4iKte3V6Oh9f4jAG84ugDSR.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4821993.mp4"
-        },
-        {
-          "nome": "Joe Kidd",
-          "descricao": "Joe Kidd",
-          "capa": "https://image.tmdb.org/t/p/w780/gwVL6a6ZPijqM5hB4n2Ztg1akWY.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4821943.mp4"
         },
         {
           "nome": "Jonah Hex: Caçador de Recompensas",
@@ -593,12 +581,6 @@
           "descricao": "Onde Começa o Inferno",
           "capa": "https://image.tmdb.org/t/p/w780/hOSMO9r0Uu2BQsAPn9im6Y0614M.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4822071.mp4"
-        },
-        {
-          "nome": "Os 6 Ridículos",
-          "descricao": "Os 6 Ridículos",
-          "capa": "https://image.tmdb.org/t/p/w780/kPc80jywR5Nm2KIQjkY5i4VXSx4.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4821974.mp4"
         },
         {
           "nome": "Os Brutos Também Amam",
@@ -865,12 +847,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4822043.mp4"
         },
         {
-          "nome": "Território Hostil",
-          "descricao": "Território Hostil",
-          "capa": "https://image.tmdb.org/t/p/w780/nJTzX2LmbRlsH2rnWYZCyigTdUd.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4822047.mp4"
-        },
-        {
           "nome": "The Thicket",
           "descricao": "The Thicket",
           "capa": "https://image.tmdb.org/t/p/w780/rKjGoxNMQR6Eh8LOh9HZbYl5WbX.jpg",
@@ -967,22 +943,34 @@
           "url": "http://servidor/movie/{user}/{pass}/4822040.mp4"
         },
         {
-          "nome": "Winchester 73",
-          "descricao": "Winchester 73",
-          "capa": "https://image.tmdb.org/t/p/w780/rqRgjWqSmK9oI6duvigPmn49aVG.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4822009.mp4"
-        },
-        {
           "nome": "Wyatt Earp",
           "descricao": "Wyatt Earp",
           "capa": "https://image.tmdb.org/t/p/w780/51LItgyecu2KMAtIchYogEykCIu.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4822085.mp4"
         },
         {
-          "nome": "Xerife do Oeste",
-          "descricao": "Xerife do Oeste",
-          "capa": "https://image.tmdb.org/t/p/w780/hzxcSilaWXwOm6RXbHT1Mm56o4W.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4822075.mp4"
+          "nome": "Horizon: Uma Saga Americana - Capítulo 1",
+          "descricao": "Horizon: Uma Saga Americana - Capítulo 1",
+          "capa": "https://image.tmdb.org/t/p/w780/wScEgkA3eWfhyp5WoxGt5Zu3sug.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4822014.mp4"
+        },
+        {
+          "nome": "Os 6 Ridículos",
+          "descricao": "Os 6 Ridículos",
+          "capa": "https://image.tmdb.org/t/p/w780/kPc80jywR5Nm2KIQjkY5i4VXSx4.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4821974.mp4"
+        },
+        {
+          "nome": "Winchester 73",
+          "descricao": "Winchester 73",
+          "capa": "https://image.tmdb.org/t/p/w780/rqRgjWqSmK9oI6duvigPmn49aVG.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4822009.mp4"
+        },
+        {
+          "nome": "Território Hostil (2022)",
+          "descricao": "Território Hostil (2022)",
+          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nJTzX2LmbRlsH2rnWYZCyigTdUd.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4844684.mp4"
         }
       ]
     }
