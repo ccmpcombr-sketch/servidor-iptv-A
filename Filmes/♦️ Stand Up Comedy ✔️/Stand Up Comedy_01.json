@@ -31,12 +31,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4838756.mp4"
         },
         {
-          "nome": "Comedians Of The World - Mhel Marrer",
-          "descricao": "Comedians Of The World - Mhel Marrer",
-          "capa": "https://i.imgur.com/2UBKbeu.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838755.mp4"
-        },
-        {
           "nome": "Comedians Of The World - Thiago Ventura",
           "descricao": "Comedians Of The World - Thiago Ventura",
           "capa": "https://i.imgur.com/2UBKbeu.jpg",
@@ -97,12 +91,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4838746.mp4"
         },
         {
-          "nome": "Nando Viana: Da Turma do Fundão desde 1981",
-          "descricao": "Nando Viana: Da Turma do Fundão desde 1981",
-          "capa": "https://image.tmdb.org/t/p/w780/fg9rKVS2MosiqUiK9Yl547qczkk.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838748.mp4"
-        },
-        {
           "nome": "Rafinha Bastos Ultimato",
           "descricao": "Rafinha Bastos Ultimato",
           "capa": "https://image.tmdb.org/t/p/w780/yCbYPaIT2PhS1iIJXD3eySFaU3O.jpg",
@@ -127,12 +115,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4838759.mp4"
         },
         {
-          "nome": "Thiago Ventura - Só Agradece (2020)",
-          "descricao": "Thiago Ventura - Só Agradece (2020)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gq47fNbjwYjrKFaK7XtzmY8Cqn1.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838758.mp4"
-        },
-        {
           "nome": "Thiago Ventura: Modo Efetivo",
           "descricao": "Thiago Ventura: Modo Efetivo",
           "capa": "https://image.tmdb.org/t/p/w780/mNU5k7aOKVJ0klEiXwy9Q3CAnFP.jpg",
@@ -149,6 +131,18 @@
           "descricao": "Whindersson Nunes: Isso não é um culto",
           "capa": "https://image.tmdb.org/t/p/w780/om3ojwYvXOkEifztuSIFKqUruly.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4838747.mp4"
+        },
+        {
+          "nome": "Nando Viana: Da Turma do Fundão desde 1981",
+          "descricao": "Nando Viana: Da Turma do Fundão desde 1981",
+          "capa": "https://image.tmdb.org/t/p/w780/fg9rKVS2MosiqUiK9Yl547qczkk.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838748.mp4"
+        },
+        {
+          "nome": "Thiago Ventura - Só Agradece (2020)",
+          "descricao": "Thiago Ventura - Só Agradece (2020)",
+          "capa": "https://image.tmdb.org/t/p/w500/gq47fNbjwYjrKFaK7XtzmY8Cqn1.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838758.mp4"
         }
       ]
     }
