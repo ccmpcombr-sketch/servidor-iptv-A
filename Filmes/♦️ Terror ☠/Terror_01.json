@@ -7,24 +7,6 @@
       "subAlbuns": [],
       "itens": [
         {
-          "nome": "#AMFAD: All My Friends Are Dead",
-          "descricao": "#AMFAD: All My Friends Are Dead",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7QyJll2kuqlQgvT2Z08iYmeUKe1.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836799.mp4"
-        },
-        {
-          "nome": "#Sem_Filtro - Noite Sangrenta",
-          "descricao": "#Sem_Filtro - Noite Sangrenta",
-          "capa": "https://image.tmdb.org/t/p/w780/hlIXhMYMjxhppv2EagLNXXey5H5.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836997.mp4"
-        },
-        {
-          "nome": "#SemSaída",
-          "descricao": "#SemSaída",
-          "capa": "https://image.tmdb.org/t/p/w780/fUCIj47O9v5zktS81hRWktUVnSR.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838000.mp4"
-        },
-        {
           "nome": "(A) Fronteira",
           "descricao": "(A) Fronteira",
           "capa": "https://image.tmdb.org/t/p/w780/qiJK2iJUifpO7eU8V6t4YWXAEEg.jpg",
@@ -43,142 +25,22 @@
           "url": "http://servidor/movie/{user}/{pass}/4837450.mp4"
         },
         {
-          "nome": "[REC] 2 Posuidos",
-          "descricao": "[REC] 2 Posuidos",
-          "capa": "http://ocvtab.info/images/83A9LTmRsqmWEfhquZ3cAGoxATp_big.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838060.mp4"
-        },
-        {
-          "nome": "[REC] 2: Possuídos",
-          "descricao": "[REC] 2: Possuídos",
-          "capa": "https://image.tmdb.org/t/p/w780/83A9LTmRsqmWEfhquZ3cAGoxATp.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836657.mp4"
-        },
-        {
-          "nome": "[REC] 3 Genesis",
-          "descricao": "[REC] 3 Genesis",
-          "capa": "https://image.tmdb.org/t/p/w780/uLIyUugRBrJrKPAFw3cC4oY31k0.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838059.mp4"
-        },
-        {
-          "nome": "[REC] 3: Gênesis",
-          "descricao": "[REC] 3: Gênesis",
-          "capa": "https://image.tmdb.org/t/p/w780/uLIyUugRBrJrKPAFw3cC4oY31k0.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836656.mp4"
-        },
-        {
-          "nome": "[REC] 4 Apocalipse",
-          "descricao": "[REC] 4 Apocalipse",
-          "capa": "https://image.tmdb.org/t/p/w780/uUGdIdCl8Fy4TRcXLizRCDPQJ5R.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838058.mp4"
-        },
-        {
-          "nome": "[REC] 4: Apocalipse",
-          "descricao": "[REC] 4: Apocalipse",
-          "capa": "https://image.tmdb.org/t/p/w780/uUGdIdCl8Fy4TRcXLizRCDPQJ5R.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836655.mp4"
-        },
-        {
           "nome": "[REC]",
           "descricao": "[REC]",
           "capa": "https://image.tmdb.org/t/p/w780/nfbO00NKXSzBIzcN3KbUMdPT1EU.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4838061.mp4"
         },
         {
-          "nome": "0.0MHz",
-          "descricao": "0.0MHz",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9usnHrtzl6CejBTr8JTvQtxTLAS.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836629.mp4"
+          "nome": "#Sem_Filtro - Noite Sangrenta",
+          "descricao": "#Sem_Filtro - Noite Sangrenta",
+          "capa": "https://image.tmdb.org/t/p/w780/hlIXhMYMjxhppv2EagLNXXey5H5.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4836997.mp4"
         },
         {
-          "nome": "7 Desejos",
-          "descricao": "7 Desejos",
-          "capa": "https://image.tmdb.org/t/p/w780/hZIeMWNciyHyhIqrLiZXJ4VgXHb.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838266.mp4"
-        },
-        {
-          "nome": "13 Dias no Lago da Morte",
-          "descricao": "13 Dias no Lago da Morte",
-          "capa": "https://image.tmdb.org/t/p/w780/lpzEoqapKvczwg9tFeQ07BfZRdy.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836750.mp4"
-        },
-        {
-          "nome": "13 exorcismos",
-          "descricao": "13 exorcismos",
-          "capa": "https://image.tmdb.org/t/p/w780/8LpnMIqpRiwxpbGR33ALCmVl7gj.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837658.mp4"
-        },
-        {
-          "nome": "13 Fantasmas",
-          "descricao": "13 Fantasmas",
-          "capa": "https://image.tmdb.org/t/p/w780/rVcigGnXNtYQoBAhTWGAS9o03jc.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838443.mp4"
-        },
-        {
-          "nome": "15 Câmeras",
-          "descricao": "15 Câmeras",
-          "capa": "https://image.tmdb.org/t/p/w780/w2aD11rXlALjQLMbj9FZlGeS7Vg.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836963.mp4"
-        },
-        {
-          "nome": "30 Dias de Noite 1",
-          "descricao": "30 Dias de Noite 1",
-          "capa": "http://ocvtab.info/images/b3B9y2KRlBCveMKuQERbajuJzRK_big.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838442.mp4"
-        },
-        {
-          "nome": "30 Dias de Noite 2",
-          "descricao": "30 Dias de Noite 2",
-          "capa": "https://image.tmdb.org/t/p/w780/b3B9y2KRlBCveMKuQERbajuJzRK.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838441.mp4"
-        },
-        {
-          "nome": "30 Dias de Noite 2: Dias Sombrios",
-          "descricao": "30 Dias de Noite 2: Dias Sombrios",
-          "capa": "https://image.tmdb.org/t/p/w780/b3B9y2KRlBCveMKuQERbajuJzRK.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836578.mp4"
-        },
-        {
-          "nome": "31 - A Morte é a Única Saída",
-          "descricao": "31 - A Morte é a Única Saída",
-          "capa": "https://image.tmdb.org/t/p/w780/jHkIIkP4O0vUkSACcizOPZQIiF7.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836577.mp4"
-        },
-        {
-          "nome": "60 Minutos para Morrer",
-          "descricao": "60 Minutos para Morrer",
-          "capa": "https://image.tmdb.org/t/p/w780/i5pJ8IoOanVAPBzKi3GiVnGlOld.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838440.mp4"
-        },
-        {
-          "nome": "1303 - Apartamento do Mal",
-          "descricao": "1303 - Apartamento do Mal",
-          "capa": "https://image.tmdb.org/t/p/w780/n3MlYZPW6erXCyDf2EHf269qUnu.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837985.mp4"
-        },
-        {
-          "nome": "1408",
-          "descricao": "1408",
-          "capa": "https://image.tmdb.org/t/p/w780/nBwGQFymu3EhnBnhNSN1GX7zsZL.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836579.mp4"
-        },
-        {
-          "nome": "1978",
-          "descricao": "1978",
-          "capa": "https://image.tmdb.org/t/p/w780/vjLOK4VEISFIUgSw0GXEEon9qNJ.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837081.mp4"
-        },
-        {
-          "nome": "2035: Dimensão Proibida",
-          "descricao": "2035: Dimensão Proibida",
-          "capa": "https://image.tmdb.org/t/p/w780/6sMswNlvoCXK0wX14NRzSFRRIFs.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838024.mp4"
-        },
-        {
-          "nome": "A 5ª Vítima",
-          "descricao": "A 5ª Vítima",
-          "capa": "https://image.tmdb.org/t/p/w780/8zmZnOR7YEAVueWAaPphjxUamiK.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836768.mp4"
+          "nome": "#SemSaída",
+          "descricao": "#SemSaída",
+          "capa": "https://image.tmdb.org/t/p/w780/fUCIj47O9v5zktS81hRWktUVnSR.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838000.mp4"
         },
         {
           "nome": "A Aldeia dos Amaldiçoados",
@@ -199,16 +61,16 @@
           "url": "http://servidor/movie/{user}/{pass}/4837884.mp4"
         },
         {
-          "nome": "A Armadilha do Diabo",
-          "descricao": "A Armadilha do Diabo",
-          "capa": "https://image.tmdb.org/t/p/w780/3aSpIz1wwQ93lFNpX342bwEC1ZM.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836869.mp4"
-        },
-        {
           "nome": "A Armadilha",
           "descricao": "A Armadilha",
           "capa": "https://image.tmdb.org/t/p/w780/oKLhLgH5uvNPeGfrIC91J2IMuiy.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4836567.mp4"
+        },
+        {
+          "nome": "A Armadilha do Diabo",
+          "descricao": "A Armadilha do Diabo",
+          "capa": "https://image.tmdb.org/t/p/w780/3aSpIz1wwQ93lFNpX342bwEC1ZM.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4836869.mp4"
         },
         {
           "nome": "A Ascensão dos Mortos",
@@ -271,28 +133,22 @@
           "url": "http://servidor/movie/{user}/{pass}/4838142.mp4"
         },
         {
+          "nome": "A Bruxa",
+          "descricao": "A Bruxa",
+          "capa": "https://image.tmdb.org/t/p/w780/opuDnG7MX2eKb4s0r1a1GVJmUXE.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837376.mp4"
+        },
+        {
           "nome": "A Bruxa da Casa ao Lado",
           "descricao": "A Bruxa da Casa ao Lado",
           "capa": "https://image.tmdb.org/t/p/w780/7TmNhEKfTg9Yya0trhMou1V6gUf.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4838111.mp4"
         },
         {
-          "nome": "A Bruxa de Blair 2: O Livro das Sombras",
-          "descricao": "A Bruxa de Blair 2: O Livro das Sombras",
-          "capa": "https://image.tmdb.org/t/p/w780/k8UT6J9GedRoYhKLcbQVuXCZ9SS.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836932.mp4"
-        },
-        {
           "nome": "A Bruxa De Blair",
           "descricao": "A Bruxa De Blair",
           "capa": "https://image.tmdb.org/t/p/w780/jAKX4midH0vSm2XT54g5TWluQqw.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4838121.mp4"
-        },
-        {
-          "nome": "A Bruxa do Bosque",
-          "descricao": "A Bruxa do Bosque",
-          "capa": "https://image.tmdb.org/t/p/w780/zM2ACidkiuHZBTVtBOjyupvH5pS.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837229.mp4"
         },
         {
           "nome": "A Bruxa do Gelo",
@@ -313,40 +169,22 @@
           "url": "http://servidor/movie/{user}/{pass}/4837446.mp4"
         },
         {
-          "nome": "A Bruxa",
-          "descricao": "A Bruxa",
-          "capa": "https://image.tmdb.org/t/p/w780/opuDnG7MX2eKb4s0r1a1GVJmUXE.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837376.mp4"
-        },
-        {
           "nome": "A Cabana da Morte",
           "descricao": "A Cabana da Morte",
           "capa": "https://image.tmdb.org/t/p/w780/piSpzW9vjUejGDnLDkuhu8F0ate.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4836889.mp4"
         },
         {
-          "nome": "A Cabana Maldita",
-          "descricao": "A Cabana Maldita",
-          "capa": "https://image.tmdb.org/t/p/w780/la033FX81LsiIId67AM5SEtVSXt.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837698.mp4"
+          "nome": "A Caça",
+          "descricao": "A Caça",
+          "capa": "https://image.tmdb.org/t/p/w780/jksxm18n70boh0LSlXibjimGr9g.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837294.mp4"
         },
         {
           "nome": "À Caça do Monstro",
           "descricao": "À Caça do Monstro",
           "capa": "https://image.tmdb.org/t/p/w780/lygDmTXJgynNuHkXH0PjJidXQ0F.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4836829.mp4"
-        },
-        {
-          "nome": "a Caça Vampiros",
-          "descricao": "a Caça Vampiros",
-          "capa": "https://image.tmdb.org/t/p/w780/hokzY8zEyYhUDhqr6H7jyY1C3i4.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837927.mp4"
-        },
-        {
-          "nome": "A Caça",
-          "descricao": "A Caça",
-          "capa": "https://image.tmdb.org/t/p/w780/jksxm18n70boh0LSlXibjimGr9g.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837294.mp4"
         },
         {
           "nome": "A Caçadora de Auschwitz",
@@ -365,6 +203,12 @@
           "descricao": "A Canção de Ninar de Katherine",
           "capa": "https://image.tmdb.org/t/p/w780/ayzTpIN174Cc9qaSewsL4YyC0ny.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4837443.mp4"
+        },
+        {
+          "nome": "A Casa",
+          "descricao": "A Casa",
+          "capa": "https://image.tmdb.org/t/p/w780/AqOwuZ4X0Ssi3LIsYqXNw52IIvW.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837929.mp4"
         },
         {
           "nome": "A Casa Amaldiçoada",
@@ -397,12 +241,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4836748.mp4"
         },
         {
-          "nome": "A Casa do Medo - Incidente em Ghostland",
-          "descricao": "A Casa do Medo - Incidente em Ghostland",
-          "capa": "http://ocvtab.info/images/j7p3JKIAwysHpZsmdINLNeVjApg_big.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838294.mp4"
-        },
-        {
           "nome": "A Casa do Silêncio",
           "descricao": "A Casa do Silêncio",
           "capa": "https://image.tmdb.org/t/p/w780/4BjuktN3lKpreHYAHr5so7MP5zF.jpg",
@@ -413,12 +251,6 @@
           "descricao": "A Casa do Terror",
           "capa": "https://image.tmdb.org/t/p/w780/pRapSkoVtHeXDPfUP4883njzIJ3.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4838153.mp4"
-        },
-        {
-          "nome": "A Casa dos 1000 Corpos",
-          "descricao": "A Casa dos 1000 Corpos",
-          "capa": "https://image.tmdb.org/t/p/w780/jN1cpttVUjNqbhzRXDt8QVPtGh8.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836967.mp4"
         },
         {
           "nome": "A Casa Dos Mortos",
@@ -461,12 +293,6 @@
           "descricao": "A Casa Sombria",
           "capa": "https://image.tmdb.org/t/p/w780/sDbo3qnxxMnC1f4RMfmUlcKNNST.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4837618.mp4"
-        },
-        {
-          "nome": "A Casa",
-          "descricao": "A Casa",
-          "capa": "https://image.tmdb.org/t/p/w780/AqOwuZ4X0Ssi3LIsYqXNw52IIvW.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837929.mp4"
         },
         {
           "nome": "A Caverna",
@@ -565,12 +391,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4837954.mp4"
         },
         {
-          "nome": "A Entidade 2",
-          "descricao": "A Entidade 2",
-          "capa": "https://image.tmdb.org/t/p/w780/1nKrDcCzDG5LLamYb3dWWenE92L.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838119.mp4"
-        },
-        {
           "nome": "A Entidade",
           "descricao": "A Entidade",
           "capa": "https://image.tmdb.org/t/p/w780/uTaCFSTQ29LKqLXJU75owdir04h.jpg",
@@ -619,10 +439,10 @@
           "url": "http://servidor/movie/{user}/{pass}/4836741.mp4"
         },
         {
-          "nome": "A Experiência 4: O Despertar",
-          "descricao": "A Experiência 4: O Despertar",
-          "capa": "https://image.tmdb.org/t/p/w780/3RzU7WX8A3uVt9Hm1Pu5XHLyXfG.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838054.mp4"
+          "nome": "A Experiência",
+          "descricao": "A Experiência",
+          "capa": "https://image.tmdb.org/t/p/w780/uRssQeAvrXVYoCkgfQounfUQ1y1.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838057.mp4"
         },
         {
           "nome": "A Experiência II - A Mutação",
@@ -635,12 +455,6 @@
           "descricao": "A Experiência III",
           "capa": "https://image.tmdb.org/t/p/w780/eH7pQTCwenRToalvPAreFjdHDmG.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4838055.mp4"
-        },
-        {
-          "nome": "A Experiência",
-          "descricao": "A Experiência",
-          "capa": "https://image.tmdb.org/t/p/w780/uRssQeAvrXVYoCkgfQounfUQ1y1.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838057.mp4"
         },
         {
           "nome": "A Face da Morte",
@@ -661,28 +475,22 @@
           "url": "http://servidor/movie/{user}/{pass}/4837246.mp4"
         },
         {
-          "nome": "A Forca 2 - Segundo Ato",
-          "descricao": "A Forca 2 - Segundo Ato",
-          "capa": "http://ocvtab.info/images/r9Se1buPgxxMF5iZ4tIK8AzT5td_big.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838233.mp4"
-        },
-        {
           "nome": "A Forma do Medo",
           "descricao": "A Forma do Medo",
           "capa": "https://image.tmdb.org/t/p/w780/27trSNWE8XYrokG7ef7mAv9NMc2.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4837405.mp4"
         },
         {
-          "nome": "A Freira 2",
-          "descricao": "A Freira 2",
-          "capa": "https://image.tmdb.org/t/p/w780/omV2IW2OlFTSw6Hih13hz6lFdvP.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837389.mp4"
-        },
-        {
           "nome": "A Freira",
           "descricao": "A Freira",
           "capa": "https://image.tmdb.org/t/p/w780/8RkHWJFDuzm0mrsJUxTbPTnsPe7.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4837390.mp4"
+        },
+        {
+          "nome": "A Fúria",
+          "descricao": "A Fúria",
+          "capa": "https://image.tmdb.org/t/p/w780/8d101ph9dzTlf95mwyni8QOJYGp.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837096.mp4"
         },
         {
           "nome": "A Fúria de Becky",
@@ -697,12 +505,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4837493.mp4"
         },
         {
-          "nome": "A Fúria",
-          "descricao": "A Fúria",
-          "capa": "https://image.tmdb.org/t/p/w780/8d101ph9dzTlf95mwyni8QOJYGp.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837096.mp4"
-        },
-        {
           "nome": "A Garota na Escuridão",
           "descricao": "A Garota na Escuridão",
           "capa": "https://image.tmdb.org/t/p/w780/8N2qdKKgfompCwdS0s4BCFYDjJu.jpg",
@@ -713,12 +515,6 @@
           "descricao": "A Grande Cacada",
           "capa": "https://image.tmdb.org/t/p/w780/epslhUKN0Bo7UQlEEPzvJmYPDfp.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4838259.mp4"
-        },
-        {
-          "nome": "A Gruta",
-          "descricao": "A Gruta",
-          "capa": "https://image.tmdb.org/t/p/w780/nBdoS8tjWubpEyQnqmM6tpZR3GU.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838133.mp4"
         },
         {
           "nome": "A Herança",
@@ -739,12 +535,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4838036.mp4"
         },
         {
-          "nome": "A Hora do Espanto 2",
-          "descricao": "A Hora do Espanto 2",
-          "capa": "https://image.tmdb.org/t/p/w780/qpqjqYK1WNlNdVCXIx76PD6IRPH.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837608.mp4"
-        },
-        {
           "nome": "A Hora do Espanto",
           "descricao": "A Hora do Espanto",
           "capa": "https://image.tmdb.org/t/p/w780/kl9th9KI8SYX7T9fiixYtQZy72a.jpg",
@@ -761,36 +551,6 @@
           "descricao": "A Hora do Mal",
           "capa": "https://image.tmdb.org/t/p/w780/psEJSjQr6I9GSJTdW28CKC4Kffs.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4837005.mp4"
-        },
-        {
-          "nome": "A Hora do Pesadelo 2",
-          "descricao": "A Hora do Pesadelo 2",
-          "capa": "https://image.tmdb.org/t/p/w780/1UgLrkQawCxfC8JnevcmD7LuMCr.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838433.mp4"
-        },
-        {
-          "nome": "A Hora do Pesadelo 3",
-          "descricao": "A Hora do Pesadelo 3",
-          "capa": "https://image.tmdb.org/t/p/w780/rl1Iuzu2Vntz86mTHJ5BF0SAty.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838432.mp4"
-        },
-        {
-          "nome": "A Hora do Pesadelo 4",
-          "descricao": "A Hora do Pesadelo 4",
-          "capa": "https://image.tmdb.org/t/p/w780/HNZR6ndiLkaQlAdovVDVTl1LgL.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838431.mp4"
-        },
-        {
-          "nome": "A Hora do Pesadelo 5",
-          "descricao": "A Hora do Pesadelo 5",
-          "capa": "https://image.tmdb.org/t/p/w780/8dixCFe1reuGK7Y0FvHfaKUE0IE.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838430.mp4"
-        },
-        {
-          "nome": "A Hora do Pesadelo 6",
-          "descricao": "A Hora do Pesadelo 6",
-          "capa": "https://image.tmdb.org/t/p/w780/7KP3ulHxEGo2fOGosmRsPoyPha0.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838429.mp4"
         },
         {
           "nome": "A Hora do Pesadelo",
@@ -859,12 +619,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4838426.mp4"
         },
         {
-          "nome": "A Invocacao 2",
-          "descricao": "A Invocacao 2",
-          "capa": "https://image.tmdb.org/t/p/w780/yJj31N0AbI1fAkVvqynCawfLTUF.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838250.mp4"
-        },
-        {
           "nome": "A Invocacao",
           "descricao": "A Invocacao",
           "capa": "https://image.tmdb.org/t/p/w780/xHzq6hhTPdKFJxbB8y7YKmLBi5y.jpg",
@@ -901,12 +655,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4837324.mp4"
         },
         {
-          "nome": "A Lenda do Rosto Pálido",
-          "descricao": "A Lenda do Rosto Pálido",
-          "capa": "https://image.tmdb.org/t/p/w780/nGqWlIv9wIWni2SWFV7b9S6rLkz.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836781.mp4"
-        },
-        {
           "nome": "A Libertação",
           "descricao": "A Libertação",
           "capa": "https://image.tmdb.org/t/p/w780/4TdwOqwIPdG0BMuCDZdmQz92zjT.jpg",
@@ -935,6 +683,12 @@
           "descricao": "A Mãe e a Maldição",
           "capa": "https://image.tmdb.org/t/p/w780/axW2ccdp85roJ3Ks2F9b2zegzPR.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4837020.mp4"
+        },
+        {
+          "nome": "A Maldição",
+          "descricao": "A Maldição",
+          "capa": "https://image.tmdb.org/t/p/w780/xr3yv2xxuk8INHjC93ZrSk8qi4C.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837854.mp4"
         },
         {
           "nome": "A Maldição da Bruxa",
@@ -1093,12 +847,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4838117.mp4"
         },
         {
-          "nome": "A Maldição do Quarto 203",
-          "descricao": "A Maldição do Quarto 203",
-          "capa": "https://image.tmdb.org/t/p/w780/rVMZU956t7UASJ564shWckwFboJ.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837700.mp4"
-        },
-        {
           "nome": "A Maldição do Queen Mary",
           "descricao": "A Maldição do Queen Mary",
           "capa": "https://image.tmdb.org/t/p/w780/52Sd1DLBn2zlPsUB9mnvtKHgh8O.jpg",
@@ -1135,10 +883,10 @@
           "url": "http://servidor/movie/{user}/{pass}/4837623.mp4"
         },
         {
-          "nome": "A Maldição",
-          "descricao": "A Maldição",
-          "capa": "https://image.tmdb.org/t/p/w780/xr3yv2xxuk8INHjC93ZrSk8qi4C.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837854.mp4"
+          "nome": "A Mansão",
+          "descricao": "A Mansão",
+          "capa": "https://image.tmdb.org/t/p/w780/sWLByXVaPaxxqX0wnCPAm9AccIq.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837904.mp4"
         },
         {
           "nome": "A Mansão do Horror",
@@ -1151,12 +899,6 @@
           "descricao": "A Mansão do Inferno",
           "capa": "https://image.tmdb.org/t/p/w780/bqP9xdwenNFboFjwaB5L5nSSWod.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4836874.mp4"
-        },
-        {
-          "nome": "A Mansão",
-          "descricao": "A Mansão",
-          "capa": "https://image.tmdb.org/t/p/w780/sWLByXVaPaxxqX0wnCPAm9AccIq.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837904.mp4"
         },
         {
           "nome": "A Marca do Demonio",
@@ -1255,12 +997,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4837969.mp4"
         },
         {
-          "nome": "A Morte Te Da Parabens 2",
-          "descricao": "A Morte Te Da Parabens 2",
-          "capa": "https://image.tmdb.org/t/p/w780/reqWmoRbgHPWN4OoouHi821azWV.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838447.mp4"
-        },
-        {
           "nome": "A Morte te da Parabens",
           "descricao": "A Morte te da Parabens",
           "capa": "https://image.tmdb.org/t/p/w780/xVx3I0a4o3nb8aJymcqafCD4y5o.jpg",
@@ -1283,12 +1019,6 @@
           "descricao": "A Mosca",
           "capa": "https://image.tmdb.org/t/p/w780/dQWmNTzZBRuxDGiLsuKuPXJQES1.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4838422.mp4"
-        },
-        {
-          "nome": "A Mulher de Preto 2: Anjo da Morte",
-          "descricao": "A Mulher de Preto 2: Anjo da Morte",
-          "capa": "https://image.tmdb.org/t/p/w780/kGIZGAwgpMcYXrAZfX8QCfcFMiv.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837943.mp4"
         },
         {
           "nome": "A Mulher do Pântano",
@@ -1351,6 +1081,12 @@
           "url": "http://servidor/movie/{user}/{pass}/4838075.mp4"
         },
         {
+          "nome": "A Noiva",
+          "descricao": "A Noiva",
+          "capa": "https://image.tmdb.org/t/p/w780/vcdnSEcm0f0shJohkJnrOBcCq1m.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838421.mp4"
+        },
+        {
           "nome": "A Noiva de Chucky",
           "descricao": "A Noiva de Chucky",
           "capa": "https://image.tmdb.org/t/p/w780/e3vZH4CFaz6QImytJ1V9IBD5LFT.jpg",
@@ -1361,12 +1097,6 @@
           "descricao": "A Noiva!",
           "capa": "https://image.tmdb.org/t/p/w780/vcdnSEcm0f0shJohkJnrOBcCq1m.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4836723.mp4"
-        },
-        {
-          "nome": "A Noiva",
-          "descricao": "A Noiva",
-          "capa": "https://image.tmdb.org/t/p/w780/vcdnSEcm0f0shJohkJnrOBcCq1m.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838421.mp4"
         },
         {
           "nome": "A Nuvem",
@@ -1405,6 +1135,12 @@
           "url": "http://servidor/movie/{user}/{pass}/4837648.mp4"
         },
         {
+          "nome": "A Possessão",
+          "descricao": "A Possessão",
+          "capa": "https://image.tmdb.org/t/p/w780/cIQnPhCXBYaJqIuf6gYe9Ct6SzL.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837330.mp4"
+        },
+        {
           "nome": "A Possessão de Deborah Logan",
           "descricao": "A Possessão de Deborah Logan",
           "capa": "https://image.tmdb.org/t/p/w780/poXUBbkVZSNv0sN7CLiCCo5xQdn.jpg",
@@ -1421,12 +1157,6 @@
           "descricao": "A Possessão do Mal",
           "capa": "https://image.tmdb.org/t/p/w780/5wosFexfP5HhZ6tcRZFch1DKSAO.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4836955.mp4"
-        },
-        {
-          "nome": "A Possessão",
-          "descricao": "A Possessão",
-          "capa": "https://image.tmdb.org/t/p/w780/cIQnPhCXBYaJqIuf6gYe9Ct6SzL.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837330.mp4"
         },
         {
           "nome": "A Primeira Comunhão",
@@ -1447,6 +1177,12 @@
           "url": "http://servidor/movie/{user}/{pass}/4837404.mp4"
         },
         {
+          "nome": "A Profecia",
+          "descricao": "A Profecia",
+          "capa": "https://image.tmdb.org/t/p/w780/uHemQhtg5n5jPYMLeFFTPfMsvFE.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838181.mp4"
+        },
+        {
           "nome": "A Profecia do Mal",
           "descricao": "A Profecia do Mal",
           "capa": "https://image.tmdb.org/t/p/w780/kIy8rzFTCFlEbW8L8tZ9ar81l6o.jpg",
@@ -1459,22 +1195,16 @@
           "url": "http://servidor/movie/{user}/{pass}/4838179.mp4"
         },
         {
-          "nome": "A Profecia",
-          "descricao": "A Profecia",
-          "capa": "https://image.tmdb.org/t/p/w780/uHemQhtg5n5jPYMLeFFTPfMsvFE.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838181.mp4"
+          "nome": "A Próxima",
+          "descricao": "A Próxima",
+          "capa": "https://image.tmdb.org/t/p/w780/eKseIXuROOOmXqkVdWxoHT6lm03.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837521.mp4"
         },
         {
           "nome": "A Próxima Vítima",
           "descricao": "A Próxima Vítima",
           "capa": "https://image.tmdb.org/t/p/w780/y3jonKAWv9JPfz1r7UouRRpZGY8.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4837403.mp4"
-        },
-        {
-          "nome": "A Próxima",
-          "descricao": "A Próxima",
-          "capa": "https://image.tmdb.org/t/p/w780/eKseIXuROOOmXqkVdWxoHT6lm03.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837521.mp4"
         },
         {
           "nome": "A Rainha da Noite",
@@ -1537,16 +1267,16 @@
           "url": "http://servidor/movie/{user}/{pass}/4838267.mp4"
         },
         {
-          "nome": "A Sombra do Mal",
-          "descricao": "A Sombra do Mal",
-          "capa": "https://image.tmdb.org/t/p/w780/6LyFyzc2TGioGjmueMb4vD2HTvv.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837426.mp4"
-        },
-        {
           "nome": "A Sombra",
           "descricao": "A Sombra",
           "capa": "https://image.tmdb.org/t/p/w780/grZLkgE6NlsO3R13D3KgTDAxGem.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4836796.mp4"
+        },
+        {
+          "nome": "A Sombra do Mal",
+          "descricao": "A Sombra do Mal",
+          "capa": "https://image.tmdb.org/t/p/w780/6LyFyzc2TGioGjmueMb4vD2HTvv.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837426.mp4"
         },
         {
           "nome": "A Substância",
@@ -1561,16 +1291,16 @@
           "url": "http://servidor/movie/{user}/{pass}/4837475.mp4"
         },
         {
-          "nome": "A Última Casa da Rua",
-          "descricao": "A Última Casa da Rua",
-          "capa": "https://image.tmdb.org/t/p/w780/vs8lNkRkZmUTCDPslricgLhXZHi.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837785.mp4"
-        },
-        {
           "nome": "A Última Casa",
           "descricao": "A Última Casa",
           "capa": "https://image.tmdb.org/t/p/w780/AqOwuZ4X0Ssi3LIsYqXNw52IIvW.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4837587.mp4"
+        },
+        {
+          "nome": "A Última Casa da Rua",
+          "descricao": "A Última Casa da Rua",
+          "capa": "https://image.tmdb.org/t/p/w780/vs8lNkRkZmUTCDPslricgLhXZHi.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837785.mp4"
         },
         {
           "nome": "A Última Chamada",
@@ -1589,12 +1319,6 @@
           "descricao": "A Última Exorcista",
           "capa": "https://image.tmdb.org/t/p/w780/wbtBmiAOoRWSGReK5cOnzxKR334.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4837835.mp4"
-        },
-        {
-          "nome": "A Última Invocação",
-          "descricao": "A Última Invocação",
-          "capa": "https://image.tmdb.org/t/p/w780/7Q0YoCdFZ4nIjiWjOFdExPiyiJL.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837252.mp4"
         },
         {
           "nome": "A Última Noite em Pacerville",
@@ -1675,22 +1399,16 @@
           "url": "http://servidor/movie/{user}/{pass}/4838023.mp4"
         },
         {
-          "nome": "A Viúva das Sombras",
-          "descricao": "A Viúva das Sombras",
-          "capa": "https://image.tmdb.org/t/p/w780/dn5iLpppgZqmoH60yiWlpK5SLKd.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837974.mp4"
-        },
-        {
           "nome": "A Viúva",
           "descricao": "A Viúva",
           "capa": "https://image.tmdb.org/t/p/w780/9tCiLEgKlgrJ4EWWr1DPdhFR7Sb.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4837562.mp4"
         },
         {
-          "nome": "A Volta dos Mortos Vivos 2",
-          "descricao": "A Volta dos Mortos Vivos 2",
-          "capa": "https://image.tmdb.org/t/p/w780/l8Pyhx3nNY5K3NZFrLYobwsB6rb.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838417.mp4"
+          "nome": "A Viúva das Sombras",
+          "descricao": "A Viúva das Sombras",
+          "capa": "https://image.tmdb.org/t/p/w780/dn5iLpppgZqmoH60yiWlpK5SLKd.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837974.mp4"
         },
         {
           "nome": "A Volta dos Mortos Vivos",
@@ -1721,12 +1439,6 @@
           "descricao": "Abigail",
           "capa": "https://image.tmdb.org/t/p/w780/5gKKSoD3iezjoL7YqZONjmyAiRA.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4837408.mp4"
-        },
-        {
-          "nome": "Abismo do Medo 2",
-          "descricao": "Abismo do Medo 2",
-          "capa": "https://image.tmdb.org/t/p/w780/tkdaEiy0aUMVAV2ZJRezzU15ajV.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837946.mp4"
         },
         {
           "nome": "Abismo do Medo",
@@ -1855,30 +1567,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4837377.mp4"
         },
         {
-          "nome": "Alien 1",
-          "descricao": "Alien 1",
-          "capa": "https://image.tmdb.org/t/p/w780/ynyN9hdxL5vq7GnSX8Fdz3TfoTE.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838415.mp4"
-        },
-        {
-          "nome": "Alien 2",
-          "descricao": "Alien 2",
-          "capa": "https://image.tmdb.org/t/p/w780/3wgcknoy55ko8LhPQDMWncE8kIO.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838414.mp4"
-        },
-        {
-          "nome": "Alien 3",
-          "descricao": "Alien 3",
-          "capa": "https://image.tmdb.org/t/p/w780/9TM6DMFUJju7GgvxAufZlNLDlki.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838413.mp4"
-        },
-        {
-          "nome": "Alien: A Ressurreição (1997)",
-          "descricao": "Alien: A Ressurreição (1997)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lBQihuqaiRFZEzQh3M5uKXfmW15.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838412.mp4"
-        },
-        {
           "nome": "Alien: Covenant",
           "descricao": "Alien: Covenant",
           "capa": "https://image.tmdb.org/t/p/w780/wm8L1D3YMT0auLQiPXY3H1CUDg8.jpg",
@@ -1895,12 +1583,6 @@
           "descricao": "Alive",
           "capa": "https://image.tmdb.org/t/p/w780/fUEv9INjh1HEdbD9BAExioSO65a.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4838157.mp4"
-        },
-        {
-          "nome": "All You Need Is Blood",
-          "descricao": "All You Need Is Blood",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wKsEuOFH9cdMXljHZ7QKjfO0EoH.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836807.mp4"
         },
         {
           "nome": "Alma Negra",
@@ -1927,12 +1609,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4836559.mp4"
         },
         {
-          "nome": "Alucinações do Passado 2",
-          "descricao": "Alucinações do Passado 2",
-          "capa": "https://image.tmdb.org/t/p/w780/pRYFV0bG0vhlwkW2nU5V09wdhHs.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837024.mp4"
-        },
-        {
           "nome": "Alucinações do Passado",
           "descricao": "Alucinações do Passado",
           "capa": "https://image.tmdb.org/t/p/w780/qwDo6S5PDR8WQyCFhwXeOGJz9cc.jpg",
@@ -1943,18 +1619,6 @@
           "descricao": "Amaldiçoada - Direto do Túmulo",
           "capa": "https://image.tmdb.org/t/p/w780/zz3DasetwtIAoJpaLSoYlnbpMdS.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4836929.mp4"
-        },
-        {
-          "nome": "Amaldiçoada 2: O Ritual",
-          "descricao": "Amaldiçoada 2: O Ritual",
-          "capa": "https://image.tmdb.org/t/p/w780/tHzro90vTu4u2tN7RfvYFNJobve.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836930.mp4"
-        },
-        {
-          "nome": "Amaldiçoada 3: O Amuleto",
-          "descricao": "Amaldiçoada 3: O Amuleto",
-          "capa": "https://image.tmdb.org/t/p/w780/ApEaqcfphWbSFxD2DEkJ1cxgXRD.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836915.mp4"
         },
         {
           "nome": "Amaldiçoados",
@@ -1981,18 +1645,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4838253.mp4"
         },
         {
-          "nome": "Amityville 2: A Possessão",
-          "descricao": "Amityville 2: A Possessão",
-          "capa": "https://image.tmdb.org/t/p/w780/99gVExzplZB6ko94HZ1sDGhZnOS.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836547.mp4"
-        },
-        {
-          "nome": "Amityville 4 - A Fuga do Mal",
-          "descricao": "Amityville 4 - A Fuga do Mal",
-          "capa": "https://image.tmdb.org/t/p/w780/eurAv7kDhAejsKXVamF6EMZM2DG.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837070.mp4"
-        },
-        {
           "nome": "Amityville Scarecrow",
           "descricao": "Amityville Scarecrow",
           "capa": "https://image.tmdb.org/t/p/w780/v05i4Lywhth8cIE0y8EhwORGPMd.jpg",
@@ -2003,12 +1655,6 @@
           "descricao": "Amityville: O Despertar",
           "capa": "https://image.tmdb.org/t/p/w780/pHS8WS8CbcOcSc12sVTT9NAS6RB.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4838411.mp4"
-        },
-        {
-          "nome": "Amizade Desfeita 2 - Dark Web",
-          "descricao": "Amizade Desfeita 2 - Dark Web",
-          "capa": "https://image.tmdb.org/t/p/w780/gOgagKvS83RwWcNbz7UOFFbIgZn.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838291.mp4"
         },
         {
           "nome": "Amizade Desfeita",
@@ -2071,22 +1717,10 @@
           "url": "http://servidor/movie/{user}/{pass}/4838222.mp4"
         },
         {
-          "nome": "Annabelle 1",
-          "descricao": "Annabelle 1",
-          "capa": "https://image.tmdb.org/t/p/w780/jnvQCi7cO3f5oAceTrodDjVvQmB.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838409.mp4"
-        },
-        {
-          "nome": "Annabelle 2: A Criacao do Mal",
-          "descricao": "Annabelle 2: A Criacao do Mal",
-          "capa": "https://image.tmdb.org/t/p/w780/AtlcH0f8mEQGKVIBSgV4GgkTZMr.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838408.mp4"
-        },
-        {
-          "nome": "Annabelle 3: De Volta Para Casa",
-          "descricao": "Annabelle 3: De Volta Para Casa",
-          "capa": "https://image.tmdb.org/t/p/w780/xQesP4oRskVR8fUMvilhY7DUMJt.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838244.mp4"
+          "nome": "Ano Novo, Morte Nova",
+          "descricao": "Ano Novo, Morte Nova",
+          "capa": "https://image.tmdb.org/t/p/w780/rJBtPRoHb5d7irfipr1hDGNbimJ.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837113.mp4"
         },
         {
           "nome": "Antes da Lua Cheia",
@@ -2095,16 +1729,16 @@
           "url": "http://servidor/movie/{user}/{pass}/4836859.mp4"
         },
         {
+          "nome": "Anticristo, O Exorcismo de Lara",
+          "descricao": "Anticristo, O Exorcismo de Lara",
+          "capa": "https://image.tmdb.org/t/p/w780/1t98T0hEVOQgZxqpFmhfN3cdIEb.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837027.mp4"
+        },
+        {
           "nome": "Antologia da Pandemia",
           "descricao": "Antologia da Pandemia",
           "capa": "https://image.tmdb.org/t/p/w780/8eyTXtfSAQyXjGP2qSYNZv5UZzy.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4837430.mp4"
-        },
-        {
-          "nome": "Ao 3º Dia",
-          "descricao": "Ao 3º Dia",
-          "capa": "https://image.tmdb.org/t/p/w780/uLmr2q3ZcQ8pqSUxUkekcRbpuAz.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837718.mp4"
         },
         {
           "nome": "Ao Cair da Noite",
@@ -2119,22 +1753,10 @@
           "url": "http://servidor/movie/{user}/{pass}/4838190.mp4"
         },
         {
-          "nome": "Apartamento 7A",
-          "descricao": "Apartamento 7A",
-          "capa": "https://image.tmdb.org/t/p/w780/oyZCDnH17nPtZxAomgLqPjMGqS2.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837309.mp4"
-        },
-        {
           "nome": "Apocalipse Z - O Princípio do Fim",
           "descricao": "Apocalipse Z - O Princípio do Fim",
           "capa": "https://image.tmdb.org/t/p/w780/tsFAhay6bcjkawEVoOiu66GRkLT.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4837287.mp4"
-        },
-        {
-          "nome": "Apollo 18",
-          "descricao": "Apollo 18",
-          "capa": "https://image.tmdb.org/t/p/w780/a9EPf0iGlIVF8EeUgOXlAUaoWM.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838087.mp4"
         },
         {
           "nome": "App da Morte",
@@ -2263,12 +1885,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4838170.mp4"
         },
         {
-          "nome": "Assassinato!",
-          "descricao": "Assassinato!",
-          "capa": "https://image.tmdb.org/t/p/w780/cxmDKBPkBNYCNMhjbPE5DUuEEq0.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837270.mp4"
-        },
-        {
           "nome": "Assassino de Sangue",
           "descricao": "Assassino de Sangue",
           "capa": "https://image.tmdb.org/t/p/w780/6IhsMY5Ud5WJxtEX9gpGuvHP7nl.jpg",
@@ -2279,18 +1895,6 @@
           "descricao": "Assassinos Cibernéticos",
           "capa": "https://image.tmdb.org/t/p/w780/eqgBf791rMZG7ywHfObpXeMpiRf.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4836649.mp4"
-        },
-        {
-          "nome": "Assassinos Sádicos 2: Irmãos Famintos",
-          "descricao": "Assassinos Sádicos 2: Irmãos Famintos",
-          "capa": "https://image.tmdb.org/t/p/w780/oD8NCw26rrZQvRvQSqy4qGQXCMW.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836921.mp4"
-        },
-        {
-          "nome": "Assassinos Sádicos 3: Carnificina",
-          "descricao": "Assassinos Sádicos 3: Carnificina",
-          "capa": "https://image.tmdb.org/t/p/w780/mjfFKWtslwYbBpMZhx9nDzrwmzw.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836891.mp4"
         },
         {
           "nome": "Assassinos Sádicos",
@@ -2309,12 +1913,6 @@
           "descricao": "Assombrosas",
           "capa": "https://image.tmdb.org/t/p/w780/6Etd8hNlq0VhnrIxPpDmwPGGQrU.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4837677.mp4"
-        },
-        {
-          "nome": "Ataque 13",
-          "descricao": "Ataque 13",
-          "capa": "https://image.tmdb.org/t/p/w780/qvpAVmHgIXK7Z9pOmxMdUPsN3GO.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836923.mp4"
         },
         {
           "nome": "Ataque dos Mortos-Vivos",
@@ -2359,40 +1957,10 @@
           "url": "http://servidor/movie/{user}/{pass}/4838404.mp4"
         },
         {
-          "nome": "Aterrorizante 2",
-          "descricao": "Aterrorizante 2",
-          "capa": "https://image.tmdb.org/t/p/w780/4L9WmOHyyiAcMgKyiLIhcM51VZG.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837685.mp4"
-        },
-        {
           "nome": "Aterrorizante",
           "descricao": "Aterrorizante",
           "capa": "https://image.tmdb.org/t/p/w780/z0m2BK6eCmaSJCDwS8JbkqDSg9P.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4837644.mp4"
-        },
-        {
-          "nome": "Atividade Paranormal (2007)",
-          "descricao": "Atividade Paranormal (2007)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jV5eAsOTf7zsL4glY51gTW6Vb05.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838402.mp4"
-        },
-        {
-          "nome": "Atividade paranormal 2",
-          "descricao": "Atividade paranormal 2",
-          "capa": "https://image.tmdb.org/t/p/w780/gNouQyuRIVkjxtjtgz5aMO2YMIO.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838401.mp4"
-        },
-        {
-          "nome": "Atividade paranormal 3",
-          "descricao": "Atividade paranormal 3",
-          "capa": "https://image.tmdb.org/t/p/w780/iwscDaCliM8SbLNJYogjRbuzdCB.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838400.mp4"
-        },
-        {
-          "nome": "Atividade Paranormal 4",
-          "descricao": "Atividade Paranormal 4",
-          "capa": "https://image.tmdb.org/t/p/w780/gwsUPIYTHYZ3fv20Py7TkdMSCxQ.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838403.mp4"
         },
         {
           "nome": "Atividade Paranormal Ente Proximo",
@@ -2563,12 +2131,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4836752.mp4"
         },
         {
-          "nome": "Bird Box Barcelona (2023)",
-          "descricao": "Bird Box Barcelona (2023)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tHV8emL6vJ8Gs22BHkrN6B5zbwt.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838399.mp4"
-        },
-        {
           "nome": "Black Friday",
           "descricao": "Black Friday",
           "capa": "https://image.tmdb.org/t/p/w780/vf9Ex4EwSPlwbva4ZJdljsQQOML.jpg",
@@ -2579,6 +2141,12 @@
           "descricao": "Black Ops - Operação Secreta",
           "capa": "https://image.tmdb.org/t/p/w780/wNPg6RIzY92miYevoIUYTFoJqBA.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4837981.mp4"
+        },
+        {
+          "nome": "Boa Noite, Mamãe!",
+          "descricao": "Boa Noite, Mamãe!",
+          "capa": "https://image.tmdb.org/t/p/w780/lwq6ct0AeroUxlXwr49QJiMzf4k.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837749.mp4"
         },
         {
           "nome": "Boliche do Terror",
@@ -2611,12 +2179,6 @@
           "url": "http://servidor/movie/{user}/{pass}/4838178.mp4"
         },
         {
-          "nome": "Boo 2 A Madea Halloween",
-          "descricao": "Boo 2 A Madea Halloween",
-          "capa": "https://image.tmdb.org/t/p/w780/18JeOCuDpVbocIbioIrGrO2A5aq.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838271.mp4"
-        },
-        {
           "nome": "Boogeyman: Seu Medo é Real",
           "descricao": "Boogeyman: Seu Medo é Real",
           "capa": "https://image.tmdb.org/t/p/w780/qf4l5Ph8WOSxSxYBm8zeOuaXOk3.jpg",
@@ -2635,376 +2197,418 @@
           "url": "http://servidor/movie/{user}/{pass}/4838251.mp4"
         },
         {
+          "nome": "0.0MHz (2019)",
+          "descricao": "0.0MHz (2019)",
+          "capa": "https://image.tmdb.org/t/p/w500/oqjWH27iTCb90idRnKs4xp4UHPm.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4836629.mp4"
+        },
+        {
+          "nome": "Alien 1",
+          "descricao": "Alien 1",
+          "capa": "https://image.tmdb.org/t/p/w780/ynyN9hdxL5vq7GnSX8Fdz3TfoTE.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838415.mp4"
+        },
+        {
+          "nome": "Annabelle 1",
+          "descricao": "Annabelle 1",
+          "capa": "https://image.tmdb.org/t/p/w780/jnvQCi7cO3f5oAceTrodDjVvQmB.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838409.mp4"
+        },
+        {
+          "nome": "[REC] 2 Posuidos",
+          "descricao": "[REC] 2 Posuidos",
+          "capa": "http://ocvtab.info/images/83A9LTmRsqmWEfhquZ3cAGoxATp_big.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838060.mp4"
+        },
+        {
+          "nome": "[REC] 2: Possuídos",
+          "descricao": "[REC] 2: Possuídos",
+          "capa": "https://image.tmdb.org/t/p/w780/83A9LTmRsqmWEfhquZ3cAGoxATp.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4836657.mp4"
+        },
+        {
+          "nome": "A Bruxa de Blair 2: O Livro das Sombras",
+          "descricao": "A Bruxa de Blair 2: O Livro das Sombras",
+          "capa": "https://image.tmdb.org/t/p/w780/k8UT6J9GedRoYhKLcbQVuXCZ9SS.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4836932.mp4"
+        },
+        {
+          "nome": "A Entidade 2",
+          "descricao": "A Entidade 2",
+          "capa": "https://image.tmdb.org/t/p/w780/1nKrDcCzDG5LLamYb3dWWenE92L.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838119.mp4"
+        },
+        {
+          "nome": "A Forca 2 - Segundo Ato",
+          "descricao": "A Forca 2 - Segundo Ato",
+          "capa": "http://ocvtab.info/images/r9Se1buPgxxMF5iZ4tIK8AzT5td_big.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838233.mp4"
+        },
+        {
+          "nome": "A Freira 2",
+          "descricao": "A Freira 2",
+          "capa": "https://image.tmdb.org/t/p/w780/omV2IW2OlFTSw6Hih13hz6lFdvP.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837389.mp4"
+        },
+        {
+          "nome": "A Hora do Espanto 2",
+          "descricao": "A Hora do Espanto 2",
+          "capa": "https://image.tmdb.org/t/p/w780/qpqjqYK1WNlNdVCXIx76PD6IRPH.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837608.mp4"
+        },
+        {
+          "nome": "A Hora do Pesadelo 2",
+          "descricao": "A Hora do Pesadelo 2",
+          "capa": "https://image.tmdb.org/t/p/w780/1UgLrkQawCxfC8JnevcmD7LuMCr.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838433.mp4"
+        },
+        {
+          "nome": "A Invocacao 2",
+          "descricao": "A Invocacao 2",
+          "capa": "https://image.tmdb.org/t/p/w780/yJj31N0AbI1fAkVvqynCawfLTUF.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838250.mp4"
+        },
+        {
+          "nome": "A Morte Te Da Parabens 2",
+          "descricao": "A Morte Te Da Parabens 2",
+          "capa": "https://image.tmdb.org/t/p/w780/reqWmoRbgHPWN4OoouHi821azWV.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838447.mp4"
+        },
+        {
+          "nome": "A Mulher de Preto 2: Anjo da Morte",
+          "descricao": "A Mulher de Preto 2: Anjo da Morte",
+          "capa": "https://image.tmdb.org/t/p/w780/kGIZGAwgpMcYXrAZfX8QCfcFMiv.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837943.mp4"
+        },
+        {
+          "nome": "A Volta dos Mortos Vivos 2",
+          "descricao": "A Volta dos Mortos Vivos 2",
+          "capa": "https://image.tmdb.org/t/p/w780/l8Pyhx3nNY5K3NZFrLYobwsB6rb.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838417.mp4"
+        },
+        {
+          "nome": "Abismo do Medo 2",
+          "descricao": "Abismo do Medo 2",
+          "capa": "https://image.tmdb.org/t/p/w780/tkdaEiy0aUMVAV2ZJRezzU15ajV.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837946.mp4"
+        },
+        {
+          "nome": "Alien 2",
+          "descricao": "Alien 2",
+          "capa": "https://image.tmdb.org/t/p/w780/3wgcknoy55ko8LhPQDMWncE8kIO.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838414.mp4"
+        },
+        {
+          "nome": "Alucinações do Passado 2",
+          "descricao": "Alucinações do Passado 2",
+          "capa": "https://image.tmdb.org/t/p/w780/pRYFV0bG0vhlwkW2nU5V09wdhHs.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837024.mp4"
+        },
+        {
+          "nome": "Amaldiçoada 2: O Ritual",
+          "descricao": "Amaldiçoada 2: O Ritual",
+          "capa": "https://image.tmdb.org/t/p/w780/tHzro90vTu4u2tN7RfvYFNJobve.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4836930.mp4"
+        },
+        {
+          "nome": "Amityville 2: A Possessão",
+          "descricao": "Amityville 2: A Possessão",
+          "capa": "https://image.tmdb.org/t/p/w780/99gVExzplZB6ko94HZ1sDGhZnOS.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4836547.mp4"
+        },
+        {
+          "nome": "Amizade Desfeita 2 - Dark Web",
+          "descricao": "Amizade Desfeita 2 - Dark Web",
+          "capa": "https://image.tmdb.org/t/p/w780/gOgagKvS83RwWcNbz7UOFFbIgZn.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838291.mp4"
+        },
+        {
+          "nome": "Annabelle 2: A Criacao do Mal",
+          "descricao": "Annabelle 2: A Criacao do Mal",
+          "capa": "https://image.tmdb.org/t/p/w780/AtlcH0f8mEQGKVIBSgV4GgkTZMr.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838408.mp4"
+        },
+        {
+          "nome": "Assassinos Sádicos 2: Irmãos Famintos",
+          "descricao": "Assassinos Sádicos 2: Irmãos Famintos",
+          "capa": "https://image.tmdb.org/t/p/w780/oD8NCw26rrZQvRvQSqy4qGQXCMW.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4836921.mp4"
+        },
+        {
+          "nome": "Aterrorizante 2",
+          "descricao": "Aterrorizante 2",
+          "capa": "https://image.tmdb.org/t/p/w780/4L9WmOHyyiAcMgKyiLIhcM51VZG.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837685.mp4"
+        },
+        {
+          "nome": "Atividade paranormal 2",
+          "descricao": "Atividade paranormal 2",
+          "capa": "https://image.tmdb.org/t/p/w780/gNouQyuRIVkjxtjtgz5aMO2YMIO.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838401.mp4"
+        },
+        {
+          "nome": "Boo 2 A Madea Halloween",
+          "descricao": "Boo 2 A Madea Halloween",
+          "capa": "https://image.tmdb.org/t/p/w780/18JeOCuDpVbocIbioIrGrO2A5aq.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838271.mp4"
+        },
+        {
           "nome": "Brinquedo Assassino 2",
           "descricao": "Brinquedo Assassino 2",
           "capa": "https://image.tmdb.org/t/p/w780/cFAA6XeDXsSOTfztEOlXU25leen.jpg",
           "url": "http://servidor/movie/{user}/{pass}/4838065.mp4"
         },
         {
-          "nome": "Brinquedo Assassino 3",
-          "descricao": "Brinquedo Assassino 3",
-          "capa": "https://image.tmdb.org/t/p/w780/zA6DKHMHhCCKKAfR7oEiUwF10JR.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838064.mp4"
+          "nome": "[REC] 3 Genesis",
+          "descricao": "[REC] 3 Genesis",
+          "capa": "https://image.tmdb.org/t/p/w780/uLIyUugRBrJrKPAFw3cC4oY31k0.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838059.mp4"
         },
         {
-          "nome": "Brinquedo Assassino",
-          "descricao": "Brinquedo Assassino",
-          "capa": "https://image.tmdb.org/t/p/w780/pdnXDnuAWIc9pwobTQ5XknlcbbS.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837477.mp4"
+          "nome": "[REC] 3: Gênesis",
+          "descricao": "[REC] 3: Gênesis",
+          "capa": "https://image.tmdb.org/t/p/w780/uLIyUugRBrJrKPAFw3cC4oY31k0.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4836656.mp4"
         },
         {
-          "nome": "Brinquedos Do Terror",
-          "descricao": "Brinquedos Do Terror",
-          "capa": "https://image.tmdb.org/t/p/w780/yXJqgPX98cR4FtzLNTcaEEkhlSS.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838125.mp4"
+          "nome": "A Hora do Pesadelo 3",
+          "descricao": "A Hora do Pesadelo 3",
+          "capa": "https://image.tmdb.org/t/p/w780/rl1Iuzu2Vntz86mTHJ5BF0SAty.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838432.mp4"
         },
         {
-          "nome": "Broadcast Signal Intrusion",
-          "descricao": "Broadcast Signal Intrusion",
-          "capa": "https://image.tmdb.org/t/p/w780/jOYdB0x32L2HXlFAMttJ8biopTy.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837689.mp4"
+          "nome": "Alien 3",
+          "descricao": "Alien 3",
+          "capa": "https://image.tmdb.org/t/p/w780/9TM6DMFUJju7GgvxAufZlNLDlki.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838413.mp4"
         },
         {
-          "nome": "Bruxa de Blair",
-          "descricao": "Bruxa de Blair",
-          "capa": "https://image.tmdb.org/t/p/w780/vfdK9NtUqbSgFqvzPJi8kEnq2ee.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838120.mp4"
+          "nome": "Amaldiçoada 3: O Amuleto",
+          "descricao": "Amaldiçoada 3: O Amuleto",
+          "capa": "https://image.tmdb.org/t/p/w780/ApEaqcfphWbSFxD2DEkJ1cxgXRD.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4836915.mp4"
         },
         {
-          "nome": "Bull Shark",
-          "descricao": "Bull Shark",
-          "capa": "https://image.tmdb.org/t/p/w780/vikjHLLlBzFBygV00iQonsUUfhT.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837146.mp4"
+          "nome": "Annabelle 3: De Volta Para Casa",
+          "descricao": "Annabelle 3: De Volta Para Casa",
+          "capa": "https://image.tmdb.org/t/p/w780/xQesP4oRskVR8fUMvilhY7DUMJt.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838244.mp4"
         },
         {
-          "nome": "Bunker",
-          "descricao": "Bunker",
-          "capa": "https://image.tmdb.org/t/p/w780/rGuzyTaghYm6Uo3dbNufsUInUOX.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837245.mp4"
+          "nome": "Ao 3º Dia",
+          "descricao": "Ao 3º Dia",
+          "capa": "https://image.tmdb.org/t/p/w780/uLmr2q3ZcQ8pqSUxUkekcRbpuAz.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837718.mp4"
         },
         {
-          "nome": "Cabana da Possessão",
-          "descricao": "Cabana da Possessão",
-          "capa": "https://image.tmdb.org/t/p/w780/byNUpSJROMwBetra4bLaq0Yffe4.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838106.mp4"
+          "nome": "Assassinos Sádicos 3: Carnificina",
+          "descricao": "Assassinos Sádicos 3: Carnificina",
+          "capa": "https://image.tmdb.org/t/p/w780/mjfFKWtslwYbBpMZhx9nDzrwmzw.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4836891.mp4"
         },
         {
-          "nome": "Cabana do Inferno",
-          "descricao": "Cabana do Inferno",
-          "capa": "https://image.tmdb.org/t/p/w780/Agag2I8mx2NmVDMdEx7jaV4orbQ.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837072.mp4"
+          "nome": "Atividade paranormal 3",
+          "descricao": "Atividade paranormal 3",
+          "capa": "https://image.tmdb.org/t/p/w780/iwscDaCliM8SbLNJYogjRbuzdCB.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838400.mp4"
         },
         {
-          "nome": "Caçada Fantasma",
-          "descricao": "Caçada Fantasma",
-          "capa": "https://image.tmdb.org/t/p/w780/zrpS6V3628FjZtVETRIGhmJ1UbC.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837374.mp4"
+          "nome": "[REC] 4 Apocalipse",
+          "descricao": "[REC] 4 Apocalipse",
+          "capa": "https://image.tmdb.org/t/p/w780/uUGdIdCl8Fy4TRcXLizRCDPQJ5R.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838058.mp4"
         },
         {
-          "nome": "Caçada Humana",
-          "descricao": "Caçada Humana",
-          "capa": "https://image.tmdb.org/t/p/w780/lpX8szjdzaXqxKBiV8xfRVNzSiu.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837555.mp4"
+          "nome": "[REC] 4: Apocalipse",
+          "descricao": "[REC] 4: Apocalipse",
+          "capa": "https://image.tmdb.org/t/p/w780/uUGdIdCl8Fy4TRcXLizRCDPQJ5R.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4836655.mp4"
         },
         {
-          "nome": "Caçada Sangrenta",
-          "descricao": "Caçada Sangrenta",
-          "capa": "https://image.tmdb.org/t/p/w780/5Po7cBJ7YWLE3HbkoJKZyCJ4ESq.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836890.mp4"
+          "nome": "A Experiência 4: O Despertar",
+          "descricao": "A Experiência 4: O Despertar",
+          "capa": "https://image.tmdb.org/t/p/w780/3RzU7WX8A3uVt9Hm1Pu5XHLyXfG.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838054.mp4"
         },
         {
-          "nome": "Caçada Sinistra",
-          "descricao": "Caçada Sinistra",
-          "capa": "https://image.tmdb.org/t/p/w780/dVSHf2mc9RvaaGZWf1Vq0wTO970.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837193.mp4"
+          "nome": "A Hora do Pesadelo 4",
+          "descricao": "A Hora do Pesadelo 4",
+          "capa": "https://image.tmdb.org/t/p/w780/HNZR6ndiLkaQlAdovVDVTl1LgL.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838431.mp4"
         },
         {
-          "nome": "Caçada",
-          "descricao": "Caçada",
-          "capa": "https://image.tmdb.org/t/p/w780/bVVDEkp9iaomfuwZuo1fnL8s7Oe.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837810.mp4"
+          "nome": "Amityville 4 - A Fuga do Mal",
+          "descricao": "Amityville 4 - A Fuga do Mal",
+          "capa": "https://image.tmdb.org/t/p/w780/eurAv7kDhAejsKXVamF6EMZM2DG.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837070.mp4"
         },
         {
-          "nome": "Cacador de Demonios",
-          "descricao": "Cacador de Demonios",
-          "capa": "https://image.tmdb.org/t/p/w780/6LLwNYNhS60arNqOTRZs3vvKaV3.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838290.mp4"
+          "nome": "Atividade Paranormal 4",
+          "descricao": "Atividade Paranormal 4",
+          "capa": "https://image.tmdb.org/t/p/w780/gwsUPIYTHYZ3fv20Py7TkdMSCxQ.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838403.mp4"
         },
         {
-          "nome": "Caçados",
-          "descricao": "Caçados",
-          "capa": "https://image.tmdb.org/t/p/w780/hOuF1Egtx151TgJKuFetK9NkEHy.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838162.mp4"
+          "nome": "A Hora do Pesadelo 5",
+          "descricao": "A Hora do Pesadelo 5",
+          "capa": "https://image.tmdb.org/t/p/w780/8dixCFe1reuGK7Y0FvHfaKUE0IE.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838430.mp4"
         },
         {
-          "nome": "Caçando Ava Bravo",
-          "descricao": "Caçando Ava Bravo",
-          "capa": "https://image.tmdb.org/t/p/w780/i2Hy3c0CZsyltiZVs5UdTNhUYlv.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837760.mp4"
+          "nome": "A Hora do Pesadelo 6",
+          "descricao": "A Hora do Pesadelo 6",
+          "capa": "https://image.tmdb.org/t/p/w780/7KP3ulHxEGo2fOGosmRsPoyPha0.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838429.mp4"
         },
         {
-          "nome": "Cachinhos Dourados e os Três Ursos: Morte e Mingau",
-          "descricao": "Cachinhos Dourados e os Três Ursos: Morte e Mingau",
-          "capa": "https://image.tmdb.org/t/p/w780/1CgmX7TLTYi1q79r2iGIe3yPmg.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836962.mp4"
+          "nome": "7 Desejos",
+          "descricao": "7 Desejos",
+          "capa": "https://image.tmdb.org/t/p/w780/hZIeMWNciyHyhIqrLiZXJ4VgXHb.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838266.mp4"
         },
         {
-          "nome": "Cadáver",
-          "descricao": "Cadáver",
-          "capa": "https://image.tmdb.org/t/p/w780/uwf7FawiYVwnaP8S6ReLLziqWmj.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837617.mp4"
+          "nome": "Apartamento 7A",
+          "descricao": "Apartamento 7A",
+          "capa": "https://image.tmdb.org/t/p/w780/oyZCDnH17nPtZxAomgLqPjMGqS2.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837309.mp4"
         },
         {
-          "nome": "Caixa Preta",
-          "descricao": "Caixa Preta",
-          "capa": "https://image.tmdb.org/t/p/w780/9Ee7gyWAF3OXRnsUOAMwB1Rwgmf.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838152.mp4"
+          "nome": "A Hora do Pesadelo 7: 0 Novo Pesadelo, O Retorno de Freddy Krueger (1994)",
+          "descricao": "A Hora do Pesadelo 7: 0 Novo Pesadelo, O Retorno de Freddy Krueger (1994)",
+          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/j2QUKStp4gK4jJ5JkDPkJlpoRyk.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838428.mp4"
         },
         {
-          "nome": "Calafrios",
-          "descricao": "Calafrios",
-          "capa": "https://image.tmdb.org/t/p/w780/so45gAqZy8SrTp5kMJDw8XUiA7l.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836849.mp4"
+          "nome": "13 Dias no Lago da Morte",
+          "descricao": "13 Dias no Lago da Morte",
+          "capa": "https://image.tmdb.org/t/p/w780/lpzEoqapKvczwg9tFeQ07BfZRdy.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4836750.mp4"
         },
         {
-          "nome": "Câmera Mortal",
-          "descricao": "Câmera Mortal",
-          "capa": "https://image.tmdb.org/t/p/w780/hLyIHHf1nHXi831BOJUgT1uSlcy.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837274.mp4"
+          "nome": "13 exorcismos",
+          "descricao": "13 exorcismos",
+          "capa": "https://image.tmdb.org/t/p/w780/8LpnMIqpRiwxpbGR33ALCmVl7gj.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837658.mp4"
         },
         {
-          "nome": "Campo da Morte",
-          "descricao": "Campo da Morte",
-          "capa": "https://image.tmdb.org/t/p/w780/h8FGERBChcUNEUxegGFn16BNIvs.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837042.mp4"
+          "nome": "13 Fantasmas",
+          "descricao": "13 Fantasmas",
+          "capa": "https://image.tmdb.org/t/p/w780/rVcigGnXNtYQoBAhTWGAS9o03jc.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838443.mp4"
         },
         {
-          "nome": "Campo do Medo",
-          "descricao": "Campo do Medo",
-          "capa": "https://image.tmdb.org/t/p/w780/iANNk5aJZecfESjS7CJGgZ49YtI.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838242.mp4"
+          "nome": "Ataque 13",
+          "descricao": "Ataque 13",
+          "capa": "https://image.tmdb.org/t/p/w780/qvpAVmHgIXK7Z9pOmxMdUPsN3GO.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4836923.mp4"
         },
         {
-          "nome": "Candyman 2 - A Vingança",
-          "descricao": "Candyman 2 - A Vingança",
-          "capa": "https://image.tmdb.org/t/p/w780/hhzyAnSrcgMx11aYg9vtQVo6jkJ.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836844.mp4"
+          "nome": "15 Câmeras",
+          "descricao": "15 Câmeras",
+          "capa": "https://image.tmdb.org/t/p/w780/w2aD11rXlALjQLMbj9FZlGeS7Vg.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4836963.mp4"
         },
         {
-          "nome": "Canibais",
-          "descricao": "Canibais",
-          "capa": "https://image.tmdb.org/t/p/w780/cPF6HXv3oRTa3THyRJiibYyxvfM.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837069.mp4"
+          "nome": "Apollo 18",
+          "descricao": "Apollo 18",
+          "capa": "https://image.tmdb.org/t/p/w780/a9EPf0iGlIVF8EeUgOXlAUaoWM.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838087.mp4"
         },
         {
-          "nome": "Canto dos Ossos",
-          "descricao": "Canto dos Ossos",
-          "capa": "https://image.tmdb.org/t/p/w780/uaBVCFFEWqI38RLkbRw3NHeLKbA.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837013.mp4"
+          "nome": "30 Dias de Noite 1",
+          "descricao": "30 Dias de Noite 1",
+          "capa": "http://ocvtab.info/images/b3B9y2KRlBCveMKuQERbajuJzRK_big.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838442.mp4"
         },
         {
-          "nome": "Caranguejos Assassinos",
-          "descricao": "Caranguejos Assassinos",
-          "capa": "https://image.tmdb.org/t/p/w780/nXD42lpGGBG0kdqh5y2tmKPU8J2.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837026.mp4"
+          "nome": "30 Dias de Noite 2",
+          "descricao": "30 Dias de Noite 2",
+          "capa": "https://image.tmdb.org/t/p/w780/b3B9y2KRlBCveMKuQERbajuJzRK.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838441.mp4"
         },
         {
-          "nome": "Cargo",
-          "descricao": "Cargo",
-          "capa": "https://image.tmdb.org/t/p/w780/cdPSUck4tBRvRu6DFk6XciDrssn.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838398.mp4"
+          "nome": "30 Dias de Noite 2: Dias Sombrios",
+          "descricao": "30 Dias de Noite 2: Dias Sombrios",
+          "capa": "https://image.tmdb.org/t/p/w780/b3B9y2KRlBCveMKuQERbajuJzRK.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4836578.mp4"
         },
         {
-          "nome": "Carona Aterrorizante",
-          "descricao": "Carona Aterrorizante",
-          "capa": "https://image.tmdb.org/t/p/w780/2fyv8VPNOMZRoL239rJZqBgycSu.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837496.mp4"
+          "nome": "31 - A Morte é a Única Saída",
+          "descricao": "31 - A Morte é a Única Saída",
+          "capa": "https://image.tmdb.org/t/p/w780/jHkIIkP4O0vUkSACcizOPZQIiF7.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4836577.mp4"
         },
         {
-          "nome": "Carrie: A Estranha",
-          "descricao": "Carrie: A Estranha",
-          "capa": "https://image.tmdb.org/t/p/w780/bDgI10ARAA8xgeIOtEnQpYeYymA.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837737.mp4"
+          "nome": "60 Minutos para Morrer",
+          "descricao": "60 Minutos para Morrer",
+          "capa": "https://image.tmdb.org/t/p/w780/i5pJ8IoOanVAPBzKi3GiVnGlOld.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838440.mp4"
         },
         {
-          "nome": "Casa das Trevas 2",
-          "descricao": "Casa das Trevas 2",
-          "capa": "https://image.tmdb.org/t/p/w780/ylMdiIu3CGFHd3yvvd0DqHTKcCl.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838289.mp4"
+          "nome": "A Casa dos 1000 Corpos",
+          "descricao": "A Casa dos 1000 Corpos",
+          "capa": "https://image.tmdb.org/t/p/w780/jN1cpttVUjNqbhzRXDt8QVPtGh8.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4836967.mp4"
         },
         {
-          "nome": "Casamento Sangrento",
-          "descricao": "Casamento Sangrento",
-          "capa": "https://image.tmdb.org/t/p/w780/k5dJuAdjv1wCq2Vzj1GZfwGmLoU.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838114.mp4"
+          "nome": "1303 - Apartamento do Mal",
+          "descricao": "1303 - Apartamento do Mal",
+          "capa": "https://image.tmdb.org/t/p/w780/n3MlYZPW6erXCyDf2EHf269qUnu.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837985.mp4"
         },
         {
-          "nome": "Caso 39",
-          "descricao": "Caso 39",
-          "capa": "https://image.tmdb.org/t/p/w780/2QPs8f22LceRvKLjX177Y6sNcYX.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837236.mp4"
+          "nome": "1408",
+          "descricao": "1408",
+          "capa": "https://image.tmdb.org/t/p/w780/nBwGQFymu3EhnBnhNSN1GX7zsZL.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4836579.mp4"
         },
         {
-          "nome": "Castigos da Traição",
-          "descricao": "Castigos da Traição",
-          "capa": "https://image.tmdb.org/t/p/w780/u90aWvBPYjUl8HZa2aUMmucQZoT.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837352.mp4"
+          "nome": "1978",
+          "descricao": "1978",
+          "capa": "https://image.tmdb.org/t/p/w780/vjLOK4VEISFIUgSw0GXEEon9qNJ.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4837081.mp4"
         },
         {
-          "nome": "Catacumbas",
-          "descricao": "Catacumbas",
-          "capa": "https://image.tmdb.org/t/p/w780/m21rL1VZ7vPUqybsRI92h0ZZ4gC.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836674.mp4"
+          "nome": "Alien: A Ressurreição (1997)",
+          "descricao": "Alien: A Ressurreição (1997)",
+          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lBQihuqaiRFZEzQh3M5uKXfmW15.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838412.mp4"
         },
         {
-          "nome": "Cativeiro",
-          "descricao": "Cativeiro",
-          "capa": "https://image.tmdb.org/t/p/w780/7hamq7tUzQJjUyTJGpvDU4rhD7K.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837243.mp4"
+          "nome": "Atividade Paranormal (2007)",
+          "descricao": "Atividade Paranormal (2007)",
+          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jV5eAsOTf7zsL4glY51gTW6Vb05.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838402.mp4"
         },
         {
-          "nome": "Ceia Macabra",
-          "descricao": "Ceia Macabra",
-          "capa": "https://image.tmdb.org/t/p/w780/irQGfw7AD3j9EuFUrsRbmpJnQLT.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837456.mp4"
+          "nome": "A Casa do Medo - Incidente em Ghostland (2018)",
+          "descricao": "A Casa do Medo - Incidente em Ghostland (2018)",
+          "capa": "https://image.tmdb.org/t/p/w500/dheVE1P3Heut1AjpW0Kgp6L1F0.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838294.mp4"
         },
         {
-          "nome": "Celebração Macabra",
-          "descricao": "Celebração Macabra",
-          "capa": "https://image.tmdb.org/t/p/w780/dGBzE0g3IFbSiy4TbBPpCo3P99J.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837121.mp4"
+          "nome": "All You Need Is Blood (2023)",
+          "descricao": "All You Need Is Blood (2023)",
+          "capa": "https://image.tmdb.org/t/p/w500/tGxzJqJvGxMKWyVVUSAyPW24nL6.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4836807.mp4"
         },
         {
-          "nome": "Cellar Door",
-          "descricao": "Cellar Door",
-          "capa": "https://image.tmdb.org/t/p/w780/wgtlthcFIgrNTdjh3xiTgm0eYfx.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837283.mp4"
+          "nome": "Bird Box Barcelona (2023)",
+          "descricao": "Bird Box Barcelona (2023)",
+          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tHV8emL6vJ8Gs22BHkrN6B5zbwt.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838399.mp4"
         },
         {
-          "nome": "Cemiterio Maldito",
-          "descricao": "Cemiterio Maldito",
-          "capa": "https://image.tmdb.org/t/p/w780/7PQD7f5vGYlk79JipIMGUaBQOgA.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838264.mp4"
+          "nome": "#AMFAD: All My Friends Are Dead (2024)",
+          "descricao": "#AMFAD: All My Friends Are Dead (2024)",
+          "capa": "https://image.tmdb.org/t/p/w500/wMaBBxGaPlxvmSebHOzuSaMbO00.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4836799.mp4"
         },
         {
-          "nome": "Cemitério Maldito: A Origem",
-          "descricao": "Cemitério Maldito: A Origem",
-          "capa": "https://image.tmdb.org/t/p/w780/cTtrFUxMKUX4ZGfMfydym2AZQba.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837564.mp4"
-        },
-        {
-          "nome": "Censor",
-          "descricao": "Censor",
-          "capa": "https://image.tmdb.org/t/p/w780/1FOEEtGFPp5cgpLfPQVMB0UNVpI.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836908.mp4"
-        },
-        {
-          "nome": "Céu Vermelho-Sangue",
-          "descricao": "Céu Vermelho-Sangue",
-          "capa": "https://image.tmdb.org/t/p/w780/zacyfceQWlgA1PbL7PCs8bRTPsI.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837986.mp4"
-        },
-        {
-          "nome": "Chamas da Vingança",
-          "descricao": "Chamas da Vingança",
-          "capa": "https://image.tmdb.org/t/p/w780/w9BZFaK8MEwKjLtyFUS5zoPIYo1.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836848.mp4"
-        },
-        {
-          "nome": "Chernobyl: Sinta a Radiação",
-          "descricao": "Chernobyl: Sinta a Radiação",
-          "capa": "https://image.tmdb.org/t/p/w780/9kOflOXZFGjcbs6AZOZ6PxQnF7W.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837747.mp4"
-        },
-        {
-          "nome": "Choque Mortal",
-          "descricao": "Choque Mortal",
-          "capa": "https://image.tmdb.org/t/p/w780/ikPUapNEeOfklpTcoBWOLmi0WLB.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836789.mp4"
-        },
-        {
-          "nome": "Ciclo Mortal",
-          "descricao": "Ciclo Mortal",
-          "capa": "https://image.tmdb.org/t/p/w780/xyoFYFOZOIRVayl412LVwu8eJdi.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837184.mp4"
-        },
-        {
-          "nome": "Cidade das Trevas",
-          "descricao": "Cidade das Trevas",
-          "capa": "https://image.tmdb.org/t/p/w780/jQoUqpBZxF1rloQadqJfSMzPu95.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837528.mp4"
-        },
-        {
-          "nome": "Cigarros Mortais",
-          "descricao": "Cigarros Mortais",
-          "capa": "https://image.tmdb.org/t/p/w780/vFO43OAqQLP1ojSLZzQUpB01GGD.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836702.mp4"
-        },
-        {
-          "nome": "Cloverfield A Particula de Deus",
-          "descricao": "Cloverfield A Particula de Deus",
-          "capa": "http://ocvtab.info/images/b5tMtsPWiypKCKk0fHyjAqz93gU_big.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4838397.mp4"
-        },
-        {
-          "nome": "Clowntergeist",
-          "descricao": "Clowntergeist",
-          "capa": "https://image.tmdb.org/t/p/w780/6FKljfqvKmdttj6D9EADy6iGpQT.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837865.mp4"
-        },
-        {
-          "nome": "Clube da Mordida",
-          "descricao": "Clube da Mordida",
-          "capa": "https://image.tmdb.org/t/p/w780/gfxjnBXLLZKCEz0YivsClBFxerc.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837616.mp4"
-        },
-        {
-          "nome": "Coelhos Assassinos",
-          "descricao": "Coelhos Assassinos",
-          "capa": "https://image.tmdb.org/t/p/w780/7NUSThdUw8gnnRqKUIZGbJdaVSZ.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837057.mp4"
-        },
-        {
-          "nome": "Colega de Quarto",
-          "descricao": "Colega de Quarto",
-          "capa": "https://image.tmdb.org/t/p/w780/9rUeTD5NP0WTBaPDK3RMyi36Cef.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837941.mp4"
-        },
-        {
-          "nome": "Colheita Sombria",
-          "descricao": "Colheita Sombria",
-          "capa": "https://image.tmdb.org/t/p/w780/eeePA5kvAt5swaBAi3YLJjLDHHz.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837558.mp4"
-        },
-        {
-          "nome": "Colinas de Sangue",
-          "descricao": "Colinas de Sangue",
-          "capa": "https://image.tmdb.org/t/p/w780/23KP5NlINlYTL2hISrZ6C7gYvxV.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837183.mp4"
-        },
-        {
-          "nome": "Com a Maldade na Alma",
-          "descricao": "Com a Maldade na Alma",
-          "capa": "https://image.tmdb.org/t/p/w780/lyCU3gyCKUEvrOrSoimhtgSHrDk.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837023.mp4"
-        },
-        {
-          "nome": "Condado Macabro",
-          "descricao": "Condado Macabro",
-          "capa": "https://image.tmdb.org/t/p/w780/qeBVxzEDIC0LRrkaKVDinR6RUn6.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4837088.mp4"
-        },
-        {
-          "nome": "Conduta Mortal",
-          "descricao": "Conduta Mortal",
-          "capa": "https://image.tmdb.org/t/p/w780/84xV6quOSUVbeo30vuTpATuOfOE.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836910.mp4"
-        },
-        {
-          "nome": "Conexão Macabra",
-          "descricao": "Conexão Macabra",
-          "capa": "https://image.tmdb.org/t/p/w780/laCWGx1yIsQPejNpsfmdA3aQbHC.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4836756.mp4"
+          "nome": "2035: Dimensão Proibida",
+          "descricao": "2035: Dimensão Proibida",
+          "capa": "https://image.tmdb.org/t/p/w780/6sMswNlvoCXK0wX14NRzSFRRIFs.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/4838024.mp4"
         }
       ]
     }
