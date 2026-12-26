@@ -7,1126 +7,2236 @@
       "subAlbuns": [],
       "itens": [
         {
-          "nome": "A Criança do Lago",
-          "descricao": "A Criança do Lago",
+          "nome": "“O Morro dos Ventos Uivantes” [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/lgUKl2DgbZwnT9f3y7F1Z5Cpvc7.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088597.mp4"
+        },
+        {
+          "nome": "(Des)controle [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/bXZs5jGPToGzNNRlG6o88zomZ0y.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088413.mp4"
+        },
+        {
+          "nome": "#Natal [L] [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/5URTjJVVfX6Z5M48PiRqoWCFhY6.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089181.mp4"
+        },
+        {
+          "nome": "23.000 Vidas [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/iABvE2vyn7ZorgMlDqtIElpDaLn.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088921.mp4"
+        },
+        {
+          "nome": "A Arte de Ser Heumann [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/k9uyh5Fdm2d2cdpNryVvlsnpTnM.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089875.mp4"
+        },
+        {
+          "nome": "A Árvore Que Chorava Sangue [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/eGPrd0tOYLToHpLFZ78X4rITnE1.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088430.mp4"
+        },
+        {
+          "nome": "A Bahia Me Fez Assim [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/lLgRVHa0zk80ccdOosBJD5ndNFk.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088935.mp4"
+        },
+        {
+          "nome": "A Batalha de Monte Cassino [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/g9IW9g7z2bCWPvMHYVlYhdPsMYc.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089876.mp4"
+        },
+        {
+          "nome": "À Beira do Colapso [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/7yrsoq15ZNkZWb2d0ibccJIyClt.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090071.mp4"
+        },
+        {
+          "nome": "A Boca do Diabo [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/2CZecxLrTSmzngWqIGganSMg6gK.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088976.mp4"
+        },
+        {
+          "nome": "A Busca pelo Ouro de Tom Sawyer [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/1qWBoXSXFgblBZkmkHJQupA3wk9.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088892.mp4"
+        },
+        {
+          "nome": "A Caixa do Demônio [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/sWvD8xyDX9JK85tWC96wLyHtToe.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090110.mp4"
+        },
+        {
+          "nome": "A Canção da Morte [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/yiEkGNiXPKgyRGyqy3MfCVEoRx1.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089986.mp4"
+        },
+        {
+          "nome": "A Carne é Fraca [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/ohDpnyae3OZwj2CYq47sI5d428A.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090111.mp4"
+        },
+        {
+          "nome": "A Casa das Sete Vampiras [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/oOWucBkCaezCSte1l6tgzRmgcSn.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090059.mp4"
+        },
+        {
+          "nome": "A Casa de Verão [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/thYgwU7wrT1mb3SJklkmJnAzxTS.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088755.mp4"
+        },
+        {
+          "nome": "A Cidade dos Sonhos [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/dp0jlDZv6z3nY23kbmasgNLFZyd.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088411.mp4"
+        },
+        {
+          "nome": "A Colecionadora Você é o Próximo [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/oLrpALaHOuTIgc4xyCCD8nwAmHo.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089837.mp4"
+        },
+        {
+          "nome": "A Colega Perfeita [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/36zoDJG52EkHnMm60M9BdLw8Siv.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088409.mp4"
+        },
+        {
+          "nome": "A Conspiração Condor [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/rAUpfmmFhQAWeO5f7joqEwL28nv.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089159.mp4"
+        },
+        {
+          "nome": "A Costa Rican Wedding [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/knKhFVyhttpBbM96D2rYQCGWAbn.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088698.mp4"
+        },
+        {
+          "nome": "A Costureira [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/Qso0177z6RrRFTHeblgjJEzpxX.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088410.mp4"
+        },
+        {
+          "nome": "A Criança do Lago [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
           "capa": "https://image.tmdb.org/t/p/w780/mzhCtvU0zQI2r2fw7yawmabPkg1.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012544.mp4"
+          "url": "http://servidor/movie/{user}/{pass}/5089772.mp4"
         },
         {
-          "nome": "A Maravilhosa Árvore Encantada",
-          "descricao": "A Maravilhosa Árvore Encantada",
+          "nome": "A Desconhecida [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/mvYE5zYJdmMyMAOSzNLN2L9ReyW.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088754.mp4"
+        },
+        {
+          "nome": "A Divina Comédia Inferno [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/x7WwsvQLv3q4a2O7tvkAfG2s4Jz.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090072.mp4"
+        },
+        {
+          "nome": "A Dog's Perfect Christmas [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/TSsdfaD0gGlVqBuy2xYxr3RTaL.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089815.mp4"
+        },
+        {
+          "nome": "A Dois Passos do Assassino [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/xbBpMvfntGLYSQ3MJ39cOt5NGgD.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088407.mp4"
+        },
+        {
+          "nome": "A Edição do Nordeste [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/iCY5jx25RLZT9HeI5fxOFoQhhl5.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089130.mp4"
+        },
+        {
+          "nome": "A Estação do Terror [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/rYK1AOAKxdpQlCJHCoejAMwGYXt.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089024.mp4"
+        },
+        {
+          "nome": "A Estrela de Cinema e o Cowboy [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/8nbLEajV2HU79HNuAaO4ll3L5M8.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089856.mp4"
+        },
+        {
+          "nome": "A Fábrica de Fake News [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/9BzHo1CfB1yFAowe3E0THzucek6.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088731.mp4"
+        },
+        {
+          "nome": "A Fábrica de Sonhos [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/aVGLabhepdMrJbpeJvz5nFfvTkg.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090026.mp4"
+        },
+        {
+          "nome": "A Fabulosa Máquina do Tempo [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/gLdFq6yVPJCzLy6RmWfkGKPUS47.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089958.mp4"
+        },
+        {
+          "nome": "A Família que Escolhi [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/zwXvzUfxIp2I0HmwoFOBOv3CWNo.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088813.mp4"
+        },
+        {
+          "nome": "A Fera do Pântano [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/hxg4RRGVJ2FTq6C38dGaOKu57l8.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088945.mp4"
+        },
+        {
+          "nome": "A Fortuna de Escobar [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/xbhskNIkQTyxoLvruk1R3uZZkme.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088424.mp4"
+        },
+        {
+          "nome": "A Garota no Porão [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/b6ftf7urcngXPDK4i8wfzhLSqsG.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090003.mp4"
+        },
+        {
+          "nome": "A Greve da Seleção da França [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/xy5oC3dWw2OuSUHXIBPm6XQLk8n.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088423.mp4"
+        },
+        {
+          "nome": "A Hipótese do Amor [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/9TQyjZ9PHCiPR8eylF8dulUFreu.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089163.mp4"
+        },
+        {
+          "nome": "A História de uma Campeã [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/jK4s2roZN1jO1nyaIcD0pmHnoXT.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089877.mp4"
+        },
+        {
+          "nome": "A História do Som [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/dR7HYAE56gEY8WcGVRZPLS3GEaR.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088418.mp4"
+        },
+        {
+          "nome": "A Hora do Vampiro [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/ybGTVT8kDF4vUi2iew9e2RPvJWm.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089878.mp4"
+        },
+        {
+          "nome": "A Ilha Esquecida [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/7OTbIk4TwYzpvf1GbOGXAFafxiz.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089793.mp4"
+        },
+        {
+          "nome": "A Indústria do Vício [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/jytXj7LMo5JHZqhDeUy1o0xrJKr.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089729.mp4"
+        },
+        {
+          "nome": "A Invocação [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/q9zpI0hjuFFp08zInzwuvhcvglX.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088756.mp4"
+        },
+        {
+          "nome": "A Ladra Solitária [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/gmmCh2BvTKp0YGT2FYG0eOQJELi.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089816.mp4"
+        },
+        {
+          "nome": "A Lei dos Mortos [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/eNyj1J1GMasLYzss61o2rXz8Lpi.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090027.mp4"
+        },
+        {
+          "nome": "A Lista [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/fHvjzhNOV21F4x4a4KQLquzKwQx.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090060.mp4"
+        },
+        {
+          "nome": "A Lista do Papai Noel [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/gp9SDNVpkn5fSJjNv8CFP9D2Pvs.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089817.mp4"
+        },
+        {
+          "nome": "A Magia do Natal [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/rsbPDYySA4XhSCz9HTgBAqpZNuh.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088814.mp4"
+        },
+        {
+          "nome": "A Maldição da Prisão [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/8VxIDcJVUXRI4HUg5qEuGe5Yxa9.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090028.mp4"
+        },
+        {
+          "nome": "A Maldição do Casamento [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/ftAgBfDGfzLfnuHEz8nDOup4PD3.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088864.mp4"
+        },
+        {
+          "nome": "A Mansão Savage [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/k5Maipij0lwfTWJSs6xq3dcCWVj.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088967.mp4"
+        },
+        {
+          "nome": "A Maravilhosa Árvore Encantada [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
           "capa": "https://image.tmdb.org/t/p/w780/a21jFmzFUVCw2anR8YIhwACOuJM.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012512.mp4"
+          "url": "http://servidor/movie/{user}/{pass}/5089802.mp4"
         },
         {
-          "nome": "A Milícia",
-          "descricao": "A Milícia",
+          "nome": "A Memória do Cheiro das Coisas [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/2CO17K4kQVec8Gpja07iC8xNbkJ.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088419.mp4"
+        },
+        {
+          "nome": "A Metade de Nós [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/6yx6Tp46q2CKrcllKo3UWLvfd3F.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088420.mp4"
+        },
+        {
+          "nome": "A Milícia [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
           "capa": "https://image.tmdb.org/t/p/w780/2rQ71qs5zgevc241I8riBGiWrwr.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012551.mp4"
+          "url": "http://servidor/movie/{user}/{pass}/5089768.mp4"
         },
         {
-          "nome": "A Origem dos Red Hot Chili Peppers: Nosso Irmão Hillel",
-          "descricao": "A Origem dos Red Hot Chili Peppers: Nosso Irmão Hillel",
+          "nome": "A Minha História Já Fala Por Mim [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/4EYK9kpQYzZMO4TyQJfwBw0CfBd.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090112.mp4"
+        },
+        {
+          "nome": "A Morte de Robin Hood [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/o0QndnepFPWget2kdKpzh26RBYt.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089169.mp4"
+        },
+        {
+          "nome": "A Morte do Demônio Em Chamas [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/fteLdvfRnltfLjAEnsl5E3vImnW.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089049.mp4"
+        },
+        {
+          "nome": "A Mulher Mais Rica do Mundo [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/kYQ7nDESAkYR08RSz4PQe7J0YlO.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088706.mp4"
+        },
+        {
+          "nome": "A Noa - A Nova Onda Apocalipse [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/iFijFGUp4mLeVFoAgWOxzsZ5Aju.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090113.mp4"
+        },
+        {
+          "nome": "A Noite de Alaíde [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/8LxWT9Sp8v4cX7dlXUcGa7YvnHf.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089921.mp4"
+        },
+        {
+          "nome": "A Noiva do Ano [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/geFc71rCYM8fErbROLY6n1LfAS6.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088687.mp4"
+        },
+        {
+          "nome": "A Noiva! [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/vZyvkXrfGJddE3ZoVPC2lhvb91W.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088421.mp4"
+        },
+        {
+          "nome": "A Odisseia [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/b82gpDmbbDZGywc0Zq1t2N3wWj5.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089920.mp4"
+        },
+        {
+          "nome": "A Origem dos Red Hot Chili Peppers Nosso Irmão Hillel [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
           "capa": "https://image.tmdb.org/t/p/w780/5yaZn7arwlDSdiEH8aAxSArVJ0t.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012321.mp4"
+          "url": "http://servidor/movie/{user}/{pass}/5089790.mp4"
         },
         {
-          "nome": "A Story of Derry",
-          "descricao": "A Story of Derry",
+          "nome": "A Pequena Amélie [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/fSGMCWbFXzfWHLnoaJBnm74viGo.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088422.mp4"
+        },
+        {
+          "nome": "A Place Without Fear [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/zHdRsmSAo02NBVCArQJXDzU7hTM.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088733.mp4"
+        },
+        {
+          "nome": "A Plantação [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/44CSnSB3xNkaq4IyQctQzDwlgzi.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090004.mp4"
+        },
+        {
+          "nome": "A Porrada Vai Comer! [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/2ujZDnUE0g309LxhLtQFIDQgGyM.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088707.mp4"
+        },
+        {
+          "nome": "A Primeira Ministra - A História De Jacinda Ardern [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/dykrjXYUkS6wUSCZNEgFMKb5HxY.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089025.mp4"
+        },
+        {
+          "nome": "A Profecia de um Guerreiro [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/bb3JuXrt5mpxbBiqffNEqKVTAAc.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090045.mp4"
+        },
+        {
+          "nome": "A Proud Family Wizmas [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/xfDYqv4GSPMm1sK7yADzd9l5bex.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089919.mp4"
+        },
+        {
+          "nome": "A Revolução dos Bichos [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/k8gLdDCymMWSHivaxoWy7eOzdjQ.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088980.mp4"
+        },
+        {
+          "nome": "A Rocha Encantada - Um Presente Especial [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/pW1hgAe4WN7XDAoHsPKUzwzN5uz.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090029.mp4"
+        },
+        {
+          "nome": "A Sociedade dos Assassinos [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/97dQxVBqcWmvZNVtriLP2n5YCsN.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088894.mp4"
+        },
+        {
+          "nome": "A Solidão dos Lagartos [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/biSqWLYrgrsjmVPN55C0fK5wos4.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089045.mp4"
+        },
+        {
+          "nome": "A Sombra de Um Futuro [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/pLNiu9uUnmoxQrQzIwWS7K8Z3rq.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088426.mp4"
+        },
+        {
+          "nome": "A Story of Derry [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
           "capa": "https://image.tmdb.org/t/p/w780/9duTLm4Xk62wGIWJBfdco9lPHvW.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012504.mp4"
+          "url": "http://servidor/movie/{user}/{pass}/5089818.mp4"
         },
         {
-          "nome": "Amigas Sem Filtro",
-          "descricao": "Amigas Sem Filtro",
+          "nome": "A Torradeira [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/d02bWfVmn1W9Qn3Vng4Vt0CMXFP.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088425.mp4"
+        },
+        {
+          "nome": "A Toxic Love Story [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/i3Q4eehdvCl9RNkJEEY8NvOCt5k.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088946.mp4"
+        },
+        {
+          "nome": "A Trégua [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/90Ck5KYjfiyM7fyJPx7y5qZfYGm.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088705.mp4"
+        },
+        {
+          "nome": "A Última Casa [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/AqOwuZ4X0Ssi3LIsYqXNw52IIvW.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089005.mp4"
+        },
+        {
+          "nome": "A Última Ceia [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/nE9Kla6edlBSmLfseAu0PhKYxsA.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088428.mp4"
+        },
+        {
+          "nome": "A Última Cena [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/3kyCh5CX6RDusHBttNJ3rWXZ62p.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088991.mp4"
+        },
+        {
+          "nome": "A Última Fagulha de Esperança [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/3DsigoWxV0S0z31OzNG6L42q4aj.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088432.mp4"
+        },
+        {
+          "nome": "A Última Refeição [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/uDsZs8kzMayn3mbuinu4YNXuldZ.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089931.mp4"
+        },
+        {
+          "nome": "A Um Passo da Guerra [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/zjFYJ642S8O3mfG4Hxn5xGBL4kY.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089749.mp4"
+        },
+        {
+          "nome": "A Vida Que Eu Quero [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/bi7hRJ3afbv27clei4qIqV4k5FW.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088902.mp4"
+        },
+        {
+          "nome": "A Vida Secreta de Kika [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/Acd3fBHhUDs3av8fkQPB8OhaTiG.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088928.mp4"
+        },
+        {
+          "nome": "A Vingança de Nina [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/lUK3NL7Eb685dsvjIboxlm6FCkN.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089033.mp4"
+        },
+        {
+          "nome": "A Vingança de Sweeney Todd [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/pdrI3N4egUgM7nUiA8Fa2p8kRjh.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089879.mp4"
+        },
+        {
+          "nome": "Abismos [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/izhO1ThIlxgfKqC5D7Fligb8Ha3.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089131.mp4"
+        },
+        {
+          "nome": "Academia Sobrenatural Nascimento da Marca do Dragão [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/ljbyeRsG0dntIdL0khvQyZ877ji.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089819.mp4"
+        },
+        {
+          "nome": "Agentes Muito Especiais [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/lOnODWkmfV3PQDsBYrAdoL2SBT0.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088434.mp4"
+        },
+        {
+          "nome": "Águas Mortais [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/dWsw0X420R6ngEcVCkNlZ189Amr.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089119.mp4"
+        },
+        {
+          "nome": "Ainda escuto o céu embaixo d'água [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/rUSBGnRLdPRsn3xmcTeisnZi4WF.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089710.mp4"
+        },
+        {
+          "nome": "Ainda Não é Amanhã [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/rWQkWhubozrPHU4kpgXsKgfAVBi.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089718.mp4"
+        },
+        {
+          "nome": "Ajuste de Contas [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/xuAF2Rw3N6mOKUUOlezE2ZDBt5d.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089881.mp4"
+        },
+        {
+          "nome": "Alberto [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/3sY9WRjrumjm294wfU9h4XtJUiy.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088715.mp4"
+        },
+        {
+          "nome": "Além de um Olhar [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/37UB5wTXUBzaIjm9wJdxfMSvEyL.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088437.mp4"
+        },
+        {
+          "nome": "Além do Dever [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/tVJVueBmMmGwuel02Z8XeudNoq4.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088688.mp4"
+        },
+        {
+          "nome": "Além do Espetáculo [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/8EmUOxIr9p2Was31flKFIr2zGXK.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088431.mp4"
+        },
+        {
+          "nome": "Além dos Limites da Morte [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/hOEUUE2FryvC1Fll5ZoaHm6aX3O.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088895.mp4"
+        },
+        {
+          "nome": "Alerta Apocalipse [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/3Ap6J9pYqgrxQaYWYdX2fyBYBWF.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088429.mp4"
+        },
+        {
+          "nome": "Ali G Ken é Eu [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/j835nBIlJp3nkYaf96z0bD4P8Ux.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089794.mp4"
+        },
+        {
+          "nome": "Allen [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/alhhrpj1PSAn5bfz4Os1k7Bweoj.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089880.mp4"
+        },
+        {
+          "nome": "Alta Gama O Caso dos Relógios [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/xd6c6evoWm6NHIjMlC7Y357crxf.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089838.mp4"
+        },
+        {
+          "nome": "Alternativos [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/saWtbgjfUPvYYYSGJWnI5JmI6up.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089711.mp4"
+        },
+        {
+          "nome": "Amazônia Azul [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/utob42PLnj471qpnRI25zjpuP4T.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088438.mp4"
+        },
+        {
+          "nome": "American Cherry [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/gzGNZiUgihaGWb2tLOfHZmBPZVy.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089120.mp4"
+        },
+        {
+          "nome": "American Sweatshop [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/rwMo9OOl4mMSaaRFoe0qWf8evLX.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088433.mp4"
+        },
+        {
+          "nome": "AMIGAS PARA SEMPRE [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/cNL01KL7cmXth41XmF6zEFE47Jv.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089078.mp4"
+        },
+        {
+          "nome": "Amigas Sem Filtro [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
           "capa": "https://image.tmdb.org/t/p/w780/kjYD7jrrkyrPo3ITTQFMjLH2OOI.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012589.mp4"
+          "url": "http://servidor/movie/{user}/{pass}/5089730.mp4"
         },
         {
-          "nome": "Amor e Morte em Julio Reny",
-          "descricao": "Amor e Morte em Julio Reny",
+          "nome": "Amigos Até A Morte [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/dkmpODg4OaSXzjvbehLrozQipsG.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089157.mp4"
+        },
+        {
+          "nome": "Amor Apocalipse [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/mJpdCDdxSDpMyez2hhyA37hayjQ.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088947.mp4"
+        },
+        {
+          "nome": "Amor e Morte em Julio Reny [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
           "capa": "https://image.tmdb.org/t/p/w780/iAGcaNGnHTx1XJ2bkoIPRE5GCIk.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012541.mp4"
+          "url": "http://servidor/movie/{user}/{pass}/5089778.mp4"
         },
         {
-          "nome": "Amor² para Sempre",
-          "descricao": "Amor² para Sempre",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cD67jLjJcPKFyIRlyLmECyENrz6.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012534.mp4"
+          "nome": "Amor em Câmera Lenta [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/1xufFKDpVSxATQh0i7gsA4SjSl1.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088948.mp4"
         },
         {
-          "nome": "As Aventuras de Tadeo e a Lâmpada Mágica",
-          "descricao": "As Aventuras de Tadeo e a Lâmpada Mágica",
+          "nome": "Amor Paterno [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/7zpt2nZ4NfhGx81MYLdd1J8NLk5.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088815.mp4"
+        },
+        {
+          "nome": "Amor Possível [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/4Pbzvtg7L0Rj37jVG4I1IOTdghL.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089839.mp4"
+        },
+        {
+          "nome": "Amor² para Sempre [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/cD67jLjJcPKFyIRlyLmECyENrz6.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089779.mp4"
+        },
+        {
+          "nome": "Amores e Jogos de Verão [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/nZfra58X0bWqBFUbXXCXWvkax7q.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089857.mp4"
+        },
+        {
+          "nome": "Ana Cecília [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/m00WOXxwivew7lAB4PKeCAca951.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089060.mp4"
+        },
+        {
+          "nome": "Anaconda [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/hRzpf8QELtzJnMt4SiDoFUmZ9KM.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090014.mp4"
+        },
+        {
+          "nome": "Anatema [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/47nFg4yqr19QV5gn9N7BtbQagxh.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088435.mp4"
+        },
+        {
+          "nome": "Anêmona [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/8niHlyUkkQ3UQd1kmJP3fFDtvdn.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088439.mp4"
+        },
+        {
+          "nome": "Animales [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/wOnhgV3RZJhpOMA5b3LWBcfMncB.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089731.mp4"
+        },
+        {
+          "nome": "Aniversário Sangrento [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/1weJfZwhcHB5Wtg1sXDHb48CWPY.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089987.mp4"
+        },
+        {
+          "nome": "Anjos Caídos & Guerreiros da Paz [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/fFFwzHDrmxUCtURuWYNdmVkgKPU.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089862.mp4"
+        },
+        {
+          "nome": "Antes D'eu Era Nós [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/uTvLiZATslhrUaBKRWmG0uRJlrh.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090114.mp4"
+        },
+        {
+          "nome": "Anti Amor [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/20DnunWDP9o2A3rRCJC1QgIu9ee.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088436.mp4"
+        },
+        {
+          "nome": "Apanhador de Almas [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/awhPCcgZCJFK5ntjihTqALAcbXo.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088970.mp4"
+        },
+        {
+          "nome": "Apenas Coisas Boas [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/rNvMecoJPrzfQo8yngbB2zLb6ZV.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088922.mp4"
+        },
+        {
+          "nome": "Apocalipse Z Novo Mundo [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/tzk90shtAI6WaoDIjLLVten7oov.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089803.mp4"
+        },
+        {
+          "nome": "Apreensão [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/nrULF6tc5ky5K5aLlNkxph8DVcB.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088997.mp4"
+        },
+        {
+          "nome": "Apresuntado [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/yed44wIEtmC52iwbKpLGM4uXkUv.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088440.mp4"
+        },
+        {
+          "nome": "Aqui Não Entra Luz [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/nDGWHfVkjRCFNZe67mF3OiGfj3F.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089125.mp4"
+        },
+        {
+          "nome": "Arame Farpado [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/o9w7j07MFSSvOWSr0dtFo0F3511.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088919.mp4"
+        },
+        {
+          "nome": "Arco [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/agkPfqKgwA8M3OSkrkTGk9zzm72.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088441.mp4"
+        },
+        {
+          "nome": "Ardente Vingança [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/9qrWHR8GUJOO95jHeG0jDTTF1m7.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088907.mp4"
+        },
+        {
+          "nome": "Armadilha Mortal [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/yW7oEJQxPaTCZRD4y4vhMg4EC57.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088906.mp4"
+        },
+        {
+          "nome": "As Aventuras de Tadeo e a Lâmpada Mágica [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
           "capa": "https://image.tmdb.org/t/p/w780/sczKkd1Sw7kXU7ZvEUA3C3nFuhE.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012275.mp4"
+          "url": "http://servidor/movie/{user}/{pass}/5089742.mp4"
         },
         {
-          "nome": "Barbie em O Qubera-Nozes",
-          "descricao": "Barbie em O Qubera-Nozes",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/suSGUJNCgdVVjCXcJBDtjKxWTlg.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012296.mp4"
+          "nome": "As Aventuras na Terra de Asha [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/mX03yOl0hsmwzINSeG050LS8zkL.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089882.mp4"
         },
         {
-          "nome": "Código: Vingança",
-          "descricao": "Código: Vingança",
+          "nome": "As Cores do Mal Preto [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/iLRaOUwqi7zTYl8x0CeZOMEihBu.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088758.mp4"
+        },
+        {
+          "nome": "As Cores e Amores de Lore [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/sWCu3bkOb3ufzMqhfJcrl5LmVD8.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089079.mp4"
+        },
+        {
+          "nome": "As Correntes [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/rAj4i60OwX8c1PIdRbci3udOAN.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089721.mp4"
+        },
+        {
+          "nome": "As Dores do Mundo Hyldon [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/vsog78JX7SOHSbY7pR4xlZ9gb17.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089959.mp4"
+        },
+        {
+          "nome": "As Faces de Ali [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/yHHkr0K0GKmBhDaxCVwCOgseFxq.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090073.mp4"
+        },
+        {
+          "nome": "As Freiras Exorcistas [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/fAT2iIlzHrJS85o7iSI44rorr0a.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088949.mp4"
+        },
+        {
+          "nome": "As Melhores [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/rA5Z4uNXJxN662uktDZIgjJrtsJ.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090074.mp4"
+        },
+        {
+          "nome": "As Ovelhas Detetives [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/crW4rarCRUVRSRFy3Bufw8Mwf8l.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088836.mp4"
+        },
+        {
+          "nome": "As Três [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/x2SIYFs5IOmH8MowoMrD8u4XL4t.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090061.mp4"
+        },
+        {
+          "nome": "Asa Branca A Voz da Arena [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/erFI0UoWAYw88QeAO8se6Mgel74.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089026.mp4"
+        },
+        {
+          "nome": "Assistente Virtual [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/bhxhFZurJqMNfPiRhuBjxHMLFAG.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089175.mp4"
+        },
+        {
+          "nome": "Ataque ao Hotel [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/3Y0Xr8aZSBoyq2f7g7VFnXa36BV.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089883.mp4"
+        },
+        {
+          "nome": "Ataque Brutal [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/349RbnEbWd38iLlqzELTUppjSt2.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088442.mp4"
+        },
+        {
+          "nome": "Ataques Psicotrônicos [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/r0L7U5dDHE3N1yGihvzZlwON9Bv.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089712.mp4"
+        },
+        {
+          "nome": "Até Que a Vida Nos Separe Uma Biografia de Nelson Carneiro [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/oIWg6WtPoWIz456K6p50Kp9GMZ8.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088689.mp4"
+        },
+        {
+          "nome": "Até Que Amanheça [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/fkGlkmmN5kpqM3RSa5v1hCnL6nG.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088757.mp4"
+        },
+        {
+          "nome": "Atena [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/kgH8uEmzV3qt911gnptXQiz4jRz.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089973.mp4"
+        },
+        {
+          "nome": "Ato Noturno [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/o0uHoWYGsZaGSC6O9iTRy4sAz5J.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088717.mp4"
+        },
+        {
+          "nome": "Atração Proibida [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/8u1TUgEJaUhEyeoz7tlwnEGjewX.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089773.mp4"
+        },
+        {
+          "nome": "Atraídos Pelo Destino [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/99OB0p7ah8wyTphLHrghSJXtmr5.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089080.mp4"
+        },
+        {
+          "nome": "Atriz [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/jBloe3tc00orgIvFbVGovXEygW7.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089164.mp4"
+        },
+        {
+          "nome": "Authentic Games No Império Desconectado [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/9xkEKCOfVC44Awe2gHJQrt02eak.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088994.mp4"
+        },
+        {
+          "nome": "Avatar Aang O Último Mestre do Ar [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/tiUtJXN4OZaK2PQM0q8mbbBgKS4.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088962.mp4"
+        },
+        {
+          "nome": "Avatar Fogo e Cinzas [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/3almrQT8GnrDjnQeWotdExjJhZm.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088446.mp4"
+        },
+        {
+          "nome": "Aventuras nas Alturas [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/2CfaoWBSBUA1wquEa0CF45f4Aaa.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088734.mp4"
+        },
+        {
+          "nome": "Backrooms Um Não-Lugar [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/3Rd8YUpupcJh0jxjqLn79UHb2in.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088913.mp4"
+        },
+        {
+          "nome": "Bad Men Must Bleed [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/hH8EtWSYS7CwVsE4IXPGQtm7rsf.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089142.mp4"
+        },
+        {
+          "nome": "Badh [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/opOuHZxbo8tWeDmnBebF79U43wm.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088759.mp4"
+        },
+        {
+          "nome": "Bagarre [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/p1DUSpRqgOj7Tohf0gm1Gw6xmjc.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089884.mp4"
+        },
+        {
+          "nome": "Baleia Assassina [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/zgSfoqcfG8lVxnBuvXOC17tWqTe.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089132.mp4"
+        },
+        {
+          "nome": "Ballistic [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/iQwwRB0WbaLYVxERuWP0QOJXD5q.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088865.mp4"
+        },
+        {
+          "nome": "Bambi Uma aventura na floresta [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/pm4eFHE5hL0YennQkmQftofTEmd.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088950.mp4"
+        },
+        {
+          "nome": "Banho de Sangue [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/pGBGBgqqHf8UpuwSpwpHNeAmRct.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089988.mp4"
+        },
+        {
+          "nome": "Bara till jul [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/cwbRuD96GobB3YSRMnKVw3LVRLx.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089885.mp4"
+        },
+        {
+          "nome": "Barba Ensopada de Sangue [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/8yDd2WJE3P1WInfcnGRdXiYK2pI.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088923.mp4"
+        },
+        {
+          "nome": "Barbie em O Qubera-Nozes [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/kvNqTV9GKDKfPpbxZ7mgQPKElct.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089820.mp4"
+        },
+        {
+          "nome": "Barra Nova [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/pfgTDPefWBcuNlZBUg5G5tFh7Tl.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088443.mp4"
+        },
+        {
+          "nome": "Bastidores do Altar - Ucrânia [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/8hdpbrbGB2v4ZlDqKb41kpPJloA.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088735.mp4"
+        },
+        {
+          "nome": "Beatriz Vira-folhas [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/vOGhRR60Xzfxdj1u4QqFnHCBJae.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088761.mp4"
+        },
+        {
+          "nome": "Bebê Anjo [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/r5HPLo6dJhQ5cqdpn6cWYdqkEvo.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090005.mp4"
+        },
+        {
+          "nome": "Beijar é Fácil [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/1kuUHuFiCIXGdZUfrFobiYulycU.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089039.mp4"
+        },
+        {
+          "nome": "Big Girls Don't Cry [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/cuChyQhIhDvEBQqqszcAlBlw61H.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090075.mp4"
+        },
+        {
+          "nome": "Bight [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/stoOZeM7O0NLWFQOSykYXyaYODI.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090030.mp4"
+        },
+        {
+          "nome": "Birthrite [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/2AgUdbEEqaN9C9Lo7cIPnoevP3T.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088827.mp4"
+        },
+        {
+          "nome": "Black Mold [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/jwxQ2PW7hvpxCofF4IzrlHbIHME.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090031.mp4"
+        },
+        {
+          "nome": "Bloco dos Corações Valentes [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/3fzwTFTqmabNtiKn00UlyUfaSYD.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090062.mp4"
+        },
+        {
+          "nome": "Blogueirinha Entrevista O Documentário [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/yzEP4WrdLMfwVwnnxwiLVXcWtTI.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089960.mp4"
+        },
+        {
+          "nome": "Blue Film [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/jVCpljwYNJhGCBR9DzqiGV0jxAe.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089170.mp4"
+        },
+        {
+          "nome": "BLUE LOCK O FILME -EPISÓDIO NAGI- [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/kIqHyb1IlcsJ9amtLcAIe5He3kG.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088760.mp4"
+        },
+        {
+          "nome": "Bola pra Cima [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/9uMTLWiDPFWYxEwP11G9Sp9cVAk.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088447.mp4"
+        },
+        {
+          "nome": "Bom Garoto [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/hXVVZbIRikyXGhnAcIjXWvYZIOI.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089121.mp4"
+        },
+        {
+          "nome": "Bons Companheiros [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/mr36VdEQw2Un3hiQ8ozPzXnVRy7.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088912.mp4"
+        },
+        {
+          "nome": "Borboletas em Chamas [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/9Wcxl3s4wVFCkvIM6UGLDLXault.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090015.mp4"
+        },
+        {
+          "nome": "Boulevard [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/sQS3zYJznspQwNSCv9LMc5VHQST.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088896.mp4"
+        },
+        {
+          "nome": "Bressan [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/loKZS6bT9Bd179sFOg8Hv99kKzP.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088448.mp4"
+        },
+        {
+          "nome": "Brizola [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/ZHQuvREip6UbRLJHekbRyWRaOX.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090046.mp4"
+        },
+        {
+          "nome": "BTS O Reencontro [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/vfE6dI8ECv4mbctoHQF5vSpLZEX.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089009.mp4"
+        },
+        {
+          "nome": "Cabana do Medo O Último Fim de Semana do Verão [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/zvymcL9EYzlhwkjZs83lPThYwA3.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088449.mp4"
+        },
+        {
+          "nome": "Caça Explosiva [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/8Cc6CK7Fg6I8uAuy4aRr7Z6EVqL.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088451.mp4"
+        },
+        {
+          "nome": "Caçada Alienígena [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/aXZJkmNL5jtQnjLvgfBzeS5ueXN.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089989.mp4"
+        },
+        {
+          "nome": "Cadafalso [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/esZJYrrOQilQw8hZpwrQ9OnAjmD.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090076.mp4"
+        },
+        {
+          "nome": "Caída libre [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/yh9cDyCIS6UXzFtnu05ps91Mdt1.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089990.mp4"
+        },
+        {
+          "nome": "Caindo Como Flocos de Neve [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/koRvn4KKPhURv0TOVGKvAJ3T893.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090002.mp4"
+        },
+        {
+          "nome": "Caminhos do Crime [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/3u8Pr8WF9hqMptlnuYL52YXSs8F.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088450.mp4"
+        },
+        {
+          "nome": "Camp [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/pQrlFAiakpphxCrR5lmHT3GR7Td.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089946.mp4"
+        },
+        {
+          "nome": "Campeonex [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/ujQLhp17eOpz9UsadZaogTuC1bd.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089040.mp4"
+        },
+        {
+          "nome": "Canção ao Longe [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/qCeEr34cdnTH3djXzdTEQ0bvL15.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088763.mp4"
+        },
+        {
+          "nome": "Canibais A Selva Maldita [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/e9g0y8v9ebALXZsH1Yfqc5JvQoh.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089780.mp4"
+        },
+        {
+          "nome": "Capitão Astúcia [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/s38IebV8UxxaIHUCQUrL93qAl2C.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088762.mp4"
+        },
+        {
+          "nome": "Capitão Hook As Marés Malditas [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/1rkLG0iuhvY0gevbH7kFDYIDV6q.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088942.mp4"
+        },
+        {
+          "nome": "Cara-de-Barro [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/dqvHs2YXks989ScXvsngbqAeBHX.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090047.mp4"
+        },
+        {
+          "nome": "Carlos Lacerda - A Voz que Abalou o Brasil [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/5dRbWAcoeGWLAmL5reK9cGHpP14.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089750.mp4"
+        },
+        {
+          "nome": "Carrossel Mágico [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/vnrdXSgNlYj17oU7BWThXLHzdQn.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089863.mp4"
+        },
+        {
+          "nome": "Cartas de Redenção [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/kDFNGzkXZPJPXXy1hdO4Do4X3Wh.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089698.mp4"
+        },
+        {
+          "nome": "Casamento [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/bFARF1GDM13XkOi4TpIHddbEbXK.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089050.mp4"
+        },
+        {
+          "nome": "Casamento Sangrento A Viúva [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/u6OwPW7mO8nrtJoC27W541bRQ8F.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088866.mp4"
+        },
+        {
+          "nome": "Cash for Gold [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/h4bf5w4OMVhxY5tQKnkAKs011My.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088951.mp4"
+        },
+        {
+          "nome": "Cáustico [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/93GPoFaEbb0MaF8i7Qp05ykr5eK.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088463.mp4"
+        },
+        {
+          "nome": "Cavaram Uma Cova No Meu Coração [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/sfmX7zGOou1RsePnWQJazAI8Ync.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089133.mp4"
+        },
+        {
+          "nome": "Cesium Fallout [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/cjP6dVHNgKLZmEXkhFrrYapzv12.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088708.mp4"
+        },
+        {
+          "nome": "Céu em Fúria [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/vovjeqrfA15EDsDhGtqDI0dLg7I.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089144.mp4"
+        },
+        {
+          "nome": "Chainsaw Man – O Filme Arco da Reze [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/tj1XhCQ2Rw2sT2o7lIdqPIYvjsx.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088452.mp4"
+        },
+        {
+          "nome": "Charlie O Super Cão [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/uvXHs10CYWRyerGSX2WuN2dzxse.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088453.mp4"
+        },
+        {
+          "nome": "Chiara [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/17TaOtIBfkSDOqW1JQKkjLYzAhA.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089961.mp4"
+        },
+        {
+          "nome": "Chick Flick [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/zqBx3vOcFuNn4lgwuW5d4vcO5O7.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090115.mp4"
+        },
+        {
+          "nome": "Cidade Rabat [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/b9z5v8dCdGj1HnqYuoDv2ZFzrwQ.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089061.mp4"
+        },
+        {
+          "nome": "Cidade; Campo [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/jqgUsfFEkwajme4CzbSNQpCfdNT.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089687.mp4"
+        },
+        {
+          "nome": "Cigarros Mortais [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/vFO43OAqQLP1ojSLZzQUpB01GGD.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088454.mp4"
+        },
+        {
+          "nome": "Cinco Tipos de Medo [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/iNE8DVinMuPARsDSVg5GlHJjxAB.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088984.mp4"
+        },
+        {
+          "nome": "Clash of the Thundermans [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/6GCxZ7RXjMZbSAd0CGHAfhmpKnL.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089081.mp4"
+        },
+        {
+          "nome": "Clika [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/vWqmWkrdMXFiVf3y3pHsTQk2nYo.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088867.mp4"
+        },
+        {
+          "nome": "Código Vingança [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
           "capa": "https://image.tmdb.org/t/p/w780/gVZgjKIsXZOT3cNZm5PJZBtQRaG.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012568.mp4"
+          "url": "http://servidor/movie/{user}/{pass}/5089751.mp4"
         },
         {
-          "nome": "Coração Partido",
-          "descricao": "Coração Partido",
+          "nome": "Coisa de Novela [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/1K7GVCGi97QdtY1zCZgDyVWs142.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090048.mp4"
+        },
+        {
+          "nome": "Colisão Acidente ou Homicídio [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/94AQpf6Rg6tblNpa65ogzYw4q6P.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088690.mp4"
+        },
+        {
+          "nome": "Colisão Implacável [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/2UcuNset77zceI6dCO59pkIcctZ.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089804.mp4"
+        },
+        {
+          "nome": "Com Amor [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/pYtWEKRAazJRAtRtGEt2dgJhJxM.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088455.mp4"
+        },
+        {
+          "nome": "Como Mágica [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/2TZiL4ZYOwWeIjGfz3glpMuPqpN.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088461.mp4"
+        },
+        {
+          "nome": "Como Perder Sua Popularidade [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/dClmfjS3cMam0NDfThWeeJMioJM.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089171.mp4"
+        },
+        {
+          "nome": "Como Roubar um Banco [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/6QOVs2PMyxHtE4tHiMZS1eIboxl.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090077.mp4"
+        },
+        {
+          "nome": "Companhia Assassina [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/WeVazQDp2gYmrsGxZ5gK0gVrVJ.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088716.mp4"
+        },
+        {
+          "nome": "Compre Um Homem [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/fNYUEhXilEBouvcPnnVxkJgTxlF.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089840.mp4"
+        },
+        {
+          "nome": "Conforme a Música [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/vmjK9vC8usvMQ4dRqKVnx8P18Np.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089143.mp4"
+        },
+        {
+          "nome": "Confrontando o Passado [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/zQSlqu4z2qCXDaRmSGa5sxvq4P6.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088456.mp4"
+        },
+        {
+          "nome": "Confusão Temporal do Bob Esponja e do Patrick [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/6kBZ2CTolHtaB9AyIkZl1lAg9j3.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089864.mp4"
+        },
+        {
+          "nome": "Conselhos De Um Serial Killer Aposentado [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/dJShBIOyYB1MZDSpcbvcRRiO46.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088939.mp4"
+        },
+        {
+          "nome": "Consequência [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/dTQZwcItQNEeSjpk3BYKYg27v9t.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088457.mp4"
+        },
+        {
+          "nome": "Consequências Paralelas [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/cI4VHendujuxnXzuOX8b8jLJl5m.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090063.mp4"
+        },
+        {
+          "nome": "Conspiradores [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/o1LeQ4ZIPjXIFFVur4b2dLUM5nQ.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088959.mp4"
+        },
+        {
+          "nome": "Contra o Furacão [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/aAkMQit6uVKpBMbIP8HsJrgXlGG.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089787.mp4"
+        },
+        {
+          "nome": "Contrato das Sombras [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/zHITbNWPLuyrJ8F7kZGZLEBPwar.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088458.mp4"
+        },
+        {
+          "nome": "Copan [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/bSgcjkUf0MJkD0rAkCfcCO1v4iv.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089083.mp4"
+        },
+        {
+          "nome": "Coração Partido [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
           "capa": "https://image.tmdb.org/t/p/w780/v0eNvmZ3yMEAtZlP8N6OiAUsqKa.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012586.mp4"
+          "url": "http://servidor/movie/{user}/{pass}/5089732.mp4"
         },
         {
-          "nome": "Coyote vs. Acme",
-          "descricao": "Coyote vs. Acme",
+          "nome": "Coração Selvagem [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/n4PJa4xVo4SjIsBvTA0yGMKjTBh.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089841.mp4"
+        },
+        {
+          "nome": "Corpo e Desejo [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/f44lKTjU3An4rf8AT2b3ySUshL8.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089913.mp4"
+        },
+        {
+          "nome": "Corpo São [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/bxzIYhN576nxjw7gqBBu6vc892s.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090078.mp4"
+        },
+        {
+          "nome": "Corpos Invisíveis [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/2uihy4tBYWC1FeSZbEHJjC5BRfF.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088460.mp4"
+        },
+        {
+          "nome": "Correndo para o Natal [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/38xHqU2bKbsXs0KD8bXtrDFpc8n.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089953.mp4"
+        },
+        {
+          "nome": "Corrida Contra o Tempo [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/zPlBUyu9rWhVrdiRfSClwMkmQiT.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089082.mp4"
+        },
+        {
+          "nome": "Corrida dos Bichos [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/2bzIygGnua4tlLo7qTyMSUsME3d.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088998.mp4"
+        },
+        {
+          "nome": "CORVOS [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/4WSMS2xx12pohQmwruv6YFeWJzQ.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090116.mp4"
+        },
+        {
+          "nome": "Cosmion A Guerra do Tempo [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/9KfizVHHqo0QfjNNS5f8qUsQeqi.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089733.mp4"
+        },
+        {
+          "nome": "Coyote vs. Acme [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
           "capa": "https://image.tmdb.org/t/p/w780/eZX2GyAJt5k0bL4OJbZGDvvxESD.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012515.mp4"
+          "url": "http://servidor/movie/{user}/{pass}/5089805.mp4"
         },
         {
-          "nome": "Cuidado com o Que Deseja",
-          "descricao": "Cuidado com o Que Deseja",
+          "nome": "Criadas [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/ee0RFg0A4d7t8X5lQvlELLcFFds.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089165.mp4"
+        },
+        {
+          "nome": "Criando o Natal [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/3FksPZqj2kIiiGHI3AGfUAkmGDM.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090016.mp4"
+        },
+        {
+          "nome": "Criaturas Extraordinariamente Brilhantes [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/iMJaRPY4xx4lScIaIWd67yWJuqc.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088465.mp4"
+        },
+        {
+          "nome": "Crime em Cena [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/okCqkwaV9GzrxfNZ0DGxrxIvir1.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089842.mp4"
+        },
+        {
+          "nome": "Crocodilo Jurássico [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/t1MUJ31tTEbgv5r0DfYXT16HK5G.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089821.mp4"
+        },
+        {
+          "nome": "Cuidado com o Que Deseja [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
           "capa": "https://image.tmdb.org/t/p/w780/gTZpTXkSxHhG4i62hgAMAY1xQ8H.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012533.mp4"
+          "url": "http://servidor/movie/{user}/{pass}/5089781.mp4"
         },
         {
-          "nome": "Devorador",
-          "descricao": "Devorador",
+          "nome": "Cyclone [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/9H2XnNehu3bGZyAvtd9RUzAdDT9.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088764.mp4"
+        },
+        {
+          "nome": "Da Magia à Sedução Feitiço de Amor [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/6xb6fv7MluhncJkNU6VtUWCBz3S.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089743.mp4"
+        },
+        {
+          "nome": "Daniel e a Fornalha Ardente [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/mRY7sPxdws4EicNrTlVR6beAIU8.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090117.mp4"
+        },
+        {
+          "nome": "Daniela Forever [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/sPTAz3frxpVxOnSyEwy3jmEtEHE.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089887.mp4"
+        },
+        {
+          "nome": "Darkgame O Jogo Da Morte [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/sMHnCIBjk4KmGbFDc3jmraAoVED.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089158.mp4"
+        },
+        {
+          "nome": "Dasher [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/4HaNPJel1szH3tdfutTEMPVkDla.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089991.mp4"
+        },
+        {
+          "nome": "David O menino que nasceu três vezes [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/u02pvLi7D5EYNSWz2y3kkAQ3m1p.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089160.mp4"
+        },
+        {
+          "nome": "De Olhos Bem Abertos [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/mgteCoPVupMqCj9HjWcWki1gZjF.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088470.mp4"
+        },
+        {
+          "nome": "De Repente Adolescente [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/w7fcIDSLdxyudf8BznjIrQqVawl.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089752.mp4"
+        },
+        {
+          "nome": "De Volta à Roma [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/garunRJFmqavDTMukXAUvCsCuq2.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088468.mp4"
+        },
+        {
+          "nome": "De Volta ao Meu Coração [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/a9xfA2ir7RfViL7esrXHvuCJ2sw.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088471.mp4"
+        },
+        {
+          "nome": "Decisões Atropeladas [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/v2m6wSGM5k1dYlR5BTK40sfleyv.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090017.mp4"
+        },
+        {
+          "nome": "Deixa Acontecer [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/2ZSVfcrRiuWuE3pCubfOMmD41dU.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088766.mp4"
+        },
+        {
+          "nome": "Demon Slayer Kimetsu no Yaiba Castelo Infinito [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/41XdjOXGQoH0HTDNqEfwKGvGgwm.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088974.mp4"
+        },
+        {
+          "nome": "Den hemmelige kvinde [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/3tlLGxQXY6Xqv3Wln8Y63tPhpeF.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089062.mp4"
+        },
+        {
+          "nome": "Dentes de Leite [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/9rvbc02OyoC9xxyMAqA6thzHOe5.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088977.mp4"
+        },
+        {
+          "nome": "Depois do Fogo [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/gPxfo95LLnkQxHpFcUebTqokTtP.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088466.mp4"
+        },
+        {
+          "nome": "Desaparecida e Esquecida O Caso Chompoo [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/1F0ZkDmiVq31SFj2YnTINGVLUoz.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089041.mp4"
+        },
+        {
+          "nome": "Desastre Total Festival Astroworld [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/xYFS0g8NGA0GYOb7o9YJcbowalC.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088985.mp4"
+        },
+        {
+          "nome": "Descendentes País das Maravilhas Malvado [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/2IdGPF5ALnkPbDBqxuzjdTuCOFC.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088925.mp4"
+        },
+        {
+          "nome": "Desejo [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/6iToFU4GaJz4OlLMx34v3VWV7JE.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088924.mp4"
+        },
+        {
+          "nome": "Desprotexida el crimen de Pazos [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/uvwAKeTTf9s0k69xelRXQbs6Hb7.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089843.mp4"
+        },
+        {
+          "nome": "Destruição Iminente [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/63XregsiXaKDNVtDJv3vymHFdLr.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088978.mp4"
+        },
+        {
+          "nome": "Detetive Chinatown [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/9CfaPrA292lqfFzaFVxUMOBSXRT.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089688.mp4"
+        },
+        {
+          "nome": "Deu Ruim! [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/sZu3Hpt8ttsT06O9tDa4OBSHpAP.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088765.mp4"
+        },
+        {
+          "nome": "Deuses da Peste [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/9cJbu8IOzvRCo0jWnbK4IllzcSe.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089084.mp4"
+        },
+        {
+          "nome": "Devorador [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
           "capa": "https://image.tmdb.org/t/p/w780/zuhbisyyICXuYR8k3lE6pTpq5Vl.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012505.mp4"
+          "url": "http://servidor/movie/{user}/{pass}/5089814.mp4"
         },
         {
-          "nome": "Discípulo: A História de Cilvaringz",
-          "descricao": "Discípulo: A História de Cilvaringz",
+          "nome": "Devoradores de Estrelas [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/2i8uru7rlbHKaoIbC2V4FZLT7uW.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088467.mp4"
+        },
+        {
+          "nome": "Dhurandhar A Vingança [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/75u9zAPjWQ8zKMJOzWsATaUdM7x.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088853.mp4"
+        },
+        {
+          "nome": "Dia D [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/pmff1wjKrgJi92PPr346lAifzlg.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088940.mp4"
+        },
+        {
+          "nome": "Dia Ruim [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/9o5Mqm63VXfqZBoBzMwaFO9sNPl.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090121.mp4"
+        },
+        {
+          "nome": "Diamante Negro [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/4aPn0pXvkMoTzeNI6uw2KgvCEK3.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089051.mp4"
+        },
+        {
+          "nome": "Dibu Martínez O Garoto que Parava o Tempo [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/ns7hOXCSuDtoVUyqx1v806y0XGF.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088736.mp4"
+        },
+        {
+          "nome": "Discípulo A História de Cilvaringz [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
           "capa": "https://image.tmdb.org/t/p/w780/39YyNwDfMQx3VH7XtYlGgdwL7qb.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012549.mp4"
+          "url": "http://servidor/movie/{user}/{pass}/5089769.mp4"
         },
         {
-          "nome": "Enterrado Vivo",
-          "descricao": "Enterrado Vivo",
+          "nome": "Ditto Conexões do Amor [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/q1nqUry5Sd3bDDRCcKGYdr2VnrO.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088685.mp4"
+        },
+        {
+          "nome": "Dix Pour Cent! Le Film [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/41Yezvy8Kxr9bcwQsPR3teq4EvX.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089116.mp4"
+        },
+        {
+          "nome": "Do Outro Lado do Pavilhão [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/xtDYQbecaDKrng7DmhZQRxGGKmd.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088971.mp4"
+        },
+        {
+          "nome": "do Quilombo ao Baile [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/68EiPIZ3SFuoMBt6yXprcaPap44.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089145.mp4"
+        },
+        {
+          "nome": "Dois Nilos [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/gYWCnKfXRsOTuoSoYI8uPBitTVd.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088472.mp4"
+        },
+        {
+          "nome": "Dolly A Boneca Maldita [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/vCeOJ9wpABXDSdqVnZ7jPbgtNUp.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088837.mp4"
+        },
+        {
+          "nome": "Domingo Sem Deus [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/9AtlHj48RlkN2ghdXbcagDf0qud.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088473.mp4"
+        },
+        {
+          "nome": "Domingos [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/jfSDiruIvhG0wV2V9xH3JhwDTSE.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089753.mp4"
+        },
+        {
+          "nome": "Dora Diga Hello para a Aventura [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/2CMMwyLpjpT6qjeNPsvByr5wjMi.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089858.mp4"
+        },
+        {
+          "nome": "Down O Elevador da Morte [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/8RvUpN2vXdBil5rJd6QHatYi1Ph.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088881.mp4"
+        },
+        {
+          "nome": "Drag Queens Contra Zumbis [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/roa7lJAj0m7XQEc9lY5zeYXggsu.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088868.mp4"
+        },
+        {
+          "nome": "DRAGN [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/sCfVHr5BUwwWETbaDJlEbYyUBrx.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090118.mp4"
+        },
+        {
+          "nome": "Drops From Hell [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/35hKGd7y20t0mjFmv4b3vAaIWSb.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090119.mp4"
+        },
+        {
+          "nome": "DSI Departamento Secreto de Intervenção [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/1mev1rnC2Cb3MD0oevXGnSjd1LP.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089704.mp4"
+        },
+        {
+          "nome": "Dziewczyna influencera [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/4Ox3UJE5ziXZvKHDWknzufTKdgH.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088838.mp4"
+        },
+        {
+          "nome": "É Natal de Novo [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/3Mwbc1YjVmnHFWl2J8pA8VJLWtL.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088594.mp4"
+        },
+        {
+          "nome": "É Preciso um Vilarejo… [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/cXxFrrKMMu4gipC8kVoplzo0HAr.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088595.mp4"
+        },
+        {
+          "nome": "É Quase Verdade [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/aYLSUuloTcDS273R9NJwcqDjVJ8.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088596.mp4"
+        },
+        {
+          "nome": "É Tempo de Amoras [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/mdvdmqmluqZjos4G3UqQ7PospzA.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089720.mp4"
+        },
+        {
+          "nome": "Edifício Maldito [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/3rd5QVzS0vuWiJ3y6TKDQdr5c4s.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090006.mp4"
+        },
+        {
+          "nome": "El Salvador - O dia em que o medo mudou de lado [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/bg4KbU1M53QRFKGtoHOJPjFonbu.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088709.mp4"
+        },
+        {
+          "nome": "El vestido [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/eaYCSyI77YUs9u8anowTtrptEtc.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089888.mp4"
+        },
+        {
+          "nome": "Ela Escolhe Perdoar [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/rfTuVZv3KgL70pu25ta4sERqHMR.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088768.mp4"
+        },
+        {
+          "nome": "Ele Te Vê Enquanto Você Dorme [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/ciqCPFDKYtvQjCjjEwGFoj5ywn2.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088474.mp4"
+        },
+        {
+          "nome": "Eles Vão te Matar [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/kPiqEJ8reCWKZXIWgweQd6eR2tP.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088475.mp4"
+        },
+        {
+          "nome": "Elis & Eu [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/3D02TZJ2Tpnu3HNmFNZC7wPzxu8.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089052.mp4"
+        },
+        {
+          "nome": "Elize Sombras de Uma Mulher [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/612ZyfilK8CVEEFphgPb3GOw0NF.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088943.mp4"
+        },
+        {
+          "nome": "Em Chamas [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/ct1TNqa89RpWGayncPQxSaWWuUX.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089998.mp4"
+        },
+        {
+          "nome": "Em Confinamento [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/qV5vEMXsCKakk2usQ4QLhiJa00h.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090007.mp4"
+        },
+        {
+          "nome": "Em Nome do Mal [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/p3ZJo7pcPDFb3qwHP4TBJPPw5KY.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089722.mp4"
+        },
+        {
+          "nome": "Em Orbita [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/oJMlwUJi0kMnqiagOhRTjq5H5np.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090120.mp4"
+        },
+        {
+          "nome": "Em Outras Dimensões [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/6mCRxrZT5eoTapDyyjrXsAZXMPu.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089981.mp4"
+        },
+        {
+          "nome": "Em Rota de Fuga [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/lmQKEJ4Te7CQ5mhnXwr3zCLnOvc.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089922.mp4"
+        },
+        {
+          "nome": "Emilia Pérez [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/8ZOvbX3gCZZatUfaIZFFSAdiboW.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088691.mp4"
+        },
+        {
+          "nome": "Encanto Quebrado [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/rdFOVAlGrS3Fz3X77DedH6OvXRh.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088960.mp4"
+        },
+        {
+          "nome": "Encontrando um Amor no Natal [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/eyIpDl5UY1XKs8EzZ41d1npqQhm.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088476.mp4"
+        },
+        {
+          "nome": "Enterrado Vivo [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
           "capa": "https://image.tmdb.org/t/p/w780/hxLPZlrunwh6Oj2WUQQdkDXXV4B.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012513.mp4"
+          "url": "http://servidor/movie/{user}/{pass}/5089806.mp4"
         },
         {
-          "nome": "Grenal: O Maior Clássico das Américas",
-          "descricao": "Grenal: O Maior Clássico das Américas",
-          "capa": "https://image.tmdb.org/t/p/w780/9UJ8gbEzTjRRhKkVkt1yw89IIYM.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012584.mp4"
+          "nome": "#ComVocê Volume 1 [L] [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/dEgBV4Tuo9jFZh7rFiQEbiY91sT.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089182.mp4"
         },
         {
-          "nome": "Hanging by a Wire",
-          "descricao": "Hanging by a Wire",
-          "capa": "https://image.tmdb.org/t/p/w780/84mWvvumfIOVAvLe63iL1anHmQ8.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012516.mp4"
+          "nome": "Batman A Queda do Morcego - Parte 1 [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/kOeLi6uIhAlWchS7ZkgDwWSavYT.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089685.mp4"
         },
         {
-          "nome": "Instadocs: AI Gone Wild",
-          "descricao": "Instadocs: AI Gone Wild",
-          "capa": "https://image.tmdb.org/t/p/w780/5SiWmbjNLD2H0Xt9Cdjisrdku27.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012577.mp4"
+          "nome": "De Gaulle A França Livre - Parte 1 [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/aAI5AxWOqOk6gXJlbIxRs65x9V1.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089937.mp4"
         },
         {
-          "nome": "Lo dejamos acá",
-          "descricao": "Lo dejamos acá",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gnR7KHo2vEAzN2NCa2LviZP9FVH.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012553.mp4"
+          "nome": "A Queda 2 No Limite [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/xtxEvJACNnbz3WYmJ5mYT1a0KGk.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089972.mp4"
         },
         {
-          "nome": "Lorne",
-          "descricao": "Lorne",
-          "capa": "https://image.tmdb.org/t/p/w780/3n3mGGQI1HkmzUlcPubMZ9QvcJA.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012550.mp4"
+          "nome": "De Gaulle A França Livre - Parte 2 [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/3ElUZHW6cfar2X07Kh68DDkaNla.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089936.mp4"
         },
         {
-          "nome": "Maçã Podre",
-          "descricao": "Maçã Podre",
-          "capa": "https://image.tmdb.org/t/p/w780/azg9CmvPuPeqC4VlwktHASoivYJ.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012546.mp4"
+          "nome": "3 Obás de Xangô [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/5ecdYVdJqeIWgCPr74LAEhj5JQI.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089124.mp4"
         },
         {
-          "nome": "Marcel et Monsieur Pagnol",
-          "descricao": "Marcel et Monsieur Pagnol",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sfZwUzNL7VR0rFdedROFzbkASgN.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012385.mp4"
+          "nome": "Camp Rock 3 [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/rS7byWK9cfPfdLeFNlRIaJxH9mN.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089027.mp4"
         },
         {
-          "nome": "Marsupilami: Confusão a Bordo",
-          "descricao": "Marsupilami: Confusão a Bordo",
-          "capa": "https://image.tmdb.org/t/p/w780/vGzmitzUQrDkAghLETCgLk4WMmD.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012547.mp4"
+          "nome": "Código 3 [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/gIAYMDb5mIAeCAj76q1sRsKjkzo.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089886.mp4"
         },
         {
-          "nome": "Masterplan",
-          "descricao": "Masterplan",
-          "capa": "https://image.tmdb.org/t/p/w780/5xmXVd7nCK3tAo34XkO58SxUCip.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012557.mp4"
+          "nome": "Corajosa 3 [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/odEZ7CY6TlELZHptwEyNy65XaRg.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088459.mp4"
         },
         {
-          "nome": "Matchbox - O Filme",
-          "descricao": "Matchbox - O Filme",
-          "capa": "https://image.tmdb.org/t/p/w780/hgPJA0NTmXYpPA3cgh4ZrI1PubL.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012581.mp4"
+          "nome": "Enola Holmes 3 [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/dxqsd2iYZGzZafGxFWbHaDFACMp.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088869.mp4"
         },
         {
-          "nome": "Moana",
-          "descricao": "Moana",
-          "capa": "https://image.tmdb.org/t/p/w780/iHpNZzSMLWPfnDqTVuMyRIhrdiW.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012538.mp4"
+          "nome": "2DIE4 24 Horas no Limite [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/wYUZviDJDrx8jWQTua1eOmQyPAC.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089183.mp4"
         },
         {
-          "nome": "Mother Mary",
-          "descricao": "Mother Mary",
-          "capa": "https://image.tmdb.org/t/p/w780/gWCxuX6AwNLBnCnhkaC4SiWno8h.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012530.mp4"
+          "nome": "D.P.A. 4 O Fantástico Reino de Ondion [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/nbof7tfNUpLsecCuYAKTBq27TDz.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088464.mp4"
         },
         {
-          "nome": "Murder Mouse: Parque da Morte",
-          "descricao": "Murder Mouse: Parque da Morte",
-          "capa": "https://image.tmdb.org/t/p/w780/9HdUHD1hqn3dVU3JPRUWFafG5wt.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012514.mp4"
+          "nome": "Deixa Acontecer 4K [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/2ZSVfcrRiuWuE3pCubfOMmD41dU.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088767.mp4"
         },
         {
-          "nome": "O Beijo da Mulher Aranha",
-          "descricao": "O Beijo da Mulher Aranha",
-          "capa": "https://image.tmdb.org/t/p/w780/6AoOcnoRdBvr2GHyPiCMrZVzRVT.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012555.mp4"
-        },
-        {
-          "nome": "O Golpista Russo",
-          "descricao": "O Golpista Russo",
-          "capa": "https://image.tmdb.org/t/p/w780/1htTohutnLXKUU30ylv6Hi8jcuT.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012588.mp4"
-        },
-        {
-          "nome": "O Pai da Rainha de Angola",
-          "descricao": "O Pai da Rainha de Angola",
-          "capa": "https://image.tmdb.org/t/p/w780/3P3K3FHuZEIJspXGmo9DEPnsXYI.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012571.mp4"
-        },
-        {
-          "nome": "O Sorveteiro",
-          "descricao": "O Sorveteiro",
-          "capa": "https://image.tmdb.org/t/p/w780/8bUXuKrdYQFMdx7ogoN0f5cm8iq.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012540.mp4"
-        },
-        {
-          "nome": "Operação Panda: A Tribo Mágica",
-          "descricao": "Operação Panda: A Tribo Mágica",
-          "capa": "https://image.tmdb.org/t/p/w780/g9J2vW7mVwObkY4oMSQcIc3g6hz.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012587.mp4"
-        },
-        {
-          "nome": "Para sempre, meu amor.",
-          "descricao": "Para sempre, meu amor.",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aMoRvFEZpoR1wS9YAY68oVSTz6p.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844725.mp4"
-        },
-        {
-          "nome": "Paralelos",
-          "descricao": "Paralelos",
-          "capa": "https://image.tmdb.org/t/p/w780/bD4VwV9VAcWz0ZKGI41dI2WiCyv.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012536.mp4"
-        },
-        {
-          "nome": "Procurando Emily",
-          "descricao": "Procurando Emily",
-          "capa": "https://image.tmdb.org/t/p/w780/lLI9S1Gt5KdDtDMKeEUeCUiJpmb.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012548.mp4"
-        },
-        {
-          "nome": "Resident Evil",
-          "descricao": "Resident Evil",
-          "capa": "https://image.tmdb.org/t/p/w780/gQ76UL64RQe3oHwiwHwODTC23g4.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012495.mp4"
-        },
-        {
-          "nome": "Seriously Single Too",
-          "descricao": "Seriously Single Too",
-          "capa": "https://image.tmdb.org/t/p/w780/xg15Y9qSxMwXULRSO5vNLtTBNeK.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012554.mp4"
-        },
-        {
-          "nome": "Sex Drive",
-          "descricao": "Sex Drive",
-          "capa": "https://image.tmdb.org/t/p/w780/5fPMOvgKCDmvJHL3zbeldOiTwDr.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012490.mp4"
-        },
-        {
-          "nome": "Sobrevivência",
-          "descricao": "Sobrevivência",
-          "capa": "https://image.tmdb.org/t/p/w780/62vtHEyzKhFRuEOLLiQfPi60mSs.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012585.mp4"
-        },
-        {
-          "nome": "Tainá e os Guardiões da Amazônia - Em Busca da Flecha Azul",
-          "descricao": "Tainá e os Guardiões da Amazônia - Em Busca da Flecha Azul",
-          "capa": "https://image.tmdb.org/t/p/w780/jT3NbEB4gZAct1FmLNVKyuj1DcW.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012573.mp4"
-        },
-        {
-          "nome": "Tenzing",
-          "descricao": "Tenzing",
-          "capa": "https://image.tmdb.org/t/p/w780/eI0QW02PYqhnmIvLRdn9vrfVVP7.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012556.mp4"
-        },
-        {
-          "nome": "Território do Crime",
-          "descricao": "Território do Crime",
-          "capa": "https://image.tmdb.org/t/p/w780/pD2JIK2NdZaFnyYRMn2EuFR5KPu.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012572.mp4"
-        },
-        {
-          "nome": "The Birthday Gift",
-          "descricao": "The Birthday Gift",
-          "capa": "https://image.tmdb.org/t/p/w780/hvuqPSdQuE3Cdb7r7jX9rgHo359.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012508.mp4"
-        },
-        {
-          "nome": "Thomas e Seus Amigos: Histórias da Ferrovia - Locomotivas Muito Prestativas",
-          "descricao": "Thomas e Seus Amigos: Histórias da Ferrovia - Locomotivas Muito Prestativas",
-          "capa": "https://image.tmdb.org/t/p/w780/xJdtIFDbyRzv6riMZqM7h8KPo9R.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012501.mp4"
-        },
-        {
-          "nome": "Todo Mundo em Pânico",
-          "descricao": "Todo Mundo em Pânico",
-          "capa": "https://image.tmdb.org/t/p/w780/y9yJd2qIIwhZcllHeKHsz5eRvNr.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012532.mp4"
-        },
-        {
-          "nome": "Velocidade e Paixão",
-          "descricao": "Velocidade e Paixão",
-          "capa": "https://image.tmdb.org/t/p/w780/d2lY6L7gOa1GeDkRNBAoVmnK9ne.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012521.mp4"
-        },
-        {
-          "nome": "Velvet Lounge: Noites de Caça",
-          "descricao": "Velvet Lounge: Noites de Caça",
-          "capa": "https://image.tmdb.org/t/p/w780/wRufUkj6gttzpKpHVhdtey6FKSt.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012353.mp4"
-        },
-        {
-          "nome": "Verano en rojo",
-          "descricao": "Verano en rojo",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jsnI77QybeOZsJYCXFi8z7Ve3j4.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012311.mp4"
-        },
-        {
-          "nome": "Você Só Precisa Matar",
-          "descricao": "Você Só Precisa Matar",
-          "capa": "https://image.tmdb.org/t/p/w780/h8oj9m4bsFh275akCoE2NQ5Cbdf.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012583.mp4"
-        },
-        {
-          "nome": "ग़ज़ब रात",
-          "descricao": "ग़ज़ब रात",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/e4N7M52cBbyi24xLga8yI6yt1u1.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012528.mp4"
-        },
-        {
-          "nome": "De Gaulle: A França Livre - Parte 1 (2026)",
-          "descricao": "De Gaulle: A França Livre - Parte 1 (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/sLO3aAWmNx9bOKJL4P5DYHS7SeQ.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5014109.mp4"
-        },
-        {
-          "nome": "Transação Perigosa 2 (2025)",
-          "descricao": "Transação Perigosa 2 (2025)",
-          "capa": "https://image.tmdb.org/t/p/w500/ydjDGUflKydXxeCFA2gHcx5p9Om.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5014116.mp4"
-        },
-        {
-          "nome": "De Gaulle: A França Livre - Parte 2 (2026)",
-          "descricao": "De Gaulle: A França Livre - Parte 2 (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/3ElUZHW6cfar2X07Kh68DDkaNla.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5014110.mp4"
-        },
-        {
-          "nome": "Raio-X Lula 3 (2026)",
-          "descricao": "Raio-X Lula 3 (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cdfBGRBphX73nvY7xiWO24nUYou.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844758.mp4"
-        },
-        {
-          "nome": "10 Anos do Impeachment",
-          "descricao": "10 Anos do Impeachment",
+          "nome": "10 Anos do Impeachment [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
           "capa": "https://image.tmdb.org/t/p/w780/ksegPPx8jv6D3gQlCcFXZndDoix.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012303.mp4"
+          "url": "http://servidor/movie/{user}/{pass}/5089801.mp4"
         },
         {
-          "nome": "10 Anos do Impeachment (2026)",
-          "descricao": "10 Anos do Impeachment (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ksegPPx8jv6D3gQlCcFXZndDoix.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844699.mp4"
+          "nome": "12 Horas de Fúria Infinda [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/fgE599tMFzidu8x1IgtSQDRi06j.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088416.mp4"
         },
         {
-          "nome": "Snoopy Apresenta: 12 Dias do Beagle (2026)",
-          "descricao": "Snoopy Apresenta: 12 Dias do Beagle (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/AccTOvxpGMfPM8mO8GrAxUY8zix.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013338.mp4"
+          "nome": "13 Noites [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/FKoZ8hkkR1FqRjP8IYz3Xgps3b.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088599.mp4"
         },
         {
-          "nome": "53 Domingos (2026)",
-          "descricao": "53 Domingos (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/rL6GKuOAPUEGk0hqeY9sLRJTPWE.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844740.mp4"
+          "nome": "13 Sentimentos [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/dpZgJHBTG7GRr6BpmIhrKfq8BpP.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088412.mp4"
         },
         {
-          "nome": "O Beijo da Mulher-Aranha (1985)",
-          "descricao": "O Beijo da Mulher-Aranha (1985)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zrZHJzjN4Z4ElAyroobVbI6SqqD.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844743.mp4"
+          "nome": "A 14ª Emenda [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/rpwl5DZBYKD4k0ihXhuUMPFPSb6.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090025.mp4"
         },
         {
-          "nome": "Sex Drive: Rumo ao Sexo (2008)",
-          "descricao": "Sex Drive: Rumo ao Sexo (2008)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6D5FuwuZR7BEAbiyNfLKuV5KGN.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844680.mp4"
+          "nome": "18 Rosas [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/1TApAJqCQekKeoRV1Nza2damyfz.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088408.mp4"
         },
         {
-          "nome": "Looping (2016)",
-          "descricao": "Looping (2016)",
-          "capa": "https://image.tmdb.org/t/p/w500/xZhbIBBFhJIc5btrnc5fPNrTNpY.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013863.mp4"
+          "nome": "19 Outra Vez [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/NAarJ6i1OJ4aEQKuM6Kw43i2nT.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088893.mp4"
         },
         {
-          "nome": "The Promise (2016)",
-          "descricao": "The Promise (2016)",
-          "capa": "https://image.tmdb.org/t/p/w500/pPMwAgYd1cZo3DtdEZuqwiBHybu.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5014056.mp4"
+          "nome": "40 días perdidos en la selva [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/9ByWI7ressU9JwidkImepGmZcVV.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088415.mp4"
         },
         {
-          "nome": "Vingadores: Ultimato - Encore (2019)",
-          "descricao": "Vingadores: Ultimato - Encore (2019)",
-          "capa": "https://image.tmdb.org/t/p/original/flvU62GGM49PeSBxdhdMaPGM9wh.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013362.mp4"
+          "nome": "72 Horas em Miami [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/vLSogm0b4KokW3qLKEjZ6JwyCJ0.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088958.mp4"
         },
         {
-          "nome": "Prime Time (2021)",
-          "descricao": "Prime Time (2021)",
-          "capa": "https://image.tmdb.org/t/p/w500/jwVArX8daPock1HUz13jijxmFBh.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013511.mp4"
+          "nome": "90 Decibéis [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/8OqGM2kKcwpmQ9fQwWP3QjN7Wdj.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5090024.mp4"
         },
         {
-          "nome": "A História de uma Campeã (2023)",
-          "descricao": "A História de uma Campeã (2023)",
-          "capa": "https://image.tmdb.org/t/p/w500/jK4s2roZN1jO1nyaIcD0pmHnoXT.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013290.mp4"
+          "nome": "De Volta Aos Anos 90 [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/pKgzdwNqFPKJNcibY37klP6ySqE.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089046.mp4"
         },
         {
-          "nome": "As Aventuras na Terra de Asha (2023)",
-          "descricao": "As Aventuras na Terra de Asha (2023)",
-          "capa": "https://image.tmdb.org/t/p/w500/mX03yOl0hsmwzINSeG050LS8zkL.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013292.mp4"
+          "nome": "180 [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/9ISjrhA38HpSSGtfiCk8lpziC3K.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088414.mp4"
         },
         {
-          "nome": "Ataque ao Hotel (2023)",
-          "descricao": "Ataque ao Hotel (2023)",
-          "capa": "https://image.tmdb.org/t/p/w500/3Y0Xr8aZSBoyq2f7g7VFnXa36BV.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013293.mp4"
+          "nome": "1798 - Revolta dos Búzios [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/2slz0qmRgs1HfaNKGIgmoeRAcA4.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089709.mp4"
         },
         {
-          "nome": "Corpo e Desejo (2023)",
-          "descricao": "Corpo e Desejo (2023)",
-          "capa": "https://image.tmdb.org/t/p/w500/f44lKTjU3An4rf8AT2b3ySUshL8.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013530.mp4"
+          "nome": "1964 - O Brasil Entre Armas e Livros [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/kERgnDxb4YXU0c6DDSWZiLmuHC1.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089184.mp4"
         },
         {
-          "nome": "Fim de Festa (2023)",
-          "descricao": "Fim de Festa (2023)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3XSH44fblcyV1SpdRJb6PCcE8jN.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844751.mp4"
+          "nome": "1968 - Um Ano Na Vida [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/m2YDyCQqteWTGcqBcUGuaIXWAP.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088993.mp4"
         },
         {
-          "nome": "Mistério em Mistletoe Lane (2023)",
-          "descricao": "Mistério em Mistletoe Lane (2023)",
-          "capa": "https://image.tmdb.org/t/p/w500/dW2J7ritrPAJL8kcwEKFFMILYCf.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013531.mp4"
-        },
-        {
-          "nome": "O Brilho do Mar (2023)",
-          "descricao": "O Brilho do Mar (2023)",
-          "capa": "https://image.tmdb.org/t/p/w500/jG1ze8wLP3XJwUoKQSmSnzJBxAQ.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5014112.mp4"
-        },
-        {
-          "nome": "O Pior Verão de Nossas Vidas (2023)",
-          "descricao": "O Pior Verão de Nossas Vidas (2023)",
-          "capa": "https://image.tmdb.org/t/p/w500/rynWQgKyDtWPgU1hdyupLRXTppZ.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013532.mp4"
-        },
-        {
-          "nome": "Os Maiores Assassinos do Mundo (2023)",
-          "descricao": "Os Maiores Assassinos do Mundo (2023)",
-          "capa": "https://image.tmdb.org/t/p/w500/cdbNHV7Rjy72WgZyIuh3QwxgVS2.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013533.mp4"
-        },
-        {
-          "nome": "Verão Vermelho de Sangue (2023)",
-          "descricao": "Verão Vermelho de Sangue (2023)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dAP0HnaW4BWoHg4F3FwKv0nNI8u.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844708.mp4"
-        },
-        {
-          "nome": "Paraíso Distante (2024)",
-          "descricao": "Paraíso Distante (2024)",
-          "capa": "https://image.tmdb.org/t/p/w500/izvxj6xDq4Skz2OODy4J0361J1s.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5014114.mp4"
-        },
-        {
-          "nome": "Sete Cemitérios (2024)",
-          "descricao": "Sete Cemitérios (2024)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nC7AEKQpZGHF6TjUJ8NqVLrPD92.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844710.mp4"
-        },
-        {
-          "nome": "Transe (2024)",
-          "descricao": "Transe (2024)",
-          "capa": "https://image.tmdb.org/t/p/w500/5eL8dufJ3QlVKPSoAwNqsMyObE4.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013534.mp4"
-        },
-        {
-          "nome": "A Colecionadora: Mundos Paralelos (2025)",
-          "descricao": "A Colecionadora: Mundos Paralelos (2025)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bzmuP4YlFuFc7jhTYIhEXnFXU2C.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844727.mp4"
-        },
-        {
-          "nome": "A Criança do Lago (2025)",
-          "descricao": "A Criança do Lago (2025)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mzhCtvU0zQI2r2fw7yawmabPkg1.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844735.mp4"
-        },
-        {
-          "nome": "A Lista do Papai Noel (2025)",
-          "descricao": "A Lista do Papai Noel (2025)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gp9SDNVpkn5fSJjNv8CFP9D2Pvs.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844681.mp4"
-        },
-        {
-          "nome": "Amor e Morte em Julio Reny (2025)",
-          "descricao": "Amor e Morte em Julio Reny (2025)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/iAGcaNGnHTx1XJ2bkoIPRE5GCIk.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844732.mp4"
-        },
-        {
-          "nome": "Daniela Forever (2025)",
-          "descricao": "Daniela Forever (2025)",
-          "capa": "https://image.tmdb.org/t/p/w500/sPTAz3frxpVxOnSyEwy3jmEtEHE.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013331.mp4"
-        },
-        {
-          "nome": "Lendo o Mundo (2025)",
-          "descricao": "Lendo o Mundo (2025)",
-          "capa": "https://image.tmdb.org/t/p/w500/85R1zzH3BjuTqzAzfp9cNM328JX.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013862.mp4"
-        },
-        {
-          "nome": "Murder Mouse: Parque da Morte (2025)",
-          "descricao": "Murder Mouse: Parque da Morte (2025)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9HdUHD1hqn3dVU3JPRUWFafG5wt.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844705.mp4"
-        },
-        {
-          "nome": "My Weird School (2025)",
-          "descricao": "My Weird School (2025)",
-          "capa": "https://image.tmdb.org/t/p/w500/y0rRAxg4WBC91IKRAaGckQysrG0.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013332.mp4"
-        },
-        {
-          "nome": "Notícias de um Natal Feliz (2025)",
-          "descricao": "Notícias de um Natal Feliz (2025)",
-          "capa": "https://image.tmdb.org/t/p/w500/1AoVFl6VFbXThQIl7od7EUEHDCU.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013335.mp4"
-        },
-        {
-          "nome": "O Destruidor (2025)",
-          "descricao": "O Destruidor (2025)",
-          "capa": "https://image.tmdb.org/t/p/w500/n74Z9N3dOg3Oab1tx7AClBWWkVj.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5014113.mp4"
-        },
-        {
-          "nome": "O Natal da Família Keller (2025)",
-          "descricao": "O Natal da Família Keller (2025)",
-          "capa": "https://image.tmdb.org/t/p/w500/lnnLQfyPyebnwNNlnWkXUYWDBjH.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013336.mp4"
-        },
-        {
-          "nome": "O Pai da Rainha de Angola (2025)",
-          "descricao": "O Pai da Rainha de Angola (2025)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3P3K3FHuZEIJspXGmo9DEPnsXYI.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844755.mp4"
-        },
-        {
-          "nome": "Ogiva: O Mundo Não é Mais Nosso (2025)",
-          "descricao": "Ogiva: O Mundo Não é Mais Nosso (2025)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xKJTPeOV5SE64b1i5zt6MFpwtFP.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844722.mp4"
-        },
-        {
-          "nome": "Protocolo de Fuga (2025)",
-          "descricao": "Protocolo de Fuga (2025)",
-          "capa": "https://image.tmdb.org/t/p/w500/7ZyHWzlMVQThfSVP11nKqQbISNv.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5014055.mp4"
-        },
-        {
-          "nome": "Solteiros no Natal (2025)",
-          "descricao": "Solteiros no Natal (2025)",
-          "capa": "https://image.tmdb.org/t/p/w500/xIh2WYG27wevRaPsHahAEZmsBc6.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013339.mp4"
-        },
-        {
-          "nome": "Tainá e os Guardiões da Amazônia - Em Busca da Flecha Azul (2025)",
-          "descricao": "Tainá e os Guardiões da Amazônia - Em Busca da Flecha Azul (2025)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jT3NbEB4gZAct1FmLNVKyuj1DcW.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844757.mp4"
-        },
-        {
-          "nome": "Tudo por um Feliz Natal (2025)",
-          "descricao": "Tudo por um Feliz Natal (2025)",
-          "capa": "https://image.tmdb.org/t/p/w500/vGG7kWkzzBS73bKiRzQQHpOpitI.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013340.mp4"
-        },
-        {
-          "nome": "Turma da Mônica Jovem: Incertezas (2025)",
-          "descricao": "Turma da Mônica Jovem: Incertezas (2025)",
-          "capa": "https://image.tmdb.org/t/p/w500/zHV5MO3VZgjrL7KPa2h6w1aoDBJ.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5014057.mp4"
-        },
-        {
-          "nome": "Um Touchdown de Natal (2025)",
-          "descricao": "Um Touchdown de Natal (2025)",
-          "capa": "https://image.tmdb.org/t/p/w500/xlgvqCbwS0oqAN9HVmuKooXFefH.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013341.mp4"
-        },
-        {
-          "nome": "A Ilha Esquecida (2026)",
-          "descricao": "A Ilha Esquecida (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/7OTbIk4TwYzpvf1GbOGXAFafxiz.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844715.mp4"
-        },
-        {
-          "nome": "A Ladra Solitária (2026)",
-          "descricao": "A Ladra Solitária (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qP2noZjuz2D67xv37bGzSbPTh2w.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844690.mp4"
-        },
-        {
-          "nome": "A Maravilhosa Árvore Encantada (2026)",
-          "descricao": "A Maravilhosa Árvore Encantada (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/a21jFmzFUVCw2anR8YIhwACOuJM.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844703.mp4"
-        },
-        {
-          "nome": "A Milícia (2026)",
-          "descricao": "A Milícia (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2rQ71qs5zgevc241I8riBGiWrwr.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844739.mp4"
-        },
-        {
-          "nome": "A Noite de Alaíde (2026)",
-          "descricao": "A Noite de Alaíde (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/8LxWT9Sp8v4cX7dlXUcGa7YvnHf.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013859.mp4"
-        },
-        {
-          "nome": "A Odisseia (2026)",
-          "descricao": "A Odisseia (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/hewWmiDiKhtZkqBiuhcgZBMAF9t.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5014058.mp4"
-        },
-        {
-          "nome": "A Origem dos Red Hot Chili Peppers: Nosso Irmão Hillel (2026)",
-          "descricao": "A Origem dos Red Hot Chili Peppers: Nosso Irmão Hillel (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5yaZn7arwlDSdiEH8aAxSArVJ0t.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844718.mp4"
-        },
-        {
-          "nome": "A Proud Family Wizmas (2026)",
-          "descricao": "A Proud Family Wizmas (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/xfDYqv4GSPMm1sK7yADzd9l5bex.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013860.mp4"
-        },
-        {
-          "nome": "A Terapia Certa (2026)",
-          "descricao": "A Terapia Certa (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qt2rU1B9lSQlrCnioYG7kk2sE1P.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844741.mp4"
-        },
-        {
-          "nome": "A Última Refeição (2026)",
-          "descricao": "A Última Refeição (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/uDsZs8kzMayn3mbuinu4YNXuldZ.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5014108.mp4"
-        },
-        {
-          "nome": "A Um Passo da Guerra (2026)",
-          "descricao": "A Um Passo da Guerra (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zjFYJ642S8O3mfG4Hxn5xGBL4kY.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844749.mp4"
-        },
-        {
-          "nome": "Academia Sobrenatural: Nascimento da Marca do Dragão (2026)",
-          "descricao": "Academia Sobrenatural: Nascimento da Marca do Dragão (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ljbyeRsG0dntIdL0khvQyZ877ji.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844682.mp4"
-        },
-        {
-          "nome": "Ali G: Ken é Eu? (2026)",
-          "descricao": "Ali G: Ken é Eu? (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/j835nBIlJp3nkYaf96z0bD4P8Ux.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844713.mp4"
-        },
-        {
-          "nome": "Allen (2026)",
-          "descricao": "Allen (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/alhhrpj1PSAn5bfz4Os1k7Bweoj.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013291.mp4"
-        },
-        {
-          "nome": "Alta Gama: O Caso dos Relógios (2026)",
-          "descricao": "Alta Gama: O Caso dos Relógios (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/AjTISUPCrq5HnOEfySxtoUn4d3i.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013496.mp4"
-        },
-        {
-          "nome": "Amor Possível (2026)",
-          "descricao": "Amor Possível (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/4Pbzvtg7L0Rj37jVG4I1IOTdghL.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013497.mp4"
-        },
-        {
-          "nome": "Angel and the Badman (2026)",
-          "descricao": "Angel and the Badman (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/mJe53zlhGBdcjtN1GqncNZ5Unm0.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013498.mp4"
-        },
-        {
-          "nome": "Apocalipse Z: Novo Mundo (2026)",
-          "descricao": "Apocalipse Z: Novo Mundo (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/tzk90shtAI6WaoDIjLLVten7oov.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844697.mp4"
-        },
-        {
-          "nome": "Bagarre (2026)",
-          "descricao": "Bagarre (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/lQRKadGZSBUjkFfjF7kDV047MUN.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013330.mp4"
-        },
-        {
-          "nome": "Bara till jul (2026)",
-          "descricao": "Bara till jul (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/cwbRuD96GobB3YSRMnKVw3LVRLx.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013294.mp4"
-        },
-        {
-          "nome": "Barbie em O Quebra-Nozes (2026)",
-          "descricao": "Barbie em O Quebra-Nozes (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/qVtMMzazs31nTcD9UDtDqHAPGvg.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844692.mp4"
-        },
-        {
-          "nome": "Carlos Lacerda - A Voz que Abalou o Brasil (2026)",
-          "descricao": "Carlos Lacerda - A Voz que Abalou o Brasil (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5dRbWAcoeGWLAmL5reK9cGHpP14.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844754.mp4"
-        },
-        {
-          "nome": "Colisão Implacável (2026)",
-          "descricao": "Colisão Implacável (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2UcuNset77zceI6dCO59pkIcctZ.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844696.mp4"
-        },
-        {
-          "nome": "Compre um Homem (2026)",
-          "descricao": "Compre um Homem (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/fNYUEhXilEBouvcPnnVxkJgTxlF.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013513.mp4"
-        },
-        {
-          "nome": "Contra o Furacão (2026)",
-          "descricao": "Contra o Furacão (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aAkMQit6uVKpBMbIP8HsJrgXlGG.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844720.mp4"
-        },
-        {
-          "nome": "Coração Partido (2026)",
-          "descricao": "Coração Partido (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/v0eNvmZ3yMEAtZlP8N6OiAUsqKa.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844765.mp4"
-        },
-        {
-          "nome": "Coyote vs. Acme (2026)",
-          "descricao": "Coyote vs. Acme (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eZX2GyAJt5k0bL4OJbZGDvvxESD.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844706.mp4"
-        },
-        {
-          "nome": "Crime em Cena (2026)",
-          "descricao": "Crime em Cena (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/okCqkwaV9GzrxfNZ0DGxrxIvir1.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013500.mp4"
-        },
-        {
-          "nome": "Cuidado com o Que Deseja (2026)",
-          "descricao": "Cuidado com o Que Deseja (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gTZpTXkSxHhG4i62hgAMAY1xQ8H.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844724.mp4"
-        },
-        {
-          "nome": "Da Magia à Sedução: Feitiço de Amor (2026)",
-          "descricao": "Da Magia à Sedução: Feitiço de Amor (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6xb6fv7MluhncJkNU6VtUWCBz3S.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844759.mp4"
-        },
-        {
-          "nome": "De Repente Adolescente (2026)",
-          "descricao": "De Repente Adolescente (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/w7fcIDSLdxyudf8BznjIrQqVawl.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844753.mp4"
-        },
-        {
-          "nome": "Desprotegida: O Crime de Pazos (2026)",
-          "descricao": "Desprotegida: O Crime de Pazos (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/prtj1gy8LjO2JmVGMfTjyzinTKA.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013501.mp4"
-        },
-        {
-          "nome": "Devorador (2026)",
-          "descricao": "Devorador (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/zuhbisyyICXuYR8k3lE6pTpq5Vl.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844695.mp4"
-        },
-        {
-          "nome": "Discípulo: A História de Cilvaringz (2026)",
-          "descricao": "Discípulo: A História de Cilvaringz (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/39YyNwDfMQx3VH7XtYlGgdwL7qb.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844737.mp4"
-        },
-        {
-          "nome": "Em Rota de Fuga (2026)",
-          "descricao": "Em Rota de Fuga (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/sMEXKr33hp6f3CJO6igodtRBBLW.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013861.mp4"
-        },
-        {
-          "nome": "Enterrado Vivo (2026)",
-          "descricao": "Enterrado Vivo (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hxLPZlrunwh6Oj2WUQQdkDXXV4B.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844704.mp4"
-        },
-        {
-          "nome": "Eu, Você, Nós (2026)",
-          "descricao": "Eu, Você, Nós (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dlCvghl1H12X7glOXUpSa0gtTxB.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012386.mp4"
-        },
-        {
-          "nome": "Finja-se de Morto (2026)",
-          "descricao": "Finja-se de Morto (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/64upOrgNEQ4cyNTInwXo0gBkaaZ.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013502.mp4"
-        },
-        {
-          "nome": "Frequência Explosiva (2026)",
-          "descricao": "Frequência Explosiva (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/zzxWBdkOWDzOhUD7BdpKKlylAMn.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013503.mp4"
-        },
-        {
-          "nome": "Fuga Mortal (2026)",
-          "descricao": "Fuga Mortal (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/3QX08keJGtcIJsCyy4Mdaq28ZGq.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013504.mp4"
-        },
-        {
-          "nome": "Girls Like Girls: Uma História de Amor Entre Garotas (2026)",
-          "descricao": "Girls Like Girls: Uma História de Amor Entre Garotas (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/dBaJFZVqroSUHNErRz4ftkThvks.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844733.mp4"
-        },
-        {
-          "nome": "Godzilla Minus Zero (2026)",
-          "descricao": "Godzilla Minus Zero (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/ebVZ8n64rtHsSItTei4EgTKzPVu.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013505.mp4"
-        },
-        {
-          "nome": "Grenal: O Maior Clássico das Américas (2026)",
-          "descricao": "Grenal: O Maior Clássico das Américas (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9UJ8gbEzTjRRhKkVkt1yw89IIYM.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844764.mp4"
-        },
-        {
-          "nome": "Honestino (2026)",
-          "descricao": "Honestino (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/vwH5X2nfhrD7PPqDDCdIpmCxTMU.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5014111.mp4"
-        },
-        {
-          "nome": "Idiotas (2026)",
-          "descricao": "Idiotas (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jPRZkZwe15RdRiNJUpn5bls7pu4.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844687.mp4"
-        },
-        {
-          "nome": "Instadocs: IA Rebelde (2026)",
-          "descricao": "Instadocs: IA Rebelde (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5SiWmbjNLD2H0Xt9Cdjisrdku27.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844760.mp4"
-        },
-        {
-          "nome": "Lorne (2026)",
-          "descricao": "Lorne (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3n3mGGQI1HkmzUlcPubMZ9QvcJA.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844738.mp4"
-        },
-        {
-          "nome": "Minha Melhor Amiga (2026)",
-          "descricao": "Minha Melhor Amiga (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wGfTFVeguXDXYrwPQ8QMFsaSK2M.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844686.mp4"
-        },
-        {
-          "nome": "Moana (2026)",
-          "descricao": "Moana (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/iHpNZzSMLWPfnDqTVuMyRIhrdiW.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844729.mp4"
-        },
-        {
-          "nome": "Mother Mary (2026)",
-          "descricao": "Mother Mary (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gWCxuX6AwNLBnCnhkaC4SiWno8h.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844721.mp4"
-        },
-        {
-          "nome": "Nas Mãos de Dante (2026)",
-          "descricao": "Nas Mãos de Dante (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/kvJJK0EoC4rCtovBMoq2A6eeATL.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012761.mp4"
-        },
-        {
-          "nome": "Ninho Fame Ain't Worth It (2026)",
-          "descricao": "Ninho Fame Ain't Worth It (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/yZIH0gYngHMokH5FWCIchuRQxsy.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013506.mp4"
-        },
-        {
-          "nome": "No Coração de Nashville (2026)",
-          "descricao": "No Coração de Nashville (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/rhtPUCWTsZX9aWYeOpQDgtgCqCQ.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013334.mp4"
-        },
-        {
-          "nome": "No Limite da Justiça (2026)",
-          "descricao": "No Limite da Justiça (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/aD01dfnZ0RSrDEEOz7qwm4SReeD.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013507.mp4"
-        },
-        {
-          "nome": "Noite Brutal (2026)",
-          "descricao": "Noite Brutal (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jqUuc0hkNrrcmp2XWbi859RAwDb.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844719.mp4"
-        },
-        {
-          "nome": "Notícias em Perigo (2026)",
-          "descricao": "Notícias em Perigo (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/72ETmrsQGk8guVo1GV8Sf7EygOe.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844761.mp4"
-        },
-        {
-          "nome": "O Amor de Sua Vida (2026)",
-          "descricao": "O Amor de Sua Vida (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/noVjD52nAvgPK2XtVZSej1nFzin.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844747.mp4"
-        },
-        {
-          "nome": "O Clube do Pé Esquerdo (2026)",
-          "descricao": "O Clube do Pé Esquerdo (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/hhCVXNeTXXxMdh30GKaU4bSLdt1.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013508.mp4"
-        },
-        {
-          "nome": "O Golpista Russo (2026)",
-          "descricao": "O Golpista Russo (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1htTohutnLXKUU30ylv6Hi8jcuT.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844766.mp4"
-        },
-        {
-          "nome": "O Natal Perfeito de um Cachorro (2026)",
-          "descricao": "O Natal Perfeito de um Cachorro (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/2YhgEEGYOQfl3CzoRcYys8b6JxH.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013509.mp4"
-        },
-        {
-          "nome": "O Peixe Pout-Pout (2026)",
-          "descricao": "O Peixe Pout-Pout (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/k0QYAzCteuuw4whzHZhWyr4Vljh.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013510.mp4"
-        },
-        {
-          "nome": "O Sorveteiro (2026)",
-          "descricao": "O Sorveteiro (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8bUXuKrdYQFMdx7ogoN0f5cm8iq.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844731.mp4"
-        },
-        {
-          "nome": "Outra Mamãe (2026)",
-          "descricao": "Outra Mamãe (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/rGebmBZ7QHlbUEaZn3ufiJeyOfQ.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012763.mp4"
-        },
-        {
-          "nome": "Papi Ricky: La Película (2026)",
-          "descricao": "Papi Ricky: La Película (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/y0EhzwaNnpMezpIDNoBcRCoAhMN.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013337.mp4"
-        },
-        {
-          "nome": "People Magazine: A Promessa da Cura (2026)",
-          "descricao": "People Magazine: A Promessa da Cura (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2MXkp5etW8S7YBhFvTNavZiqTem.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844745.mp4"
-        },
-        {
-          "nome": "Pequenas Criaturas (2026)",
-          "descricao": "Pequenas Criaturas (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6T0nBcob9A2P6j4JtXB1TSl7BI.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844711.mp4"
-        },
-        {
-          "nome": "Perdida no Ártico (2026)",
-          "descricao": "Perdida no Ártico (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/vaKbGsLkF24AZZJxjBJ7Isd3ToK.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844746.mp4"
-        },
-        {
-          "nome": "Perto do Sol é Mais Claro (2026)",
-          "descricao": "Perto do Sol é Mais Claro (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/cdV71saQYjPcLspBnR8cqE64p44.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844688.mp4"
-        },
-        {
-          "nome": "Por Um Fio (2026)",
-          "descricao": "Por Um Fio (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/84mWvvumfIOVAvLe63iL1anHmQ8.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844707.mp4"
-        },
-        {
-          "nome": "Procurando Emily (2026)",
-          "descricao": "Procurando Emily (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lLI9S1Gt5KdDtDMKeEUeCUiJpmb.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844736.mp4"
-        },
-        {
-          "nome": "Protegendo Estrelas (2026)",
-          "descricao": "Protegendo Estrelas (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/lcjabMgrRfWGs81vq9vGK0tERDo.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5014115.mp4"
-        },
-        {
-          "nome": "Resident Evil (2026)",
-          "descricao": "Resident Evil (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gQ76UL64RQe3oHwiwHwODTC23g4.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844685.mp4"
-        },
-        {
-          "nome": "Russell Brand: Open Secret (2026)",
-          "descricao": "Russell Brand: Open Secret (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/y69KNVpj3emldDfZ8lV2DuHYdye.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013864.mp4"
-        },
-        {
-          "nome": "Sobrenatural: Agora Entre Nós (2026)",
-          "descricao": "Sobrenatural: Agora Entre Nós (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8IEzyoBOCbKIvJ9DMwHgceJkNsP.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844701.mp4"
-        },
-        {
-          "nome": "Solteiramente Juntas (2026)",
-          "descricao": "Solteiramente Juntas (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xg15Y9qSxMwXULRSO5vNLtTBNeK.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844742.mp4"
-        },
-        {
-          "nome": "Tenzing (2026)",
-          "descricao": "Tenzing (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/eI0QW02PYqhnmIvLRdn9vrfVVP7.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844744.mp4"
-        },
-        {
-          "nome": "Território do Crime (2026)",
-          "descricao": "Território do Crime (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pD2JIK2NdZaFnyYRMn2EuFR5KPu.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844756.mp4"
-        },
-        {
-          "nome": "The Birthday Gift (2026)",
-          "descricao": "The Birthday Gift (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/hvuqPSdQuE3Cdb7r7jX9rgHo359.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844698.mp4"
-        },
-        {
-          "nome": "The Sheriffs of Savage Wells (2026)",
-          "descricao": "The Sheriffs of Savage Wells (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/sVrVzynNg4KMvnx5uN0inzvshm5.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013512.mp4"
-        },
-        {
-          "nome": "Thomas e Seus Amigos: Histórias da Ferrovia - Locomotivas Muito Prestativas (2026)",
-          "descricao": "Thomas e Seus Amigos: Histórias da Ferrovia - Locomotivas Muito Prestativas (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/xJdtIFDbyRzv6riMZqM7h8KPo9R.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844691.mp4"
-        },
-        {
-          "nome": "Todo Mundo em Pânico (2026)",
-          "descricao": "Todo Mundo em Pânico (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/y9yJd2qIIwhZcllHeKHsz5eRvNr.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844723.mp4"
-        },
-        {
-          "nome": "Tony (2026)",
-          "descricao": "Tony (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844716.mp4"
-        },
-        {
-          "nome": "Um Bom Advogado (2026)",
-          "descricao": "Um Bom Advogado (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/8u6v5JIm96DYMbZtTvmhUEqdLuw.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5012765.mp4"
-        },
-        {
-          "nome": "Uma História de Derry (2026)",
-          "descricao": "Uma História de Derry (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9duTLm4Xk62wGIWJBfdco9lPHvW.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844694.mp4"
-        },
-        {
-          "nome": "Velocidade e Paixão (2026)",
-          "descricao": "Velocidade e Paixão (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/d2lY6L7gOa1GeDkRNBAoVmnK9ne.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844712.mp4"
-        },
-        {
-          "nome": "Verity (2026)",
-          "descricao": "Verity (2026)",
-          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fy7q7xcyUjHXiKRuYblhcUTgBn0.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/4844714.mp4"
-        },
-        {
-          "nome": "Wildwood (2026)",
-          "descricao": "Wildwood (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/mcuUYNWGJHPEaRumOlgSZCzMRPc.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013514.mp4"
-        },
-        {
-          "nome": "Your Mother (2026)",
-          "descricao": "Your Mother (2026)",
-          "capa": "https://image.tmdb.org/t/p/w500/4KaPZSKnInnArErTTgy9Oy14leR.jpg",
-          "url": "http://servidor/movie/{user}/{pass}/5013515.mp4"
+          "nome": "Cassino 1995 [Lançamento]",
+          "descricao": "Filmes Top Lançamentos",
+          "capa": "https://image.tmdb.org/t/p/w780/5tch5Gllpawf5triVw4cSsIQHTV.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5089686.mp4"
         }
       ]
     }
