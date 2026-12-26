@@ -1,1 +1,139 @@
-redame
+{
+  "canais": [],
+  "filmes": [
+    {
+      "album": "♦️ Cinema ⭐",
+      "capa": "https://raw.githubusercontent.com/ccmpcombr-sketch/CAPAS/refs/heads/main/filmes/CINEMA.png",
+      "subAlbuns": [],
+      "itens": [
+        {
+          "nome": "A Morte do Demônio Em Chamas [Cinema]",
+          "descricao": "Filmes De Cinema",
+          "capa": "https://image.tmdb.org/t/p/w780/fteLdvfRnltfLjAEnsl5E3vImnW.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088397.mp4"
+        },
+        {
+          "nome": "A Odisseia [Cinema]",
+          "descricao": "Filmes De Cinema",
+          "capa": "https://image.tmdb.org/t/p/w780/b82gpDmbbDZGywc0Zq1t2N3wWj5.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088403.mp4"
+        },
+        {
+          "nome": "A Odisseia [L] [Cinema]",
+          "descricao": "Filmes De Cinema",
+          "capa": "https://image.tmdb.org/t/p/w780/b82gpDmbbDZGywc0Zq1t2N3wWj5.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088398.mp4"
+        },
+        {
+          "nome": "Águas Mortais [L] [Cinema]",
+          "descricao": "Filmes De Cinema",
+          "capa": "https://image.tmdb.org/t/p/w780/dWsw0X420R6ngEcVCkNlZ189Amr.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088405.mp4"
+        },
+        {
+          "nome": "Dia D [Cinema]",
+          "descricao": "Filmes De Cinema",
+          "capa": "https://image.tmdb.org/t/p/w780/pmff1wjKrgJi92PPr346lAifzlg.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088393.mp4"
+        },
+        {
+          "nome": "Her Private Hell [L] [Cinema]",
+          "descricao": "Filmes De Cinema",
+          "capa": "https://image.tmdb.org/t/p/w780/62gkeidbflMmVmav17G7xJiGMA4.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088399.mp4"
+        },
+        {
+          "nome": "Homem-Aranha Um Novo Dia [Cinema]",
+          "descricao": "Filmes De Cinema",
+          "capa": "https://image.tmdb.org/t/p/w780/x0nvYzQpyJc5pdT9lMnkMuYAg0O.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088406.mp4"
+        },
+        {
+          "nome": "Homem-Aranha Um Novo Dia [L] [Cinema]",
+          "descricao": "Filmes De Cinema",
+          "capa": "https://image.tmdb.org/t/p/w780/x0nvYzQpyJc5pdT9lMnkMuYAg0O.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088402.mp4"
+        },
+        {
+          "nome": "Maldição da Múmia [Cinema]",
+          "descricao": "Filmes De Cinema",
+          "capa": "https://image.tmdb.org/t/p/w780/fI6XBw8k5CWNwxLEYZwpjA89TPg.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088390.mp4"
+        },
+        {
+          "nome": "Mestres do Universo [Cinema]",
+          "descricao": "Filmes De Cinema",
+          "capa": "https://image.tmdb.org/t/p/w780/atpb7NKSyM4bJSUY8vQTunzK4Na.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088394.mp4"
+        },
+        {
+          "nome": "Michael [Cinema]",
+          "descricao": "Filmes De Cinema",
+          "capa": "https://image.tmdb.org/t/p/w780/gKWVxVJ5Q0JcQKj2Z8Hu5Qwo7s2.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088388.mp4"
+        },
+        {
+          "nome": "Moana [Cinema]",
+          "descricao": "Filmes De Cinema",
+          "capa": "https://image.tmdb.org/t/p/w780/iHpNZzSMLWPfnDqTVuMyRIhrdiW.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088404.mp4"
+        },
+        {
+          "nome": "Motor City [L] [Cinema]",
+          "descricao": "Filmes De Cinema",
+          "capa": "https://image.tmdb.org/t/p/w780/djQDbncuITRUOheWun2oecgLIDW.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088400.mp4"
+        },
+        {
+          "nome": "Pinóquio Maldição de Madeira [L] [Cinema]",
+          "descricao": "Filmes De Cinema",
+          "capa": "https://image.tmdb.org/t/p/w780/wgO649swkzsI58q3ikpxYNvkwv7.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088401.mp4"
+        },
+        {
+          "nome": "Super Mario Galaxy O Filme [Cinema]",
+          "descricao": "Filmes De Cinema",
+          "capa": "https://image.tmdb.org/t/p/w780/b3WeTp42eJSRuE4UZfyPCOJW4c.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088389.mp4"
+        },
+        {
+          "nome": "Supergirl [Cinema]",
+          "descricao": "Filmes De Cinema",
+          "capa": "https://image.tmdb.org/t/p/w780/pgKFmJ4mvohpI6LUdRj6uIn6wQR.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088395.mp4"
+        },
+        {
+          "nome": "Vingadores Doutor Destino [Cinema]",
+          "descricao": "Filmes De Cinema",
+          "capa": "https://image.tmdb.org/t/p/w780/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5302741.mp4"
+        },
+        {
+          "nome": "Mortal Kombat 2 [Cinema]",
+          "descricao": "Filmes De Cinema",
+          "capa": "https://image.tmdb.org/t/p/w780/iILiJSRViTEcF23MHhGCbVm3mfW.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088392.mp4"
+        },
+        {
+          "nome": "O Diabo Veste Prada 2 [Cinema]",
+          "descricao": "Filmes De Cinema",
+          "capa": "https://image.tmdb.org/t/p/w780/50yWyY981TyUHhoxxSEKwO70FmQ.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088391.mp4"
+        },
+        {
+          "nome": "Toy Story 5 [Cinema]",
+          "descricao": "Filmes De Cinema",
+          "capa": "https://image.tmdb.org/t/p/w780/jTN1hdfP88Km63waezqIN1uUqT3.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5088396.mp4"
+        },
+        {
+          "nome": "Vingadores: Doutor Destino [CINE] (2026)",
+          "descricao": "Filmes De Cinema",
+          "capa": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/j8ThEXgdGWYg1uWdSqygOSnlIA2.jpg",
+          "url": "http://servidor/movie/{user}/{pass}/5301550.mp4"
+        }
+      ]
+    }
+  ],
+  "series": []
+}
