@@ -1,0 +1,520 @@
+{
+  "canais": [],
+  "filmes": [],
+  "series": [
+    {
+      "album": "♦️ AMC Plus",
+      "capa": "https://raw.githubusercontent.com/ccmpcombr-sketch/CAPAS/refs/heads/main/series/AMC_Plus.png",
+      "subAlbuns": [
+        {
+          "subAlbum": "Channel Zero",
+          "itens": [
+            {
+              "nome": "Channel Zero Episódio 1",
+              "descricao": "1°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/oCutmhFznao1Pzy6wM1C32kxAEu.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729555.mp4"
+            },
+            {
+              "nome": "Channel Zero Episódio 2",
+              "descricao": "1°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/oCutmhFznao1Pzy6wM1C32kxAEu.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729556.mp4"
+            },
+            {
+              "nome": "Channel Zero Episódio 3",
+              "descricao": "1°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/oCutmhFznao1Pzy6wM1C32kxAEu.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729557.mp4"
+            },
+            {
+              "nome": "Channel Zero Episódio 4",
+              "descricao": "1°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/oCutmhFznao1Pzy6wM1C32kxAEu.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729558.mp4"
+            },
+            {
+              "nome": "Channel Zero Episódio 5",
+              "descricao": "1°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/oCutmhFznao1Pzy6wM1C32kxAEu.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729559.mp4"
+            },
+            {
+              "nome": "Channel Zero Episódio 6",
+              "descricao": "1°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/oCutmhFznao1Pzy6wM1C32kxAEu.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729560.mp4"
+            },
+            {
+              "nome": "Channel Zero Episódio 1",
+              "descricao": "2°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/oCutmhFznao1Pzy6wM1C32kxAEu.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729561.mp4"
+            },
+            {
+              "nome": "Channel Zero Episódio 2",
+              "descricao": "2°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/oCutmhFznao1Pzy6wM1C32kxAEu.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729562.mp4"
+            },
+            {
+              "nome": "Channel Zero Episódio 3",
+              "descricao": "2°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/oCutmhFznao1Pzy6wM1C32kxAEu.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729563.mp4"
+            },
+            {
+              "nome": "Channel Zero Episódio 4",
+              "descricao": "2°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/oCutmhFznao1Pzy6wM1C32kxAEu.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729564.mp4"
+            },
+            {
+              "nome": "Channel Zero Episódio 5",
+              "descricao": "2°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/oCutmhFznao1Pzy6wM1C32kxAEu.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729565.mp4"
+            },
+            {
+              "nome": "Channel Zero Episódio 6",
+              "descricao": "2°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/oCutmhFznao1Pzy6wM1C32kxAEu.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729566.mp4"
+            },
+            {
+              "nome": "Channel Zero Episódio 1",
+              "descricao": "3°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/oCutmhFznao1Pzy6wM1C32kxAEu.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729567.mp4"
+            },
+            {
+              "nome": "Channel Zero Episódio 2",
+              "descricao": "3°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/oCutmhFznao1Pzy6wM1C32kxAEu.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729568.mp4"
+            },
+            {
+              "nome": "Channel Zero Episódio 3",
+              "descricao": "3°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/oCutmhFznao1Pzy6wM1C32kxAEu.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729569.mp4"
+            },
+            {
+              "nome": "Channel Zero Episódio 4",
+              "descricao": "3°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/oCutmhFznao1Pzy6wM1C32kxAEu.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729570.mp4"
+            },
+            {
+              "nome": "Channel Zero Episódio 5",
+              "descricao": "3°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/oCutmhFznao1Pzy6wM1C32kxAEu.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729571.mp4"
+            },
+            {
+              "nome": "Channel Zero Episódio 6",
+              "descricao": "3°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/oCutmhFznao1Pzy6wM1C32kxAEu.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729572.mp4"
+            }
+          ]
+        },
+        {
+          "subAlbum": "Inferno Sobre Rodas",
+          "itens": [
+            {
+              "nome": "Inferno Sobre Rodas Episódio 1",
+              "descricao": "1°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729573.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 2",
+              "descricao": "1°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729574.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 3",
+              "descricao": "1°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729575.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 4",
+              "descricao": "1°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729576.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 5",
+              "descricao": "1°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729577.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 6",
+              "descricao": "1°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729578.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 7",
+              "descricao": "1°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729579.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 8",
+              "descricao": "1°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729580.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 9",
+              "descricao": "1°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729581.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 10",
+              "descricao": "1°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729582.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 1",
+              "descricao": "2°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729583.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 2",
+              "descricao": "2°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729584.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 3",
+              "descricao": "2°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729585.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 4",
+              "descricao": "2°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729586.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 5",
+              "descricao": "2°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729587.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 6",
+              "descricao": "2°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729588.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 7",
+              "descricao": "2°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729589.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 8",
+              "descricao": "2°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729590.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 9",
+              "descricao": "2°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729591.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 10",
+              "descricao": "2°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729592.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 1",
+              "descricao": "3°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729593.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 2",
+              "descricao": "3°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729594.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 3",
+              "descricao": "3°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729595.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 4",
+              "descricao": "3°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729596.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 5",
+              "descricao": "3°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729597.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 6",
+              "descricao": "3°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729598.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 7",
+              "descricao": "3°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729599.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 8",
+              "descricao": "3°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729600.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 9",
+              "descricao": "3°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729601.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 10",
+              "descricao": "3°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729602.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 1",
+              "descricao": "4°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729603.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 2",
+              "descricao": "4°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729604.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 3",
+              "descricao": "4°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729605.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 4",
+              "descricao": "4°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729606.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 5",
+              "descricao": "4°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729607.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 6",
+              "descricao": "4°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729608.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 7",
+              "descricao": "4°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729609.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 8",
+              "descricao": "4°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729610.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 9",
+              "descricao": "4°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729611.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 10",
+              "descricao": "4°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729612.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 11",
+              "descricao": "4°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729613.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 12",
+              "descricao": "4°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729614.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 13",
+              "descricao": "4°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729615.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 1",
+              "descricao": "5°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729616.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 2",
+              "descricao": "5°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729617.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 3",
+              "descricao": "5°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729618.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 4",
+              "descricao": "5°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729619.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 5",
+              "descricao": "5°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729620.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 6",
+              "descricao": "5°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729621.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 7",
+              "descricao": "5°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729622.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 8",
+              "descricao": "5°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729623.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 9",
+              "descricao": "5°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729624.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 10",
+              "descricao": "5°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729625.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 11",
+              "descricao": "5°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729626.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 12",
+              "descricao": "5°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729627.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 13",
+              "descricao": "5°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729628.mp4"
+            },
+            {
+              "nome": "Inferno Sobre Rodas Episódio 14",
+              "descricao": "5°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729629.mp4"
+            }
+          ]
+        },
+        {
+          "subAlbum": "This Is Going to Hurt",
+          "itens": [
+            {
+              "nome": "This Is Going to Hurt Episódio 1",
+              "descricao": "1°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/9evrzTMmsMIKXVAAzWtzzn5gdyj.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729548.mp4"
+            },
+            {
+              "nome": "This Is Going to Hurt Episódio 2",
+              "descricao": "1°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/9evrzTMmsMIKXVAAzWtzzn5gdyj.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729549.mp4"
+            },
+            {
+              "nome": "This Is Going to Hurt Episódio 3",
+              "descricao": "1°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/9evrzTMmsMIKXVAAzWtzzn5gdyj.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729550.mp4"
+            },
+            {
+              "nome": "This Is Going to Hurt Episódio 4",
+              "descricao": "1°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/9evrzTMmsMIKXVAAzWtzzn5gdyj.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729551.mp4"
+            },
+            {
+              "nome": "This Is Going to Hurt Episódio 5",
+              "descricao": "1°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/9evrzTMmsMIKXVAAzWtzzn5gdyj.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729552.mp4"
+            },
+            {
+              "nome": "This Is Going to Hurt Episódio 6",
+              "descricao": "1°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/9evrzTMmsMIKXVAAzWtzzn5gdyj.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729553.mp4"
+            },
+            {
+              "nome": "This Is Going to Hurt Episódio 7",
+              "descricao": "1°Temporada",
+              "capa": "https://image.tmdb.org/t/p/w780/9evrzTMmsMIKXVAAzWtzzn5gdyj.jpg",
+              "url": "http://servidor/series/{user}/{pass}/4729554.mp4"
+            }
+          ]
+        }
+      ],
+      "itens": []
+    }
+  ]
+}
